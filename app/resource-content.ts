@@ -410,15 +410,15 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
     code: "NEW / 05",
     eyebrow: "Launch confirmed",
     title: "123 Rummy: Now Live and What to Check Before You Install",
-    summary: "123 Rummy launched on 16 November 2026 at 8:00 AM IST. A download link is now live through a referral destination; no welcome bonus or promo code has been confirmed by any official source. This record has been reviewed and updated to reflect the confirmed launch.",
-    directAnswer: "123 Rummy launched on 16 November 2026 at 8:00 AM IST. A download link is now live through a referral destination; no welcome bonus figure or promo code has been confirmed by any official source. 123 Rummy is a real-money rummy app, intended for adults aged 18+ only where lawful. This record has been reviewed to reflect the confirmed launch and will be updated again if a bonus or promo code is announced.",
+    summary: "123 Rummy launched on 16 November 2026 at 8:00 AM IST. A download link is now live through a referral destination; as of 29 November 2026, that page also displays a \"Get 100 Bonus\" claim with no currency, new-user condition or terms stated. No promo code has been confirmed. This record has been reviewed again to reflect the partial bonus detail.",
+    directAnswer: "123 Rummy launched on 16 November 2026 at 8:00 AM IST, and a download link is now live through a referral destination. As of 29 November 2026, that referral page displays a \"Get 100 Bonus\" claim with no currency symbol, no stated new-user condition and no terms attached, so treat \"100\" as an unverified figure of unknown type until the app's own in-app terms confirm what it represents. 123 Rummy is a real-money rummy app, intended for adults aged 18+ only where lawful. This record will be updated again if a clearer bonus figure or promo code is published.",
     read: "4 min",
     sections: [
       {
         heading: "123 Rummy is now live",
         paragraphs: [
           "123 Rummy launched on 16 November 2026 at 8:00 AM IST, as scheduled. A download link is now available through a referral destination: [123rummy2.com](https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556).",
-          "No welcome bonus figure or promo code has been confirmed by an official source as of this review. Treat any such claim seen elsewhere as unverified until it is published here with a source that can be checked.",
+          "The operator's own referral page now displays a bonus claim, \"Get 100 Bonus,\" near the bottom of the page. No currency symbol accompanies the figure, it is not stated to apply to new users specifically, and no terms or promo code appear anywhere on the page. Until the app itself confirms what \"100\" represents — rupees, points, or non-withdrawable game credits — treat it as an unverified figure rather than a confirmed welcome bonus. See [Game Credits vs Withdrawable Balances](/app-safety/credits-vs-withdrawable-balances/) for why that distinction matters before counting on any displayed number.",
         ],
       },
       {
@@ -446,21 +446,21 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
         heading: "Why this record stays open after launch",
         paragraphs: [
           "This catalog documents app identities as they become relevant, including the pre-launch window before an official source exists. Now that 123 Rummy has launched, this record has been reviewed and updated with the confirmed launch status and download destination.",
-          "Two facts remain unconfirmed: a welcome bonus figure and a promo code. This record will be reviewed again if either is published with a source that can be checked. Any claim about a bonus or code that cannot be matched to an official source should still be treated as unverified.",
+          "One fact has moved from unconfirmed to partially shown: the referral page now displays a \"100\" bonus figure, but states no currency, no new-user condition and no terms. A promo code remains unannounced. This record will be reviewed again if either detail is clarified with a source that can be checked.",
         ],
       },
     ],
-    checklist: ["Launch date confirmed", "Download link now live", "Welcome bonus not yet announced", "Promo code not yet announced", "18+ and legal-status note reviewed"],
+    checklist: ["Launch date confirmed", "Download link now live", "Welcome-bonus figure (100) seen on the page; currency and terms still unconfirmed", "Promo code not yet announced", "18+ and legal-status note reviewed"],
     faqs: [
       ["Is 123 Rummy live yet?", "Yes. 123 Rummy launched on 16 November 2026 at 8:00 AM IST, and a download link is now available through a referral destination."],
-      ["Is there a 123 Rummy welcome bonus?", "No bonus figure or promo code has been confirmed by an official source as of this review. Any such claim seen elsewhere is unverified until it is published here with a source that can be checked."],
+      ["Is there a 123 Rummy welcome bonus?", "The operator's referral page displays \"Get 100 Bonus,\" but gives no currency symbol, no new-user condition and no terms. Treat \"100\" as an unverified figure of unknown type, not a confirmed welcome bonus, until the app's own in-app terms clarify what it represents."],
       ["Where can I download 123 Rummy?", "A referral link to 123rummy2.com is included in this record. Confirm the domain and where it leads after any redirect, and check the Android package identity and signer before installing."],
       ["Does Yono Play Store operate 123 Rummy?", "No. Yono Play Store is an independent catalog record and does not host, operate or control the external destination this or any other record links to. The download link above is a referral link; see the affiliate disclosure page for the full policy."],
     ],
     datePublished: "2026-11-12",
-    dateModified: "2026-11-17",
+    dateModified: "2026-11-29",
     seoTitle: "123 Rummy Launch: Now Live, Download Link and What to Check",
-    seoDescription: "123 Rummy launched 16 Nov 2026, 8:00 AM IST. A referral download link is live; no bonus or promo code confirmed yet. 18+ only — what to check before installing.",
+    seoDescription: "123 Rummy launched 16 Nov 2026, 8:00 AM IST. The referral link is live and the page shows a \"100\" bonus claim with no currency or terms stated; no promo code confirmed. 18+ only — what to check before installing.",
   },
   "rush-gala-launch": {
     slug: "rush-gala-launch",
