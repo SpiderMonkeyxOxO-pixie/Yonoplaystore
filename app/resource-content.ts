@@ -469,8 +469,8 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
     imageAlt: "Rush Gala launch day: real download link, bonus, deposit and withdrawal checks",
     eyebrow: "Launch confirmed",
     title: "Rush Gala: Now Live and What to Check Before You Install",
-    summary: "Rush Gala launched on 23 November 2026 at 8:00 AM IST. A download link is now live through a referral destination. The welcome bonus is not a fixed figure, and deposit and withdrawal minimums are stated by the operator's own listing.",
-    directAnswer: "Rush Gala went live on 23 November 2026 at 8:00 AM IST, and a download link is now live through a referral destination. The app is 33.4 MB and covers four game types — slots, fishing, fly and roulette — so it is a multi-game casino-style platform, not a rummy or other card game. The welcome bonus is not a fixed figure: the operator's own listing states a bonus between Rs.50 and Rs.500, randomly assigned at signup. Minimum deposit is Rs.50–100 and minimum withdrawal is Rs.100, per the operator's own listing. Rush Gala is intended for adults aged 18+ only where lawful.",
+    summary: "Rush Gala launched on 23 November 2026 at 8:00 AM IST and a download link is live through a referral destination. This record was reviewed again on 30 November 2026, one week after launch. No new bonus, deposit or withdrawal figure has turned up since launch day; the numbers below are a launch-day snapshot, not a freshly re-checked one.",
+    directAnswer: "Rush Gala went live on 23 November 2026 at 8:00 AM IST, and a download link is live through a referral destination. The app is 33.4 MB and covers four game types — slots, fishing, fly and roulette — so it is a multi-game casino-style platform, not a rummy or other card game. The operator's own listing states a welcome bonus between Rs.50 and Rs.500, randomly assigned at signup rather than a fixed amount, with a minimum deposit of Rs.50–100 and a minimum withdrawal of Rs.100. Rush Gala is intended for adults aged 18+ only where lawful. This record was reviewed again on 30 November 2026, one week after launch: the figures above are what was documented at launch and have not been independently re-checked against the live operator page since, so confirm them again inside your own account before transacting.",
     read: "4 min",
     sections: [
       {
@@ -483,8 +483,8 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       {
         heading: "Bonus, deposit and withdrawal",
         paragraphs: [
-          "The welcome bonus is not a single fixed amount. According to the operator's own listing, new signups are randomly assigned a bonus somewhere between Rs.50 and Rs.500 — the exact figure varies by account and is not something this record can promise in advance. Treat any claim of a guaranteed specific bonus amount as unverified unless it is shown inside the app's own account screen.",
-          "The operator's own listing also states a minimum deposit of Rs.50–100 and a minimum withdrawal of Rs.100. Confirm both figures again inside the app before transacting, since listed minimums can change between what is published and what a given account actually sees.",
+          "The welcome bonus is not a single fixed amount. The operator's own listing states that new signups are randomly assigned a bonus somewhere between Rs.50 and Rs.500; the exact figure varies by account and cannot be promised in advance. Treat any claim of a guaranteed specific amount as unverified unless it appears inside the app's own account screen.",
+          "The same listing states a minimum deposit of Rs.50–100 and a minimum withdrawal of Rs.100, as recorded at launch. Confirm both again inside the app before transacting. A published minimum and what a given account actually sees can differ, and this catalog has not checked the live listing again since launch day.",
         ],
       },
       {
@@ -498,6 +498,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
           "Confirm the installed file's size and label roughly match the 33.4 MB figure listed here before trusting it as the genuine app",
           "Read the app's own stated terms for the bonus, deposit and withdrawal figures before relying on a number seen elsewhere",
           "Verify account and OTP requests go to a service whose privacy terms you can actually read",
+          "If some time has passed since you first saw this record, re-check the referral link, bonus structure and minimums directly in the app rather than relying on the numbers here; this catalog does not monitor the operator's page continuously",
           "Treat the link above as a referral link — see the disclosure below before registering",
         ],
       },
@@ -512,28 +513,30 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       {
         heading: "Why We Keep This Record Open",
         paragraphs: [
-          "This catalog documents app identities as they become relevant, including the pre-launch window before an official source exists. Now that Rush Gala has launched, this record has been reviewed and updated with the confirmed launch status, download destination, and the bonus, deposit and withdrawal figures the operator's own listing states.",
-          "Those bonus, deposit and withdrawal figures come from the operator's own listing rather than an independent source, and the exact bonus assigned to any one account is random rather than fixed. This record will be reviewed again if any of these figures change or a further detail is confirmed. Any claim about Rush Gala that cannot be matched to an official source should still be treated as unverified.",
+          "This catalog documents app identities as they become relevant, including the pre-launch window before an official source exists. This record was first updated for Rush Gala's launch on 23 November 2026 and has now been reviewed again on 30 November 2026, one week later.",
+          "That second review did not turn up a new bonus figure, a promo code, or any other operator-published detail beyond what was already recorded at launch. Nothing above has been independently re-checked against the live operator page since launch day, so treat it as a launch-day snapshot rather than a live-verified number, and still confirm everything inside your own account before transacting. This record will be reviewed again if a further detail is confirmed or any figure changes.",
         ],
       },
     ],
     checklist: [
       "Launch date confirmed",
       "Download link now live",
-      "Welcome bonus: Rs.50–500, randomly assigned (operator's listing)",
-      "Minimum deposit and withdrawal confirmed (operator's listing)",
+      "Welcome bonus: Rs.50–500, randomly assigned (operator's listing, recorded at launch)",
+      "Minimum deposit (Rs.50–100) and withdrawal (Rs.100) recorded at launch, not re-checked since",
       "18+ and legal-status note reviewed",
+      "Reviewed again 30 November 2026, one week after launch — no new figures found",
     ],
     faqs: [
-      ["Is Rush Gala live yet?", "Yes. Rush Gala launched on 23 November 2026 at 8:00 AM IST, and a download link is now available through a referral destination."],
-      ["What is the Rush Gala welcome bonus?", "There is no fixed bonus figure. According to the operator's own listing, new signups are randomly assigned a bonus between Rs.50 and Rs.500. Confirm the exact amount inside your own account rather than relying on a figure seen elsewhere."],
-      ["What are the minimum deposit and withdrawal amounts?", "The operator's own listing states a minimum deposit of Rs.50–100 and a minimum withdrawal of Rs.100. Verify both again inside the app before transacting."],
+      ["Is Rush Gala live yet?", "Yes. Rush Gala launched on 23 November 2026 at 8:00 AM IST, and a download link is live through a referral destination. This record was reviewed again on 30 November 2026, one week after launch."],
+      ["What is the Rush Gala welcome bonus?", "There is no fixed bonus figure. The operator's own listing states that new signups are randomly assigned a bonus between Rs.50 and Rs.500. That figure was recorded at launch and has not been independently re-checked since; confirm the exact amount inside your own account rather than relying on a figure seen elsewhere."],
+      ["What are the minimum deposit and withdrawal amounts?", "The operator's own listing states a minimum deposit of Rs.50–100 and a minimum withdrawal of Rs.100, as recorded at launch. Verify both again inside the app before transacting."],
       ["What kind of games does Rush Gala offer?", "Rush Gala is a multi-game casino-style platform covering slots, fishing, fly and roulette. It is not a rummy app or any other card game."],
       ["Where can I download Rush Gala?", "A referral link to rushgala.club is included in this record. Confirm the domain and where it leads after any redirect, and check the Android package identity, signer and the 33.4 MB size before installing."],
       ["Does Yono Play Store operate Rush Gala?", "No. Yono Play Store is an independent catalog record and does not host, operate or control the external destination this or any other record links to. The download link above is a referral link; see the affiliate disclosure page for the full policy."],
+      ["Has anything changed since Rush Gala launched?", "Not as far as this record has found. A review on 30 November 2026, one week after launch, did not turn up a new bonus figure, promo code or other operator-published detail beyond what was already recorded at launch. The figures in this record are a launch-day snapshot and have not been independently re-checked against the live operator page since, so confirm them again inside the app before transacting."],
     ],
     datePublished: "2026-11-22",
-    dateModified: "2026-11-23",
+    dateModified: "2026-11-30",
     seoTitle: "Rush Gala Launch: Now Live, Download Link, Bonus and Limits",
     seoDescription: "Rush Gala launched 23 Nov 2026, 8:00 AM IST. Referral download link live; bonus Rs.50-500 random, deposit Rs.50-100, withdrawal Rs.100 (operator's listing). 18+ only.",
   },
