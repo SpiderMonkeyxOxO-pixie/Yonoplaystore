@@ -259,7 +259,7 @@ const handAuthoredGuides = [
     slug: "spin-dost-launch",
     number: "11",
     title: "Spin Dost: Launch Date and What to Check First",
-    summary: "Spin Dost is scheduled to launch 1 December 2026. No further details have been confirmed yet.",
+    summary: "Spin Dost launched 1 December 2026. A download link is now live; game type, welcome bonus, minimum deposit and withdrawal have not yet been confirmed.",
     read: "3 min",
   },
   {
