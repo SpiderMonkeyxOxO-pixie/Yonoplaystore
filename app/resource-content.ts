@@ -408,6 +408,8 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
   "cash-rummy-launch": {
     slug: "cash-rummy-launch",
     code: "NEW / 13",
+    image: "/articles/cash-rummy-launch-featured.webp",
+    imageAlt: "Cash Rummy launch day: ten-game bundle, real download link, bonus range and withdrawal checks",
     eyebrow: "Launch confirmed",
     title: "Cash Rummy: Now Live and What to Check Before You Install",
     summary: "Cash Rummy launched on 5 November 2026 at 8:00 AM IST as a ten-game real-money platform bundling Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda and Roulette. The operator's own listing states a ₹50–500 welcome bonus range and a ₹100 minimum withdrawal, neither independently confirmed. Several bundled titles are chance-based, not skill-based.",
