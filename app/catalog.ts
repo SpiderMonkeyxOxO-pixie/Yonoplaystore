@@ -269,6 +269,13 @@ const handAuthoredGuides = [
     summary: "Since Android 14, apps built to target SDK 22 or lower can't be installed at all -- a security block aimed at malware that dodges Android's newer permission rules.",
     read: "6 min",
   },
+  {
+    slug: "cash-rummy-launch",
+    number: "13",
+    title: "Cash Rummy: Launch Date and What to Check First",
+    summary: "Cash Rummy launched 5 November 2026 as a ten-game real-money bundle. A download link is now live; the operator states a 50-500 welcome bonus range and 100 minimum withdrawal, both unconfirmed.",
+    read: "4 min",
+  },
 ];
 
 export const guides = [...handAuthoredGuides, ...generatedGuideIndexEntries];

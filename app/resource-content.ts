@@ -405,6 +405,65 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
     seoTitle: "How to Verify an APK File's Integrity (SHA-256 Checksum)",
     seoDescription: "Learn how a SHA-256 checksum confirms an APK download matches what the source published, and why that checks something different from Android's own signer verification.",
   },
+  "cash-rummy-launch": {
+    slug: "cash-rummy-launch",
+    code: "NEW / 13",
+    eyebrow: "Launch confirmed",
+    title: "Cash Rummy: Now Live and What to Check Before You Install",
+    summary: "Cash Rummy launched on 5 November 2026 at 8:00 AM IST as a ten-game real-money platform bundling Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda and Roulette. The operator's own listing states a ₹50–500 welcome bonus range and a ₹100 minimum withdrawal, neither independently confirmed. Several bundled titles are chance-based, not skill-based.",
+    directAnswer: "Cash Rummy launched on 5 November 2026 at 8:00 AM IST, and a download link is now live through a referral destination. It bundles ten games — Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda and Roulette — rather than being a single-game rummy app. The operator's own listing states a ₹50–500 welcome bonus range and a ₹100 minimum withdrawal; neither figure has been independently confirmed by this catalog. Cash Rummy is a real-money app, intended for adults aged 18+ only where lawful.",
+    read: "4 min",
+    sections: [
+      {
+        heading: "Cash Rummy is now live",
+        paragraphs: [
+          "Cash Rummy launched on 5 November 2026 at 8:00 AM IST. A download link is now available through a referral destination: [cashrummy99.com](https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345).",
+          "Unlike a single-game rummy app, Cash Rummy's own listing describes a ten-game bundle: Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda and Roulette. That mix matters for a specific reason — Indian courts have long treated rummy as a game of skill, but that classification does not automatically extend to the chance-based titles bundled alongside it in the same app.",
+          "The operator's own listing states a welcome bonus range of ₹50–500 and a minimum withdrawal of ₹100. Both are presented as a range rather than a fixed figure, and neither has been independently confirmed by this catalog. Treat any single number you see quoted elsewhere for this range as a guess, not a guarantee.",
+        ],
+      },
+      {
+        heading: "Before you install or register",
+        paragraphs: [
+          "Apply the same checks this catalog uses for every other record before installing an APK or registering with real money.",
+        ],
+        bullets: [
+          "Confirm the download domain and where it actually leads after any redirect",
+          "Check the Android package identity and signer, and compare them again on future updates",
+          "Read the app's own stated terms for the ₹50–500 bonus range before assuming the top of that range applies to you",
+          "Review which of the ten bundled games are chance-based before assuming the whole app carries rummy's skill-game legal treatment",
+          "Verify account and OTP requests go to a service whose privacy terms you can actually read",
+        ],
+      },
+      {
+        heading: "Age, legal status and this link",
+        paragraphs: [
+          "Cash Rummy is a real-money app bundling multiple game types, several of them chance-based. It is intended for adults aged 18+ only where lawful. Rules on online real-money games differ across India and have changed recently, including under the Promotion and Regulation of Online Gaming Act, 2025 and state laws; listing a launch here does not mean the app, or every game bundled inside it, is lawful in your location. Check current official guidance before registering or paying.",
+          "The download link above is a referral link, and Yono Play Store may receive a benefit if a visitor registers through it. See the [affiliate disclosure](/affiliate-disclosure/) page for the full policy, and the [responsible gaming](/responsible-gaming/) page for limits and warning signs before you play.",
+          "If a transfer or withdrawal through this or any other app appears deceptive or unauthorized, preserve the URL, messages and transaction details, then contact your bank and report it at cybercrime.gov.in or by calling 1930.",
+        ],
+      },
+      {
+        heading: "Why this record stays open after launch",
+        paragraphs: [
+          "This catalog documents app identities as they become relevant, including the pre-launch window before an official source exists. Cash Rummy has already launched, so this record opens with the confirmed launch status and download destination rather than a countdown.",
+          "Two facts remain open: the exact welcome bonus within the stated ₹50–500 range, and which of the ten bundled games carry which legal classification. This record will be reviewed again if either is clarified with a source that can be checked.",
+        ],
+      },
+    ],
+    checklist: ["Launch date confirmed (5 Nov 2026, 8:00 AM IST)", "Download link now live", "Welcome-bonus range (₹50–500) stated by operator; exact figure unconfirmed", "Minimum withdrawal (₹100) stated by operator; unconfirmed", "Ten-game bundle noted; skill-vs-chance mix not independently reviewed per title", "18+ and legal-status note reviewed"],
+    faqs: [
+      ["Is Cash Rummy live yet?", "Yes. Cash Rummy launched on 5 November 2026 at 8:00 AM IST, and a download link is now available through a referral destination."],
+      ["Is Cash Rummy just a rummy app?", "No. The operator's own listing describes a ten-game bundle: Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda and Roulette — several of which are chance-based rather than skill-based."],
+      ["What is Cash Rummy's welcome bonus?", "The operator's listing states a ₹50–500 range, not a fixed figure, and a ₹100 minimum withdrawal. Neither has been independently confirmed by this catalog."],
+      ["Where can I download Cash Rummy?", "A referral link to cashrummy99.com is included in this record. Confirm the domain and where it leads after any redirect, and check the Android package identity and signer before installing."],
+      ["Does Yono Play Store operate Cash Rummy?", "No. Yono Play Store is an independent catalog record and does not host, operate or control the external destination this or any other record links to. The download link above is a referral link; see the affiliate disclosure page for the full policy."],
+    ],
+    datePublished: "2026-12-03",
+    dateModified: "2026-12-03",
+    seoTitle: "Cash Rummy Launch: Now Live, Download Link and What to Check",
+    seoDescription: "Cash Rummy launched 5 Nov 2026, 8:00 AM IST as a ten-game real-money bundle. Operator states a ₹50–500 bonus range and ₹100 min withdrawal, both unconfirmed. 18+ only — what to check before installing.",
+  },
   "123-rummy-launch": {
     slug: "123-rummy-launch",
     code: "NEW / 05",
