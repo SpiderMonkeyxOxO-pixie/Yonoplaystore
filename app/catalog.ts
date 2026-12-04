@@ -276,6 +276,13 @@ const handAuthoredGuides = [
     summary: "Cash Rummy launched 5 November 2026 as a ten-game real-money bundle. A download link is now live; the operator states a 50-500 welcome bonus range and 100 minimum withdrawal, both unconfirmed.",
     read: "4 min",
   },
+  {
+    slug: "dhangame-play-store-lookalikes",
+    number: "14",
+    title: "DhanGame on Play Store: Why the Name Isn't Enough",
+    summary: "A Play Store search for DhanGame can return more than one result. Here's what a 28 September 2026 check found, and how to tell which listing is which.",
+    read: "6 min",
+  },
 ];
 
 export const guides = [...handAuthoredGuides, ...generatedGuideIndexEntries];
