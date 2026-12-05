@@ -283,6 +283,13 @@ const handAuthoredGuides = [
     summary: "A Play Store search for DhanGame can return more than one result. Here's what a 28 September 2026 check found, and how to tell which listing is which.",
     read: "6 min",
   },
+  {
+    slug: "are-yono-apps-connected-to-sbi-yono",
+    number: "15",
+    title: "Is Yono Rummy (or Any Yono-Named App) Connected to SBI's YONO?",
+    summary: "Yono Rummy, Yono 777, Yono Arcade, Yono Slots, Yono VIP and Yono Games share a name with SBI's YONO banking app and nothing else. Why the overlap exists, and how to tell them apart.",
+    read: "7 min",
+  },
 ];
 
 export const guides = [...handAuthoredGuides, ...generatedGuideIndexEntries];
