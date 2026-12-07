@@ -87,6 +87,10 @@ const appDownloadUrls: Partial<Record<string, string>> = {
   "yono-vip": "https://uonovipplay.vip/?code=9U8GYEWZ9LN&t=1781969008",
   "yono-777": "https://uono777network.online/?code=SCHFQRY8DAS",
   "win-rummy": "https://www.winrummy45.com/?code=8JT3QUW7G2L&t=1785292781",
+  "123-rummy": "https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556",
+  "cash-rummy": "https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345",
+  "rush-gala": "https://rushgala.club/?code=MBZQC5NXWUP&t=1795408331",
+  "spin-dost": "https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073",
 };
 
 function app(slug: string, name: string, category: AppCategory): AppRecord {
@@ -112,7 +116,7 @@ function app(slug: string, name: string, category: AppCategory): AppRecord {
     source: editorial.identityFocus,
     technical: editorial.apkFocus,
     downloadUrl: appDownloadUrls[slug],
-    reviewed: editorial.article?.dateModified ? `Reviewed ${editorial.article.dateModified}` : "Reviewed 12 August 2026",
+    reviewed: editorial.article?.dateModified ? `Reviewed ${editorial.article.dateModified}` : "Not yet independently reviewed",
     accent: categoryAccent[category],
     editorial,
   };
@@ -174,6 +178,10 @@ export const apps: AppRecord[] = [
   app("yn-777", "YN 777", "Arcade"),
   app("yono-games", "Yono Games", "Other"),
   app("yono-vip", "Yono VIP", "Other"),
+  app("123-rummy", "123 Rummy", "Rummy"),
+  app("cash-rummy", "Cash Rummy", "Other"),
+  app("rush-gala", "Rush Gala", "Other"),
+  app("spin-dost", "Spin Dost", "Spin"),
 ];
 
 export const categories = [

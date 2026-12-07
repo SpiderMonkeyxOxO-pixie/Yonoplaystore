@@ -450,6 +450,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
         paragraphs: [
           "This catalog documents app identities as they become relevant, including the pre-launch window before an official source exists. Cash Rummy has already launched, so this record opens with the confirmed launch status and download destination rather than a countdown.",
           "Two facts remain open: the exact welcome bonus within the stated ₹50–500 range, and which of the ten bundled games carry which legal classification. This record will be reviewed again if either is clarified with a source that can be checked.",
+          "Cash Rummy also has a dedicated catalog record at [/apps/cash-rummy/](/apps/cash-rummy/), covering source, APK and account checks in this catalog's standard format.",
         ],
       },
     ],
@@ -508,6 +509,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
         paragraphs: [
           "This catalog documents app identities as they become relevant, including the pre-launch window before an official source exists. Now that 123 Rummy has launched, this record has been reviewed and updated with the confirmed launch status and download destination.",
           "One fact has moved from unconfirmed to partially shown: the referral page now displays a \"100\" bonus figure, but states no currency, no new-user condition and no terms. A promo code remains unannounced. This record will be reviewed again if either detail is clarified with a source that can be checked.",
+          "123 Rummy also has a dedicated catalog record at [/apps/123-rummy/](/apps/123-rummy/), covering source, APK and account checks in this catalog's standard format.",
         ],
       },
     ],
@@ -576,6 +578,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
         paragraphs: [
           "This catalog documents app identities as they become relevant, including the pre-launch window before an official source exists. This record was first updated for Rush Gala's launch on 23 November 2026 and has now been reviewed again on 30 November 2026, one week later.",
           "That second review did not turn up a new bonus figure, a promo code, or any other operator-published detail beyond what was already recorded at launch. Nothing above has been independently re-checked against the live operator page since launch day, so treat it as a launch-day snapshot rather than a live-verified number, and still confirm everything inside your own account before transacting. This record will be reviewed again if a further detail is confirmed or any figure changes.",
+          "Rush Gala also has a dedicated catalog record at [/apps/rush-gala/](/apps/rush-gala/), covering source, APK and account checks in this catalog's standard format.",
         ],
       },
     ],
@@ -793,6 +796,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
         paragraphs: [
           "This catalog documents app identities as they become relevant, including the pre-launch window before an official source exists. This record was first published on 27 November 2026, ahead of Spin Dost's scheduled launch, and has now been updated for its go-live on 1 December 2026.",
           "The game type, welcome bonus, minimum deposit and withdrawal, and app size were not confirmed from the operator's own listing at the time of this update. This record will be reviewed again once those details are confirmed.",
+          "Spin Dost also has a dedicated catalog record at [/apps/spin-dost/](/apps/spin-dost/), covering source, APK and account checks in this catalog's standard format.",
         ],
       },
     ],
