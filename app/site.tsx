@@ -626,7 +626,7 @@ function AppDetail({ app }: { app: AppRecord }) {
             <div className="aside-card">
               <span>RECORD SNAPSHOT</span>
               <Status kind={app.statusKind} />
-              <dl><div><dt>Category</dt><dd>{app.category}</dd></div><div><dt>Record</dt><dd>Reviewed</dd></div><div><dt>Review date</dt><dd>{app.editorial.article?.dateModified ?? BASE_REVIEW_DATE}</dd></div><div><dt>Guidance</dt><dd>Included</dd></div></dl>
+              <dl><div><dt>Category</dt><dd>{app.category}</dd></div><div><dt>Record</dt><dd>{app.editorial.article?.dateModified ? "Reviewed" : "Pending review"}</dd></div><div><dt>Review date</dt><dd>{app.editorial.article?.dateModified ?? "Not yet reviewed"}</dd></div><div><dt>Guidance</dt><dd>Included</dd></div></dl>
             </div>
             <nav className="record-toc" aria-label="On this page">
               <b>ON THIS PAGE</b>
