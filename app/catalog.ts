@@ -91,6 +91,12 @@ const appDownloadUrls: Partial<Record<string, string>> = {
   "cash-rummy": "https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345",
   "rush-gala": "https://rushgala.club/?code=MBZQC5NXWUP&t=1795408331",
   "spin-dost": "https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073",
+  "jeet-spin": "https://www.jeetspin12.com/?code=SYHPBD5M972&t=1790735445",
+  "jaiho-play": "https://jaihogo.com/?code=E4VW58CDZFY&t=1792035058",
+  "gold-rummy": "https://goldrummy20.com/?code=JLX7LRP2YTG&t=1787111858",
+  "vip-rummy": "https://viprummy6.com/?code=XSDWNSC153Q&t=1792476153",
+  "money-rummy": "https://moneyrummyff.com/?code=T1XR7S7YJ9T&t=1788922546",
+  "spin-rummy": "https://spinrummy.cx/?code=31X42Q6DH9P&t=1793332810",
 };
 
 function app(slug: string, name: string, category: AppCategory): AppRecord {
@@ -182,6 +188,12 @@ export const apps: AppRecord[] = [
   app("cash-rummy", "Cash Rummy", "Other"),
   app("rush-gala", "Rush Gala", "Other"),
   app("spin-dost", "Spin Dost", "Spin"),
+  app("jeet-spin", "Jeet Spin", "Spin"),
+  app("jaiho-play", "Jaiho Play", "Arcade"),
+  app("gold-rummy", "Gold Rummy", "Rummy"),
+  app("vip-rummy", "VIP Rummy", "Rummy"),
+  app("money-rummy", "Money Rummy", "Rummy"),
+  app("spin-rummy", "Spin Rummy", "Rummy"),
 ];
 
 export const categories = [
