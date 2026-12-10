@@ -880,4 +880,17 @@ export const appEditorial: Record<string, AppEditorial> = {
     seoTitle: "Spin Rummy APK Download, App and Safety Guide",
     seoDescription: "Review the Spin Rummy app record: 30 October 2026 launch, spinrummy.cx download source, and why no bonus has been announced yet.",
   },
+  "spin-777": {
+    summary: "An independent Spin 777 record covering its 7-7-7 pattern-matching spin format, Android package identity and the current status of any promo code or bonus claim.",
+    hero: "Looking for Spin 777? Confirm the spin777-t.com download source, Android file identity and reward status before installing or registering an account.",
+    directAnswer: "Spin 777 is cataloged here as a spin-style gaming record built around 7-7-7 pattern recognition, with a download link live through spin777-t.com. No welcome bonus or promo code has been publicly confirmed by the operator at the time of writing.",
+    identityFocus: "The digits \"777\" and spin-wheel branding are reused by many unrelated apps across this portfolio and beyond. Match the exact domain (spin777-t.com), referral code and icon together, since the number alone is not evidence of a specific operator.",
+    apkFocus: "Confirm the final destination after any redirect, then check the Android package identity and signer. A separate record elsewhere lists Spin 777 at version 1.5.9 with a roughly 33 MB package size and a minimum Android 5.0 requirement -- treat those as reference points to compare against, not a guarantee for the exact file offered today.",
+    accountFocus: "Registration is expected to involve a phone number and OTP. Confirm which organisation behind spin777-t.com actually receives that data and whether its privacy terms offer a working correction or deletion route.",
+    paymentFocus: "No welcome bonus or promo code has been publicly confirmed for Spin 777 at the time of writing. Treat any figure seen elsewhere as unverified and check directly inside the app's own account screen before transacting.",
+    localContext: "Spin 777 is intended for adults aged 18+ only where lawful. Rules on online real-money games differ across India and have changed recently; a catalog listing does not confirm the app is lawful in any specific location.",
+    takeaway: "Treat Spin 777's bonus and promo-code status as unconfirmed, and verify the spin777-t.com destination and Android package identity directly before installing.",
+    seoTitle: "Spin 777 APK Download, App and Safety Guide",
+    seoDescription: "Review the Spin 777 app record: 7-7-7 pattern spin format, spin777-t.com download source, and why no bonus or promo code has been confirmed yet.",
+  },
 };

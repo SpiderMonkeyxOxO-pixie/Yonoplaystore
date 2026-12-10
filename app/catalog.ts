@@ -97,6 +97,7 @@ const appDownloadUrls: Partial<Record<string, string>> = {
   "vip-rummy": "https://viprummy6.com/?code=XSDWNSC153Q&t=1792476153",
   "money-rummy": "https://moneyrummyff.com/?code=T1XR7S7YJ9T&t=1788922546",
   "spin-rummy": "https://spinrummy.cx/?code=31X42Q6DH9P&t=1793332810",
+  "spin-777": "https://spin777-t.com/?code=YLWAEF9UZ9W&t=1782473441",
 };
 
 function app(slug: string, name: string, category: AppCategory): AppRecord {
@@ -194,6 +195,7 @@ export const apps: AppRecord[] = [
   app("vip-rummy", "VIP Rummy", "Rummy"),
   app("money-rummy", "Money Rummy", "Rummy"),
   app("spin-rummy", "Spin Rummy", "Rummy"),
+  app("spin-777", "Spin 777", "Spin"),
 ];
 
 export const categories = [
