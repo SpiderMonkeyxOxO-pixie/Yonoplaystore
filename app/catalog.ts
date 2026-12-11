@@ -98,6 +98,7 @@ const appDownloadUrls: Partial<Record<string, string>> = {
   "money-rummy": "https://moneyrummyff.com/?code=T1XR7S7YJ9T&t=1788922546",
   "spin-rummy": "https://spinrummy.cx/?code=31X42Q6DH9P&t=1793332810",
   "spin-777": "https://spin777-t.com/?code=YLWAEF9UZ9W&t=1782473441",
+  "yn-777": "https://www.y754.com/?code=4SWBALCES8G&t=1782476034",
 };
 
 function app(slug: string, name: string, category: AppCategory): AppRecord {

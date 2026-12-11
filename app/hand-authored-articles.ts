@@ -798,7 +798,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
 
   "yn-777": {
     directAnswer:
-      "YN 777 is catalogued here as an arcade and multi-game record. No external download source is currently supplied for this record. “777” is shared with several other, separately operated records in this catalog, including Yono 777, Jaiho 777, 777 Game and Hindi 777.",
+      "YN 777 is catalogued here as an arcade and multi-game record. Its supplied download source is `y754.com`. “777” is shared with several other, separately operated records in this catalog, including Yono 777, Jaiho 777, 777 Game and Hindi 777.",
     sections: [
       {
         heading: "YN 777 and the wider “777” family",
@@ -807,13 +807,13 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
         ],
       },
       {
-        heading: "No download source is currently supplied",
+        heading: "Download source now supplied",
         paragraphs: [
-          "Unlike most records in this catalog, YN 777 currently has no external download link attached. That means there is nothing here to compare a found APK against — if you already have a file or link claiming to be YN 777, the checks below still apply, but this record cannot confirm whether that destination is the one intended.",
+          "YN 777 now has an external download link attached, via `y754.com`. Confirm the final destination, publisher relationship and current file details before obtaining or installing any file — the checks below still apply to whatever is reached through this link.",
         ],
       },
       {
-        heading: "YN 777 identity checks if you already have a source",
+        heading: "YN 777 identity checks before installing",
         paragraphs: [
           "Match the exact name “YN 777” against the app’s icon, package name, publisher and support details before treating any file as this record. Do not assume a connection to Yono 777, Jaiho 777 or any other “777”-named app based on the number alone.",
         ],
@@ -821,19 +821,19 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       {
         heading: "General APK and account caution",
         paragraphs: [
-          "If you do install an APK claiming to be YN 777, compare its Android package identity and signer on every update, and never share an OTP, UPI PIN or device unlock code during account setup.",
+          "If you install an APK claiming to be YN 777, compare its Android package identity and signer on every update, and never share an OTP, UPI PIN or device unlock code during account setup.",
         ],
       },
     ],
     faqs: [
-      ["Where can I download YN 777?", "No external source is currently supplied for this record. This catalog does not host or distribute APK files."],
+      ["Where can I download YN 777?", "Use the Download APK button near the top of the record to open the external source currently supplied for YN 777 (`y754.com`). Confirm the destination and file details before installing."],
       ["Is YN 777 the same as Yono 777, Jaiho 777, 777 Game or Hindi 777?", "No. These are separate catalog records. A shared “777” does not establish a common operator, APK or wallet."],
-      ["Why doesn't this record have a Download APK button?", "No current external destination has been supplied for YN 777. The record documents identity and caution guidance instead."],
+      ["Does this record still apply if I already had a different link for YN 777?", "Yes. Match the exact name, icon, package name and publisher details against whatever source you have before treating it as this record."],
     ],
     datePublished: "2026-11-08",
-    dateModified: "2026-11-08",
+    dateModified: "2026-12-11",
     seoTitle: "YN 777 App: Identity Checks and 777-Family Name Guide",
-    seoDescription: "YN 777 catalog record: no download source is currently supplied, how it differs from Yono 777, Jaiho 777, 777 Game and Hindi 777, and identity checks to apply.",
+    seoDescription: "YN 777 catalog record: the y754.com download source, how it differs from Yono 777, Jaiho 777, 777 Game and Hindi 777, and identity checks to apply.",
   },
 
   "boss-rummy": {
