@@ -672,3 +672,8 @@ code { font-family: var(--font-mono-interface); background: rgba(11,27,29,.06); 
   .md-table td:first-child { border-top: 0; }
   .md-table td::before { content: attr(data-label); display: block; margin-bottom: 2px; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .04em; }
 }
+
+/* Full-sentence article steps need the whole width on phones. */
+@media (max-width: 640px) {
+  .content-list--article { grid-template-columns: minmax(0,1fr); }
+}
