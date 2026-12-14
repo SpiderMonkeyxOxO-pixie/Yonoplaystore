@@ -102,6 +102,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
         heading: "Check the first launch separately",
         paragraphs: [
           "Installation permission is different from the permissions requested after launch. Ask whether contacts, SMS, accessibility, screen capture, device administration, precise location or storage access is necessary for the app's stated function.",
+          "If Android stops the install with \"App blocked to protect your device\", read [why Play Protect blocks some APK installs](/apk-guides/play-protect-blocked-app-india/) before you try again.",
           "If the first screen immediately asks for an OTP, payment or remote access before explaining the service, close the app and verify the operator through an independent channel.",
         ],
       },
@@ -174,7 +175,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       {
         heading: "Permissions that deserve extra explanation",
         paragraphs: [
-          "Some permissions can expose personal communication, control the screen or make account takeover easier when abused. Do not grant them merely because a pop-up blocks progress.",
+          "Some permissions can expose personal communication, control the screen or make account takeover easier when abused. Do not grant them merely because a pop-up blocks progress. Google Play Protect can also [block an install over SMS, notification or accessibility requests](/apk-guides/play-protect-blocked-app-india/).",
         ],
         bullets: [
           "SMS and notification access can expose one-time codes and account messages.",
@@ -745,6 +746,89 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
     dateModified: "2026-11-28",
     seoTitle: "Why Android Blocks Installing Apps With an Old SDK Target",
     seoDescription: "Since Android 14, apps built to target SDK 22 or lower can't be installed at all -- a security block aimed at malware that dodges Android's newer permission rules.",
+  },
+  "play-protect-blocked-app-india": {
+    slug: "play-protect-blocked-app-india",
+    code: "APK / 16",
+    image: "/articles/play-protect-blocked-app-india-featured.webp",
+    imageAlt: "Shield stopping an app package from reaching a phone, with message, mail, bell and accessibility icons",
+    eyebrow: "Install-time fraud check",
+    title: "Why Play Protect Blocks Some APK Installs in India",
+    summary: "Google can stop an APK from outside the Play Store when it asks for SMS, notification or accessibility access. What the block means, and what to do next.",
+    directAnswer: "Google Play Protect can block an APK from outside the Play Store when the app asks for permissions often abused in financial fraud: reading or receiving SMS, reading notifications, or using accessibility services. Google announced this protection for India in October 2024. The block does not prove that an app is malicious, but you should not work around it.",
+    read: "4 min",
+    sections: [
+      {
+        heading: "The four permissions behind the block",
+        paragraphs: [
+          "Google names four. Each has honest uses, and each can also expose a one-time password or your screen.",
+          "| Permission | What it allows | Why it is risky |\n|---|---|---|\n| RECEIVE_SMS | Sees texts as they arrive | Can catch an OTP |\n| READ_SMS | Reads stored texts | Can read older bank messages |\n| Notification listener | Reads notifications from other apps | Can read an OTP shown in an alert |\n| Accessibility | Reads and controls the screen | Can watch or act inside other apps |",
+          "Google said these permissions are \"frequently abused by fraudsters to intercept one-time passwords via SMS or notifications, as well as spy on screen content.\"",
+        ],
+      },
+      {
+        heading: "Which installs are affected",
+        paragraphs: [
+          "The check applies to apps from what Google calls internet-sideloading sources: web browsers, messaging apps and file managers. An APK from a website, a WhatsApp message or a Telegram group falls into that group.",
+          "Google's developer page gives this wording for the prompt, under the heading \"App blocked to protect your device\":",
+          "“This app can request access to sensitive data. This can increase the risk of identity theft or financial fraud.”",
+        ],
+      },
+      {
+        heading: "Is it active in India now?",
+        paragraphs: [
+          "Google announced the India pilot on 3 October 2024 and said it would roll out gradually to Android devices with Google Play services. Its current developer page says only that the protection is active in \"select markets\", without listing them. We could not find an official page that confirms India's status today, so your phone may behave differently from someone else's.",
+        ],
+      },
+      {
+        heading: "What to do when an install is blocked",
+        paragraphs: [
+          "Do not turn off Play Protect because a website or a chat agent tells you to. Google recommends keeping it on. To check, open the Play Store, tap your profile icon, then **Play Protect**, then **Settings**.",
+        ],
+        bullets: [
+          "**Stop and read the prompt.** Note the app name and the reason given.",
+          "**Ask whether the app needs that access.** A card game has no clear need to read your texts. Our [permissions guide](/apk-guides/android-app-permissions/) explains each one.",
+          "**Check where the file came from.** Use the [APK source guide](/apk-guides/how-to-check-apk-source/) and compare the [signer](/apk-guides/how-to-check-apk-signer/).",
+          "**Delete the file if anything is unclear.** A missing game costs you less than a stolen OTP.",
+        ],
+      },
+      {
+        heading: "Three blocks that look alike",
+        paragraphs: [
+          "| What you see | Likely cause |\n|---|---|\n| \"App blocked to protect your device\" | Play Protect check covered here |\n| App cannot install on Android 14 or later | [Old target API level](/apk-guides/android-minimum-target-api-level-block/) |\n| Developer is not verified | [Android developer verification](/apk-guides/android-developer-verification/) |",
+          "App developers who think a block is wrong can reduce the permissions they request, then file an appeal with Google. Google's pages do not describe a way for users to override this block.",
+        ],
+      },
+      {
+        heading: "Sources",
+        paragraphs: [
+          "These Google pages were read on 14 December 2026.",
+        ],
+        bullets: [
+          "[Google India Blog, 3 October 2024: enhanced fraud protection pilot](https://blog.google/intl/en-in/products/launching-enhanced-fraud-protection-pilot-in-india/)",
+          "[Google for Developers: Play Protect warning guidance](https://developers.google.com/android/play-protect/warning-dev-guidance)",
+          "[Google Play Help: use Google Play Protect](https://support.google.com/googleplay/answer/2812853)",
+        ],
+      },
+    ],
+    checklist: [
+      "Read the prompt and noted the app name",
+      "Asked why the app needs SMS, notification or accessibility access",
+      "Checked where the file came from",
+      "Compared the signer with a trusted copy",
+      "Left Play Protect switched on",
+      "Deleted the file if anything stayed unclear",
+    ],
+    faqs: [
+      ["Why did Play Protect block my app?", "If it came from a browser, messaging app or file manager and asks for SMS, notification or accessibility access, Play Protect may block it to prevent financial fraud."],
+      ["Does a Play Protect block mean the app is a virus?", "Not by itself. This check looks at the permissions an app requests and where it came from. It is still a good reason not to install it."],
+      ["Should I turn off Play Protect to install an APK?", "No. Google recommends keeping it on. Being told to switch it off by a website or a stranger is a warning sign."],
+      ["Which permissions trigger the block?", "Google names RECEIVE_SMS, READ_SMS, notification listener access and accessibility services."],
+    ],
+    datePublished: "2026-12-14",
+    dateModified: "2026-12-14",
+    seoTitle: "Play Protect Blocked an App in India? Why It Happens",
+    seoDescription: "Play Protect can block a sideloaded APK that asks for SMS, notification or accessibility access. See the four permissions and what to do next.",
   },
   "spin-dost-launch": {
     slug: "spin-dost-launch",

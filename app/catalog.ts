@@ -313,6 +313,13 @@ const handAuthoredGuides = [
     summary: "Yono Rummy, Yono 777, Yono Arcade, Yono Slots, Yono VIP and Yono Games share a name with SBI's YONO banking app and nothing else. Why the overlap exists, and how to tell them apart.",
     read: "7 min",
   },
+  {
+    slug: "play-protect-blocked-app-india",
+    number: "16",
+    title: "Why Play Protect Blocks Some APK Installs in India",
+    summary: "Google can stop an APK from outside the Play Store when it asks for SMS, notification or accessibility access. What the block means, and what to do next.",
+    read: "4 min",
+  },
 ];
 
 export const guides = [...handAuthoredGuides, ...generatedGuideIndexEntries];
