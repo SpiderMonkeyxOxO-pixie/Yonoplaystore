@@ -320,6 +320,13 @@ const handAuthoredGuides = [
     summary: "Google can stop an APK from outside the Play Store when it asks for SMS, notification or accessibility access. What the block means, and what to do next.",
     read: "4 min",
   },
+  {
+    slug: "yono-apps-on-iphone",
+    number: "17",
+    title: "Can You Install Yono Apps on an iPhone?",
+    summary: "Yono apps come as APK files, which an iPhone cannot install. What we found on 65 Yono download pages, and what an \"iOS download\" button really is.",
+    read: "4 min",
+  },
 ];
 
 export const guides = [...handAuthoredGuides, ...generatedGuideIndexEntries];

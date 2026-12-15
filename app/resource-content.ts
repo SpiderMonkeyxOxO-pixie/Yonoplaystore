@@ -41,7 +41,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       {
         heading: "APK describes the package—not its trustworthiness",
         paragraphs: [
-          "An APK bundles the code, resources and configuration Android needs to install an app. When you tap an APK, Android reads that package and asks whether the device should allow the installation.",
+          "An APK bundles the code, resources and configuration Android needs to install an app. When you tap an APK, Android reads that package and asks whether the device should allow the installation. An iPhone cannot read an APK at all; see [Yono apps on iPhone](/apk-guides/yono-apps-on-iphone/).",
           "Two files can display the same app name and icon while containing different code. That is why a familiar brand image cannot replace a check of the download source, package identity and signing information.",
         ],
       },
@@ -82,7 +82,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       {
         heading: "Begin before the download",
         paragraphs: [
-          "Installation is the final step, not the first check. Confirm that the page identifies a publisher, explains what the app is, provides readable terms and privacy information, and does not pressure you to disable broad security controls.",
+          "Installation is the final step, not the first check. Confirm that the page identifies a publisher, explains what the app is, provides readable terms and privacy information, and does not pressure you to disable broad security controls. These steps are for Android only, because [an iPhone cannot install an APK](/apk-guides/yono-apps-on-iphone/).",
           "Save the full source URL. A shortened link or forwarded message can hide the final host and makes it harder to understand who is responsible for the file.",
         ],
       },
@@ -829,6 +829,95 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
     dateModified: "2026-12-14",
     seoTitle: "Play Protect Blocked an App in India? Why It Happens",
     seoDescription: "Play Protect can block a sideloaded APK that asks for SMS, notification or accessibility access. See the four permissions and what to do next.",
+  },
+  "yono-apps-on-iphone": {
+    slug: "yono-apps-on-iphone",
+    code: "APK / 17",
+    image: "/articles/yono-apps-on-iphone-featured.webp",
+    imageAlt: "A phone with a round slot beside a parcel marked with a robot icon that does not fit it",
+    eyebrow: "iPhone and iOS",
+    title: "Can You Install Yono Apps on an iPhone?",
+    summary: "Yono apps come as APK files, which an iPhone cannot install. What we found on 65 Yono download pages, and what an \"iOS download\" button really is.",
+    directAnswer: "No. Yono apps come as APK files, and APK is an Android format that an iPhone cannot open or install. On 15 December 2026 we opened 65 Yono download pages as an iPhone and none of them linked to the App Store. If a page shows an \"iOS\" button, find out what it actually does before you tap anything else.",
+    read: "4 min",
+    sections: [
+      {
+        heading: "Why an APK will not open on an iPhone",
+        paragraphs: [
+          "An APK is an Android app package. An iPhone installs apps in Apple's own format, and in India it gets them from the App Store. Renaming the file does nothing, and so-called APK-to-iOS converters do not change that. See [what an APK is](/apk-guides/what-is-an-apk/) for what the file contains.",
+        ],
+      },
+      {
+        heading: "What we found on 65 Yono download pages",
+        paragraphs: [
+          "We loaded the current download page of every Yono app in our link records that still opened, using an iPhone Safari browser identity.",
+          "| Check, 15 December 2026 | Pages |\n|---|---|\n| Download pages that opened | 65 |\n| Linked to the App Store | 0 |\n| Linked to TestFlight | 0 |\n| Offered a configuration profile (.mobileconfig) | 0 |\n| Used Apple's direct install link (itms-services) | 0 |\n| Carried Apple's \"web app capable\" tag | 61 |",
+          "That tag lets a page open full screen after you save it to the Home Screen. It does not show that a game can be played in the browser, and we did not test that. We checked only the page as it first loads, so a button added later by a script would not appear here.",
+          "The State Bank of India's banking app is also called YONO and is on the App Store. It has nothing to do with these games. Our guide on [Yono apps and SBI's YONO](/apk-guides/are-yono-apps-connected-to-sbi-yono/) explains the name clash.",
+        ],
+      },
+      {
+        heading: "Three things an \"iOS download\" button can be",
+        paragraphs: [
+          "**A Home Screen shortcut.** Safari's Share menu has \"Add to Home Screen\". It saves the website with an icon. Nothing is installed and Apple reviews nothing. Treat it exactly as you would treat the website, including where you type a phone number or payment details.",
+          "**A configuration profile.** Your iPhone shows \"Profile Downloaded\", and installed profiles appear in Settings > General > VPN & Device Management. Profiles are for things such as work email, VPN and device management. Apple notes that deleting a profile also removes the settings, apps and data that came with it. A game does not need one. Do not install a profile from a game or download site.",
+          "**An \"enterprise\" app.** If an app will not open until you trust a developer under VPN & Device Management, it was signed through Apple's Developer Enterprise Program. Apple describes that programme as the way organisations build internal apps for their own staff. A public game should not reach you through it.",
+        ],
+      },
+      {
+        heading: "Can an iPhone use other app stores in India?",
+        paragraphs: [
+          "Not as of 15 December 2026. Apple allows apps from outside the App Store only in two places:",
+        ],
+        bullets: [
+          "**European Union:** approved alternative marketplaces on iOS 17.4 or later, and downloads from developer websites on iOS 17.5 or later. Apple says you need to be in the EU.",
+          "**Japan:** Apple-authorised marketplaces from iOS 26.2.",
+        ],
+      },
+      {
+        heading: "What to do instead",
+        paragraphs: [
+          "India is not on either list above, so an Indian iPhone has no approved way to install an app that is not on the App Store.",
+        ],
+        bullets: [
+          "If a Yono app exists only as an APK, there is no iPhone version of it. An Android phone is the only place that APK will install.",
+          "Never install a profile or trust an \"enterprise developer\" to make a game work.",
+          "If you use an operator's website instead, [check the address](/apk-guides/how-to-check-apk-source/) first, and never share an OTP.",
+          "These apps are for adults aged 18 and over, and real-money games can lose you money.",
+        ],
+      },
+      {
+        heading: "Sources",
+        paragraphs: [
+          "These Apple pages were read on 15 December 2026.",
+        ],
+        bullets: [
+          "[Apple: Install a configuration profile on your iPhone, iPad or Apple Vision Pro](https://support.apple.com/en-us/102400)",
+          "[Apple: Install or remove configuration profiles on iPhone](https://support.apple.com/guide/iphone/install-or-remove-configuration-profiles-iph6c493b19/ios)",
+          "[Apple: Install custom enterprise apps on iOS, iPadOS and visionOS](https://support.apple.com/en-in/118254)",
+          "[Apple: About alternative app distribution in the European Union](https://support.apple.com/en-mide/118110)",
+          "[Apple Developer: Changes to iOS in Japan](https://developer.apple.com/news/?id=074b3wzz)",
+        ],
+      },
+    ],
+    checklist: [
+      "Confirmed the app is offered only as an APK",
+      "Did not install a configuration profile",
+      "Did not trust an enterprise developer for a game",
+      "Checked the website address before signing in",
+      "Never shared an OTP",
+    ],
+    faqs: [
+      ["Can I install a Yono APK on an iPhone?", "No. APK files only install on Android. An iPhone cannot open them, whatever app or converter you use."],
+      ["Is there a Yono game app on the App Store?", "None of the 65 Yono download pages we checked on 15 December 2026 linked to one. The YONO app that is on the App Store is the State Bank of India's banking app, which is unrelated."],
+      ["Is \"Add to Home Screen\" safe for a Yono site?", "It is only a bookmark with an icon, so it adds no new risk. It also adds no protection. The site is exactly as trustworthy as it was in Safari."],
+      ["What does \"Untrusted Enterprise Developer\" mean?", "The app was signed through Apple's enterprise programme, which is meant for an organisation's internal apps. Do not trust the developer to open a game."],
+      ["Can I play Yono games on an iPad or Mac?", "Not as an APK. iPads and Macs cannot install Android packages either."],
+    ],
+    datePublished: "2026-12-15",
+    dateModified: "2026-12-15",
+    seoTitle: "Yono Apps on iPhone: Why APKs Won't Install on iOS",
+    seoDescription: "An APK cannot be installed on an iPhone. We opened 65 Yono download pages as an iPhone: none linked to the App Store. What \"iOS\" buttons really do.",
   },
   "spin-dost-launch": {
     slug: "spin-dost-launch",
