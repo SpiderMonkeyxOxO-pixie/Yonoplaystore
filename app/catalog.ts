@@ -327,6 +327,13 @@ const handAuthoredGuides = [
     summary: "Yono apps come as APK files, which an iPhone cannot install. What we found on 65 Yono download pages, and what an \"iOS download\" button really is.",
     read: "4 min",
   },
+  {
+    slug: "kkk-rummy-launch",
+    number: "18",
+    title: "KKK Rummy: Launch Date and What Is Still Unknown",
+    summary: "KKK Rummy is due on 21 December 2026 at 8:00 AM IST. Until then there is no download link, bonus or game list to check.",
+    read: "3 min",
+  },
 ];
 
 export const guides = [...handAuthoredGuides, ...generatedGuideIndexEntries];

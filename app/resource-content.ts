@@ -919,6 +919,72 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
     seoTitle: "Yono Apps on iPhone: Why APKs Won't Install on iOS",
     seoDescription: "An APK cannot be installed on an iPhone. We opened 65 Yono download pages as an iPhone: none linked to the App Store. What \"iOS\" buttons really do.",
   },
+  "kkk-rummy-launch": {
+    slug: "kkk-rummy-launch",
+    code: "NEW / 18",
+    image: "/articles/kkk-rummy-launch-featured.webp",
+    imageAlt: "KKK Rummy app icon: gold KKK lettering above the word RUMMY on slot-machine reels, on a green background",
+    eyebrow: "Pre-launch record",
+    title: "KKK Rummy: Launch Date and What Is Still Unknown",
+    summary: "KKK Rummy is due on 21 December 2026 at 8:00 AM IST. Until then there is no download link, bonus or game list to check.",
+    directAnswer: "KKK Rummy is set to launch on 21 December 2026 at 8:00 AM IST. That date is the only detail we can confirm. As of 16 December 2026 there is no download link, website address, operator name, game list, welcome bonus or promo code. Anything offering one of these before launch has nothing official to be checked against, so wait.",
+    read: "3 min",
+    sections: [
+      {
+        heading: "What we know on 16 December",
+        paragraphs: [
+          "Only the launch time: **21 December 2026, 8:00 AM IST**. The download source, the company behind the app, its games and any new-account offer have not been announced. Each one goes on this page only after we can check it at the source.",
+        ],
+      },
+      {
+        heading: "The icon says rummy, but also shows slot reels",
+        paragraphs: [
+          "The KKK Rummy icon spells RUMMY across a row of slot-machine reels. A name or a picture is not a game list. Do not assume KKK Rummy is a card-only app, or that it has slots, until the app itself shows what it offers.",
+        ],
+      },
+      {
+        heading: "Before 21 December: what to ignore",
+        paragraphs: [
+          "Until launch, treat each of these as unverified:",
+        ],
+        bullets: [
+          "**An APK file named KKK Rummy.** There is no official file yet to compare its [package name and signer](/apk-guides/how-to-check-apk-signer/) against.",
+          "**A bonus amount or promo code.** None has been announced.",
+          "**A request for an OTP or a deposit to \"reserve\" an account.** No pre-registration has been announced.",
+        ],
+      },
+      {
+        heading: "First checks after launch",
+        paragraphs: [
+          "When a link does appear, run the same checks we use for every other record in this catalog:",
+        ],
+        bullets: [
+          "**Where the link ends up.** Follow any redirect and note the final domain. Our [source-check guide](/apk-guides/how-to-check-apk-source/) shows how.",
+          "**Who runs it.** Look for an operator name in the terms and privacy policy, and check that it matches the site.",
+          "**Bonus terms in the app itself.** A figure in a forwarded message is not the offer.",
+          "**Age and law.** If KKK Rummy involves real money, it is for adults aged 18 and over, only where lawful. See [responsible gaming](/responsible-gaming/) for limits and warning signs.",
+        ],
+      },
+      {
+        heading: "When this page changes",
+        paragraphs: [
+          "We will update this record after launch with whatever we could verify, and say plainly what is still missing.",
+        ],
+      },
+    ],
+    checklist: ["Launch time confirmed (21 Dec 2026, 8:00 AM IST)", "Download link not published", "Operator not named", "Game list not confirmed", "Bonus and promo code not announced"],
+    faqs: [
+      ["When does KKK Rummy launch?", "On 21 December 2026 at 8:00 AM IST. This page will be updated after launch."],
+      ["Is there a KKK Rummy APK yet?", "Not an official one. As of 16 December 2026 no download link has been published, so a file using the name now cannot be checked against a real source."],
+      ["Is KKK Rummy only a rummy app?", "That is not confirmed. The name says rummy and the icon shows slot reels, but no game list has been published."],
+      ["Does KKK Rummy have a welcome bonus or promo code?", "None has been announced. Treat any figure or code you see before launch as unverified."],
+      ["Is Yono Play Store connected to KKK Rummy?", "No. Yono Play Store is an independent catalog. We do not run, host or control KKK Rummy."],
+    ],
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16",
+    seoTitle: "KKK Rummy Launch Date: 21 December 2026, 8 AM IST",
+    seoDescription: "KKK Rummy launches 21 December 2026 at 8:00 AM IST. No APK, download link, bonus or game list is confirmed yet. What is known, and what to check after launch.",
+  },
   "spin-dost-launch": {
     slug: "spin-dost-launch",
     code: "NEW / 11",
