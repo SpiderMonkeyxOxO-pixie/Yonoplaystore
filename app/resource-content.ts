@@ -927,7 +927,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
     eyebrow: "Pre-launch record",
     title: "KKK Rummy: Launch Date and What Is Still Unknown",
     summary: "KKK Rummy is due on 21 December 2026 at 8:00 AM IST. Until then there is no download link, bonus or game list to check.",
-    directAnswer: "KKK Rummy is set to launch on 21 December 2026 at 8:00 AM IST. That date is the only detail we can confirm. As of 16 December 2026 there is no download link, website address, operator name, game list, welcome bonus or promo code. Anything offering one of these before launch has nothing official to be checked against, so wait.",
+    directAnswer: "KKK Rummy has a launch slot of 8:00 AM IST on 21 December 2026. That date is the only detail we can confirm. As of 16 December 2026 there is no download link, website address, operator name, game list, welcome bonus or promo code. Anything offering one of these before launch has nothing official to be checked against, so wait.",
     read: "3 min",
     sections: [
       {
@@ -977,7 +977,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       ["When does KKK Rummy launch?", "On 21 December 2026 at 8:00 AM IST. This page will be updated after launch."],
       ["Is there a KKK Rummy APK yet?", "Not an official one. As of 16 December 2026 no download link has been published, so a file using the name now cannot be checked against a real source."],
       ["Is KKK Rummy only a rummy app?", "That is not confirmed. The name says rummy and the icon shows slot reels, but no game list has been published."],
-      ["Does KKK Rummy have a welcome bonus or promo code?", "None has been announced. Treat any figure or code you see before launch as unverified."],
+      ["Does KKK Rummy have a welcome bonus or promo code?", "None has been announced. A bonus amount or code circulating before 21 December has no official source to match it against, so do not rely on it."],
       ["Is Yono Play Store connected to KKK Rummy?", "No. Yono Play Store is an independent catalog. We do not run, host or control KKK Rummy."],
     ],
     datePublished: "2026-12-16",
