@@ -154,6 +154,8 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
   },
 
   "yono-rummy": {
+    image: "/articles/day-01-yono-rummy-featured.webp",
+    imageAlt: "Yono Rummy app record: APK source and domain checks illustration",
     directAnswer:
       "Yono Rummy is catalogued here as a rummy and card-game record. Both “Yono” and “Rummy” are generic, widely reused words across unrelated apps, so the name alone does not identify one operator. Its supplied download source is `yonorummy044.com` — a numbered domain, not a plain `yonorummy.com`.",
     sections: [
@@ -188,7 +190,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
         paragraphs: [
           "A rummy account typically requires a phone number and OTP at minimum. Find out which organisation actually receives that information and whether its privacy terms offer a working correction or deletion route before registering. Never share an OTP, UPI PIN or device unlock code with anyone claiming to need it for verification.",
           "Separately, read the written table-entry and bonus rules before adding money. A displayed table balance, bonus credit or promotional reward is not automatically the same as withdrawable cash — the app's own terms, not the display, determine how and when a balance becomes payable, including any minimum, fee or verification step.",
-          "Rules for real-money rummy also vary by Indian state and have changed recently. Listing in this catalog does not establish that paid play is permitted where you live — check current official guidance before participating.",
+          "Since 1 May 2026, offering online money games and advertising them have been banned across India under the Promotion and Regulation of Online Gaming Act, 2025, whether the game is based on skill or chance. Listing in this catalog does not mean paid play is permitted where you live.",
         ],
       },
     ],
@@ -196,15 +198,17 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       ["Does the name “Yono Rummy” mean this app is tied to one specific publisher?", "No. “Yono” and “Rummy” are both generic, widely reused words, including elsewhere in this same catalog. Match the full name, icon, domain and developer identity together rather than relying on either word alone."],
       ["Why does the download link say yonorummy044.com instead of yonorummy.com?", "Operators in this space often publish through numbered mirror domains that change over time. The number is part of how the destination is currently reachable; it does not by itself confirm or disprove who operates it."],
       ["Is a table balance shown in Yono Rummy the same as withdrawable money?", "Not necessarily. A displayed balance, bonus credit or promotional reward is a status, not a guaranteed payout. Read the app's written terms for how it converts to an actual withdrawal, including any minimum, fee or verification step."],
-      ["Is Yono Rummy legal to play for real money in India?", "Rules for real-money rummy vary by Indian state and have changed recently. Listing in this catalog does not establish that paid play is permitted where you live — check current official guidance first."],
+      ["Is Yono Rummy legal to play for real money in India?", "No. Since 1 May 2026, offering online money games and advertising them have been banned across India under the Promotion and Regulation of Online Gaming Act, 2025, and that includes rummy. Listing in this catalog does not mean paid play is permitted where you live."],
     ],
     datePublished: "2026-11-19",
-    dateModified: "2026-11-19",
+    dateModified: "2026-12-19",
     seoTitle: "Yono Rummy APK: Domain, Identity and Withdrawal-Term Checks",
     seoDescription: "Yono Rummy app record: why its download source is a numbered domain, what the generic Yono/Rummy name does and doesn't confirm, APK checks, account privacy and table-rule guidance.",
   },
 
   "yono-arcade": {
+    image: "/articles/day-12-yono-arcade-featured.webp",
+    imageAlt: "Yono Arcade app record: APK source and domain checks illustration",
     directAnswer:
       "Yono Arcade is catalogued here as an arcade and multi-game record. Its supplied download source is `yonoofficial1.com` — and the word “official” appearing in a domain name is not, by itself, evidence that Google, a publisher or any authority has verified it as such.",
     sections: [
@@ -973,6 +977,8 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
   },
 
   "jaiho-777": {
+    image: "/articles/day-14-jaiho-777-featured.webp",
+    imageAlt: "Jaiho 777 app record: APK source and related Jaiho records illustration",
     directAnswer:
       "Jaiho 777 is catalogued here as an arcade and multi-game record. It sits at the intersection of two name-families already documented in this catalog: the “777” family (Yono 777, 777 Game, Hindi 777, YN 777) and the “Jaiho” family of seven records (see the [Jaiho apps collection](/collections/jaiho-apps/)). Neither the digits nor the prefix alone identify who operates it. Its supplied download source is `jaiho77790.com` — a numbered mirror domain.",
     sections: [
@@ -1013,6 +1019,8 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
     seoDescription: "Jaiho 777 app record: how it differs from the 777-named and Jaiho-named apps in this catalog, the jaiho77790.com numbered mirror source, APK and payment checks.",
   },
   "jaiho-rummy": {
+    image: "/articles/day-32-jaiho-rummy-featured.webp",
+    imageAlt: "Jaiho Rummy app record: APK download source and agent links illustration",
     directAnswer:
       "Jaiho Rummy is catalogued here as a rummy and card-game record. It shares the “Jaiho” prefix with six other separately operated records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)) and the “Rummy” suffix with many other unrelated records. Its supplied download source, `jaihorummyagent.club`, names itself as an agent domain on an uncommon `.club` ending.",
     sections: [

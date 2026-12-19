@@ -104,10 +104,14 @@ const appDownloadUrls: Partial<Record<string, string>> = {
 function app(slug: string, name: string, category: AppCategory): AppRecord {
   const baseEditorial = appEditorial[slug];
   if (!baseEditorial) throw new Error(`Missing editorial profile for ${slug}`);
-  // generatedAppArticles is server-only output from the content pipeline (gitignored, not in
-  // git); handAuthoredAppArticles is the git-tracked equivalent for records the pipeline hasn't
-  // reached. If the pipeline ever does process one of those slugs, its output takes precedence.
-  const article = generatedAppArticles[slug] ?? handAuthoredAppArticles[slug];
+  // generatedAppArticles is filled in on the server by the content pipeline (the git copy is an
+  // empty stub); handAuthoredAppArticles is tracked in git. When a record has both, the most
+  // recently modified article wins, so an older pipeline article never hides a newer one.
+  const generated = generatedAppArticles[slug];
+  const handAuthored = handAuthoredAppArticles[slug];
+  const article = generated && handAuthored
+    ? (handAuthored.dateModified > generated.dateModified ? handAuthored : generated)
+    : generated ?? handAuthored;
   const editorial: AppEditorial = article ? { ...baseEditorial, article } : baseEditorial;
   const words = name.replace(/[^a-zA-Z0-9 ]/g, " ").split(/\s+/).filter(Boolean);
   const mark = words.length === 1 ? words[0].slice(0, 2).toUpperCase() : words.map((word) => word[0]).join("").slice(0, 2).toUpperCase();
