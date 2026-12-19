@@ -441,7 +441,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       {
         heading: "Age, legal status and this link",
         paragraphs: [
-          "Cash Rummy is a real-money app bundling multiple game types, several of them chance-based. It is intended for adults aged 18+ only where lawful. Rules on online real-money games differ across India and have changed recently, including under the Promotion and Regulation of Online Gaming Act, 2025 and state laws; listing a launch here does not mean the app, or every game bundled inside it, is lawful in your location. Check current official guidance before registering or paying.",
+          "Cash Rummy is a real-money app bundling multiple game types, several of them chance-based. It is intended for adults aged 18+ only where lawful. Since 1 May 2026, the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games across India, whether they rely on skill or chance, so none of the ten bundled games can lawfully be offered for money there. Listing the launch here does not change that.",
           "The download link above is a referral link, and Yono Play Store may receive a benefit if a visitor registers through it. See the [affiliate disclosure](/affiliate-disclosure/) page for the full policy, and the [responsible gaming](/responsible-gaming/) page for limits and warning signs before you play.",
           "If a transfer or withdrawal through this or any other app appears deceptive or unauthorized, preserve the URL, messages and transaction details, then contact your bank and report it at cybercrime.gov.in or by calling 1930.",
         ],
@@ -500,7 +500,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       {
         heading: "Age, legal status and this link",
         paragraphs: [
-          "123 Rummy is a real-money rummy app. It is intended for adults aged 18+ only where lawful. Rules on online real-money games differ across India and have changed recently, including under the Promotion and Regulation of Online Gaming Act, 2025 and state laws; listing a launch here does not mean the app is lawful in your location. Check current official guidance before registering or paying.",
+          "123 Rummy is a real-money rummy app. It is intended for adults aged 18+ only where lawful. India has banned online money games, rummy included, since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. The app launched after that date, and listing it here does not mean it is lawful in your location.",
           "The download link above is a referral link, and Yono Play Store may receive a benefit if a visitor registers through it. See the [affiliate disclosure](/affiliate-disclosure/) page for the full policy, and the [responsible gaming](/responsible-gaming/) page for limits and warning signs before you play.",
           "If a transfer or withdrawal through this or any other app appears deceptive or unauthorized, preserve the URL, messages and transaction details, then contact your bank and report it at cybercrime.gov.in or by calling 1930.",
         ],
@@ -569,7 +569,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       {
         heading: "Age, legality and this link",
         paragraphs: [
-          "Rush Gala is a multi-game casino-style platform covering slots, fishing, fly and roulette. It is intended for adults aged 18+ only where lawful. Rules on online real-money games differ across India and have changed recently, including under the Promotion and Regulation of Online Gaming Act, 2025 and state laws; listing a launch here does not mean the app is lawful in your location. Check current official guidance before registering or paying.",
+          "Rush Gala is a multi-game casino-style platform covering slots, fishing, fly and roulette. It is intended for adults aged 18+ only where lawful. Online money games of this kind have been banned throughout India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. A live download link does not mean the app is lawful in your location.",
           "The download link above is a referral link, and Yono Play Store may receive a benefit if a visitor registers through it. See the [affiliate disclosure](/affiliate-disclosure/) page for the full policy, and the [responsible gaming](/responsible-gaming/) page for limits and warning signs before you play.",
           "If a transfer or withdrawal through this or any other app appears deceptive or unauthorized, preserve the URL, messages and transaction details, then contact your bank and report it at cybercrime.gov.in or by calling 1930.",
         ],
@@ -1123,7 +1123,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       {
         heading: "Age, legality and this link",
         paragraphs: [
-          "Spin Dost is intended for adults aged 18+ only where lawful. Rules on online real-money games differ across India and have changed recently, including under the Promotion and Regulation of Online Gaming Act, 2025 and state laws; listing a launch here does not mean the app is lawful in your location. Check current official guidance before registering or paying.",
+          "Spin Dost is intended for adults aged 18+ only where lawful. If it takes deposits or stakes for a money prize, it falls under the ban on online money games that has applied across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. This record does not mean the app is lawful in your location.",
           "The download link above is a referral link, and Yono Play Store may receive a benefit if a visitor registers through it. See the [affiliate disclosure](/affiliate-disclosure/) page for the full policy, and the [responsible gaming](/responsible-gaming/) page for limits and warning signs before you play.",
           "If a transfer or withdrawal through this or any other app appears deceptive or unauthorized, preserve the URL, messages and transaction details, then contact your bank and report it at cybercrime.gov.in or by calling 1930.",
         ],
