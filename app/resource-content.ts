@@ -919,6 +919,104 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
     seoTitle: "Yono Apps on iPhone: Why APKs Won't Install on iOS",
     seoDescription: "An APK cannot be installed on an iPhone. We opened 65 Yono download pages as an iPhone: none linked to the App Store. What \"iOS\" buttons really do.",
   },
+  "is-there-a-yono-store-app": {
+    slug: "is-there-a-yono-store-app",
+    code: "APK / 19",
+    image: "/articles/is-there-a-yono-store-app-featured.webp",
+    imageAlt: "A question mark above three separate paths leading to a parcel, a web page window and a bank building",
+    eyebrow: "Store-name check",
+    title: "Is There a \"Yono Store\" App?",
+    summary: "No app or official store called Yono Store turned up in our 19 December 2026 check. What the name usually means, and how to tell a real Play listing from a copy.",
+    directAnswer: "No. We searched Google Play on 19 December 2026 and found no app called \"Yono Store\", and we know of no official store for Yono-named games. The name is mostly used by websites that collect download links for those games. YONO SBI, the State Bank of India's banking app, is a separate product. This site, Yono Play Store, is a catalog. It is not Google Play and it does not host APK files.",
+    read: "4 min",
+    sections: [
+      {
+        heading: "What a search for \"Yono Store\" returns",
+        paragraphs: [
+          "We searched Google Play for \"yono store\" on 19 December 2026 and read the first 13 results.",
+          "| Google Play search, 19 December 2026 | Found |\n|---|---|\n| An app called \"Yono Store\" | None |\n| Apps from the State Bank of India group | 5, including YONO SBI |\n| Apps called \"Yono Rummy\" | 2, from two different developers |\n| Other apps with \"Yono\" in the name | 3, including one called \"All Yono Game App\" |",
+          "We ran the search from a computer. Google Play results change with the device, the region and the day, so yours may differ. We have not linked either Yono Rummy listing to the [Yono Rummy record](/apps/yono-rummy/) in this catalog.",
+          "A web search for the same words gave mostly pages titled \"all yono store\". Several sat in folders inside websites that have nothing to do with games, such as a university's. We did not open them and do not link to them. A game download page hidden inside an unrelated organisation's website is a reason to close the tab.",
+        ],
+      },
+      {
+        heading: "What people usually mean by \"Yono Store\"",
+        paragraphs: [
+          "The name gets attached to three different things.",
+        ],
+        bullets: [
+          "**A download-link website.** Many sites list Yono-named games with a Download APK button for each, and some call themselves the \"All Yono Store\". Different people run them. A listing on one of these sites does not show that anyone checked the app or the file behind the button.",
+          "**SBI's banking app.** YONO SBI belongs to the State Bank of India. On Google Play, and on Apple's App Store in India, it is listed as \"YONO SBI: Banking, UPI & Pay\", and the Google Play developer is State Bank of India. It is a bank app, not a game store. Our guide on [Yono-named apps and SBI's YONO](/apk-guides/are-yono-apps-connected-to-sbi-yono/) explains the name clash.",
+          "**Google Play, plus the word Yono.** If you were looking for Yono games on the Play Store, note that the download buttons in this catalog open the operators' own websites, not Google Play.",
+        ],
+      },
+      {
+        heading: "Is this site the Yono Store?",
+        paragraphs: [
+          "No. Yono Play Store is an independent catalog. It is not Google Play, and it has no connection with Google, YONO SBI or the State Bank of India. It does not host APK files.",
+          "Each app record's Download APK button opens a third-party website, and these buttons are referral links. Our [affiliate disclosure](/affiliate-disclosure/) explains how that works. A record tells you what we know about an app. It does not mean we checked the file, the operator or the payments.",
+        ],
+      },
+      {
+        heading: "How to tell a real Play Store listing from a lookalike",
+        paragraphs: [
+          "Store-style download pages often copy the look of Google Play. These checks take a minute.",
+        ],
+        bullets: [
+          "**The address.** Google Play on the web is at play.google.com. A page with Play's look on any other address is not Google Play, however familiar it seems.",
+          "**The button.** On Google Play you tap Install and the Play Store installs the app. If a button makes your browser save a file ending in .apk, you are on a download site, not Google Play.",
+          "**The developer.** Read the developer name under the app title. Our search found two different developers using the title \"Yono Rummy\", so a title on its own proves little.",
+          "**The package name.** In a Google Play web address, the part after id= is the app's package name. YONO SBI's is com.sbi.lotusintouch. Two apps on Google Play can share a title, but not a package name.",
+          "**Banking details.** Install YONO SBI only from Google Play or the App Store, and check that the developer is State Bank of India. Never type a bank password, card PIN or banking OTP into a game app.",
+        ],
+      },
+      {
+        heading: "If you already have an APK",
+        paragraphs: [
+          "A file from a download site needs more checking than a Play listing. Start with [how to check an APK source](/apk-guides/how-to-check-apk-source/) and [how to tell similar Yono app names apart](/apk-guides/yono-app-name-lookalikes/). If Android warns you about the file, read the warning and do not switch off your phone's protection to get past it.",
+        ],
+      },
+      {
+        heading: "Online money games and the law",
+        paragraphs: [
+          "Many Yono-named apps are real-money rummy, slots or casino-style games. The Promotion and Regulation of Online Gaming Act, 2025 has been in force across India since 1 May 2026, together with rules the government notified on 22 April 2026. The framework bans online money games, whether they rely on skill, chance or both. It also bans advertising them and payments linked to them.",
+          "A store-style website listing a money game does not make that game legal to offer or advertise. Our [responsible gaming page](/responsible-gaming/) lists free help, including the Tele-MANAS helpline and the cybercrime number 1930.",
+        ],
+      },
+      {
+        heading: "Sources",
+        paragraphs: [
+          "These pages were read or checked on 19 December 2026.",
+        ],
+        bullets: [
+          "[Google Play: YONO SBI: Banking, UPI & Pay](https://play.google.com/store/apps/details?id=com.sbi.lotusintouch)",
+          "[Apple App Store (India): YONO SBI](https://apps.apple.com/in/app/yono-by-sbi/id1231393474)",
+          "[Google Play Help: Get Android apps and digital content from the Google Play Store](https://support.google.com/googleplay/answer/113409)",
+          "[All India Radio News, 1 May 2026: Online Gaming Rules, 2026 come into force](https://newsonair.gov.in/promotion-regulation-of-online-gaming-rules-2026-comes-into-force/)",
+          "[Android Developers: Set the application ID](https://developer.android.com/build/configure-app-module#set-application-id)",
+          "[SCC Online, 25 April 2026: Promotion and Regulation of Online Gaming Rules 2026](https://www.scconline.com/blog/post/2026/04/25/promotion-and-regulation-of-online-gaming-rules-2026-key-highlights/)",
+        ],
+      },
+    ],
+    checklist: [
+      "Checked that a Play page's address starts with play.google.com",
+      "Read the developer name, not only the app title",
+      "Did not treat a download-link website as an app store",
+      "Installed YONO SBI only from Google Play or the App Store",
+      "Never typed banking details into a game app",
+    ],
+    faqs: [
+      ["Is there an official Yono Store app?", "We found none. A Google Play search on 19 December 2026 returned no app called Yono Store, and we know of no official store for Yono-named games."],
+      ["Is Yono Play Store the same as Google Play?", "No. Yono Play Store is an independent catalog. It does not host APK files and has no connection with Google."],
+      ["Is YONO SBI an app store for Yono games?", "No. YONO SBI is the State Bank of India's banking app. On Google Play it is listed as \"YONO SBI: Banking, UPI & Pay\" by State Bank of India."],
+      ["How can I tell I am really on Google Play?", "The web address starts with play.google.com, and Install hands the app to the Play Store. A page that makes your browser download an .apk file is not Google Play."],
+      ["Are online money games allowed in India now?", "No. Since 1 May 2026, offering online money games and advertising them have been banned across India under the Promotion and Regulation of Online Gaming Act, 2025."],
+    ],
+    datePublished: "2026-12-19",
+    dateModified: "2026-12-19",
+    seoTitle: "Is There a Yono Store App? What the Name Really Means",
+    seoDescription: "No app called Yono Store came up on Google Play on 19 Dec 2026. What the name usually means, how SBI's YONO differs, and how to spot a lookalike page.",
+  },
   "kkk-rummy-launch": {
     slug: "kkk-rummy-launch",
     code: "NEW / 18",
@@ -1178,6 +1276,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
           "Confirm the source domain before downloading — see [How to Check an APK Download Source](/apk-guides/how-to-check-apk-source/).",
           "Check the installed package name and signer after installing — see [How to Check an APK's Package Name and Signer](/apk-guides/how-to-check-apk-signer/).",
           "Treat any request for SBI banking credentials inside a gaming app as a stop sign.",
+          "If a site calls itself a \"Yono Store\", read [Is there a Yono Store app?](/apk-guides/is-there-a-yono-store-app/) before you download anything.",
           "Open the individual catalog record for the specific Yono-named app before following any download link.",
         ],
       },

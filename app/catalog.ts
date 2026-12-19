@@ -334,6 +334,13 @@ const handAuthoredGuides = [
     summary: "KKK Rummy is due on 21 December 2026 at 8:00 AM IST. Until then there is no download link, bonus or game list to check.",
     read: "3 min",
   },
+  {
+    slug: "is-there-a-yono-store-app",
+    number: "19",
+    title: "Is There a \"Yono Store\" App?",
+    summary: "No app or official store called Yono Store turned up in our 19 December 2026 check. What the name usually means, and how to tell a real Play listing from a copy.",
+    read: "4 min",
+  },
 ];
 
 export const guides = [...handAuthoredGuides, ...generatedGuideIndexEntries];
