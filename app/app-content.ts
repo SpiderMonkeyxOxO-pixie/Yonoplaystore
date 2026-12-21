@@ -893,4 +893,17 @@ export const appEditorial: Record<string, AppEditorial> = {
     seoTitle: "Spin 777 APK Download, App and Safety Guide",
     seoDescription: "Review the Spin 777 app record: 7-7-7 pattern spin format, spin777-t.com download source, and why no bonus or promo code has been confirmed yet.",
   },
+  "kkk-rummy": {
+    summary: "An app record for KKK Rummy, live since 21 December 2026. Its operator, games, bonus and deposit limits are unconfirmed, so this page sets out the checks to run first.",
+    hero: "Searching for KKK Rummy? This record holds the download link supplied at launch and the checks worth running before you install it.",
+    directAnswer: "The Download APK button on this page opens the KKK Rummy link supplied at its 21 December 2026 launch (8:00 AM IST). That page is branded Saga Slots and offers a file named sagaslots; the operator confirmed it is the KKK Rummy link. Its operator, game list, bonus, deposit and withdrawal limits, app size and Play Store status are not confirmed. The [KKK Rummy launch guide](/apk-guides/kkk-rummy-launch/) records each detail as it is verified.",
+    identityFocus: "The KKK Rummy link lands on sagaslots22.com, a page branded Saga Slots whose title reads \"Join in KKK Rummy!\", and the APK it serves is named sagaslots. Expect the installed app to show the Saga Slots name, and treat any other site using the KKK Rummy name or icon as a separate source until shown otherwise.",
+    apkFocus: "Follow the link through every redirect before downloading. Record the Android package name and signing certificate, and compare both on later updates. No app size or version has been confirmed, so a file size on its own proves nothing.",
+    accountFocus: "If signup asks for a mobile number and an OTP, first read the privacy policy to see which company receives them and whether it explains how to correct or delete your data.",
+    paymentFocus: "No welcome bonus, promo code, minimum deposit or minimum withdrawal has been confirmed for KKK Rummy. Read those terms in the app's own account screens before adding money, and ignore figures passed around in chats or videos.",
+    localContext: "KKK Rummy is for adults aged 18+ and only where lawful. Whether its games rely on skill or chance makes no difference in India, where the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games since 1 May 2026.",
+    takeaway: "Treat KKK Rummy's operator, games and money terms as unknown, expect the Saga Slots name on the download page, and note the package signer before you install.",
+    seoTitle: "KKK Rummy APK: Download Link and Safety Checks",
+    seoDescription: "KKK Rummy app record: live since 21 Dec 2026, download link (Saga Slots page), and why its operator, games, bonus and deposit limits are unconfirmed.",
+  },
 };

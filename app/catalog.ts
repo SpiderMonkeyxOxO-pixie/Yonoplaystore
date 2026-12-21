@@ -99,6 +99,7 @@ const appDownloadUrls: Partial<Record<string, string>> = {
   "spin-rummy": "https://spinrummy.cx/?code=31X42Q6DH9P&t=1793332810",
   "spin-777": "https://spin777-t.com/?code=YLWAEF9UZ9W&t=1782473441",
   "yn-777": "https://www.y754.com/?code=4SWBALCES8G&t=1782476034",
+  "kkk-rummy": "https://www.sagaslots22.com/?code=LD5VVCWCXMS&t=1797826392",
 };
 
 function app(slug: string, name: string, category: AppCategory): AppRecord {
@@ -201,6 +202,7 @@ export const apps: AppRecord[] = [
   app("money-rummy", "Money Rummy", "Rummy"),
   app("spin-rummy", "Spin Rummy", "Rummy"),
   app("spin-777", "Spin 777", "Spin"),
+  app("kkk-rummy", "KKK Rummy", "Other"),
 ];
 
 export const categories = [
@@ -334,8 +336,8 @@ const handAuthoredGuides = [
   {
     slug: "kkk-rummy-launch",
     number: "18",
-    title: "KKK Rummy: Launch Date and What Is Still Unknown",
-    summary: "KKK Rummy is due on 21 December 2026 at 8:00 AM IST. Until then there is no download link, bonus or game list to check.",
+    title: "KKK Rummy Is Live: Download Link and Open Questions",
+    summary: "KKK Rummy opened on 21 December 2026. The download link is on its app record; its operator, games, bonus and deposit limits remain unconfirmed.",
     read: "3 min",
   },
   {
