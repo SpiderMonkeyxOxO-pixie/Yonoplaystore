@@ -210,10 +210,10 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
     image: "/articles/day-12-yono-arcade-featured.webp",
     imageAlt: "Yono Arcade app record: APK source and domain checks illustration",
     directAnswer:
-      "Yono Arcade is catalogued here as an arcade and multi-game record. Its supplied download source is `yonoofficial1.com` — and the word “official” appearing in a domain name is not, by itself, evidence that Google, a publisher or any authority has verified it as such.",
+      "Yono Arcade is catalogued here as an arcade and multi-game record. Its download button now opens `uonoreferral3.com`; this record earlier listed `yonoofficial1.com`. Neither domain name, including the word “official” in the earlier one, is by itself evidence that Google, a publisher or any authority has verified it as such.",
     sections: [
       {
-        heading: "Does “yonoofficial1.com” mean this is an officially verified source?",
+        heading: "Does “official” in Yono Arcade's earlier yonoofficial1.com domain mean it was verified?",
         paragraphs: [
           "No. A domain is simply a string of characters its registrant chose; including the word “official” in it is a naming decision, not a certification from Google, an app store or any other authority. The same caution applies to the trailing “1” in the domain, which reads as a numbered variant rather than a confirmed version marker.",
           "Treat the word “official” in a domain the same way you would treat “VIP”, “genuine” or “verified” elsewhere — as marketing language to verify independently, not as a claim this catalog record can confirm on its own.",
@@ -247,14 +247,14 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
     ],
     faqs: [
       ["Does the word “official” in yonoofficial1.com mean Google or a publisher verified this app?", "No. Including “official” in a domain name is a choice made by whoever registered it, not a certification from Google, an app store or any other authority. Verify the operator independently rather than relying on the domain name."],
-      ["Why does Yono Arcade's download source look different from a plain “yonoarcade.com” address?", "The supplied source, yonoofficial1.com, uses different wording and a numbered suffix rather than the app's plain name. This record cannot confirm why; treat the exact current domain as something to check at the time you visit."],
+      ["Why does Yono Arcade's download source look different from a plain “yonoarcade.com” address?", "The supplied source, now uonoreferral3.com (earlier yonoofficial1.com), uses different wording rather than the app's plain name. This record cannot confirm why; treat the exact current domain as something to check at the time you visit."],
       ["If Yono Arcade shares one login across several games, what should I check before registering?", "Look for a privacy notice stating whether your registration details are shared across every included game, which organisation controls that data, and whether a correction or deletion route exists."],
       ["Does this record confirm who operates Yono Arcade or whether withdrawals work?", "No. This catalog record covers identity and installation checks only. It does not document an operator, a withdrawal or KYC procedure, or a specific package/version number."],
     ],
     datePublished: "2026-11-19",
-    dateModified: "2026-11-19",
+    dateModified: "2026-12-22",
     seoTitle: "Yono Arcade APK: Domain-Name Checks and Source Verification",
-    seoDescription: "Yono Arcade app record: why \"official\" in the yonoofficial1.com download source isn't a verification claim, APK checks, and shared-login account privacy guidance.",
+    seoDescription: "Yono Arcade app record: its referral download domain, why \"official\" in its earlier yonoofficial1.com domain isn't a verification claim, APK checks, and shared-login account privacy guidance.",
   },
 
   "567-slots": {
@@ -944,7 +944,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
 
   "jaiho-spin": {
     directAnswer:
-      "Jaiho Spin is catalogued here as a spin-style record. It shares the “Jaiho” prefix with six other separately operated records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)). Its supplied download source, `7jaihospinagent.com`, names itself as an agent domain.",
+      "Jaiho Spin is catalogued here as a spin-style record. It shares the “Jaiho” prefix with six other separately operated records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)). Jaiho Spin now shares its referral link with Rummy Zip, so its download button opens the Rummy Zip download site (`rummyzip7.com`).",
     sections: [
       {
         heading: "Jaiho Spin and the rest of the Jaiho family",
@@ -953,9 +953,9 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
         ],
       },
       {
-        heading: "Why the domain says “agent”",
+        heading: "Why the download button opens Rummy Zip",
         paragraphs: [
-          "`7jaihospinagent.com` identifies itself as an agent destination in the domain name, similar to other agent-labelled sources in this catalog. That means the page is explicitly an intermediary — this record cannot confirm who ultimately operates the service behind it.",
+          "Jaiho Spin now shares its referral link with Rummy Zip, so the download button on this record opens the Rummy Zip download site at `rummyzip7.com`. This record earlier listed an agent-labelled address; that link has been replaced. Check which app the landing page actually offers before installing; this record cannot confirm who ultimately operates the service behind it.",
         ],
       },
       {
@@ -967,13 +967,13 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
     ],
     faqs: [
       ["Is Jaiho Spin the same as the other Jaiho apps?", "No. Seven separate records share the “Jaiho” prefix — see the Jaiho apps collection page for the full mapping."],
-      ["What does “agent” in the domain mean?", "The supplied source identifies itself as an agent destination rather than a primary brand domain. This record cannot confirm who ultimately operates it."],
+      ["Why does the Jaiho Spin download button open Rummy Zip?", "Jaiho Spin now shares its referral link with Rummy Zip, so the button opens the Rummy Zip download site (rummyzip7.com). This record cannot confirm who ultimately operates it."],
       ["Are spin rewards in Jaiho Spin withdrawable cash?", "Not necessarily. Read the app's own written terms for how a displayed reward becomes withdrawable."],
     ],
     datePublished: "2026-11-08",
-    dateModified: "2026-11-08",
+    dateModified: "2026-12-22",
     seoTitle: "Jaiho Spin APK: Agent Domain and Jaiho-Family Checks",
-    seoDescription: "Jaiho Spin app record: why its source is an agent domain, how it differs from the other six Jaiho-named apps, APK and reward-claim checks.",
+    seoDescription: "Jaiho Spin app record: why its download button opens the Rummy Zip site, how it differs from the other six Jaiho-named apps, APK and reward-claim checks.",
   },
 
   "jaiho-777": {
@@ -1022,7 +1022,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
     image: "/articles/day-32-jaiho-rummy-featured.webp",
     imageAlt: "Jaiho Rummy app record: APK download source and agent links illustration",
     directAnswer:
-      "Jaiho Rummy is catalogued here as a rummy and card-game record. It shares the “Jaiho” prefix with six other separately operated records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)) and the “Rummy” suffix with many other unrelated records. Its supplied download source, `jaihorummyagent.club`, names itself as an agent domain on an uncommon `.club` ending.",
+      "Jaiho Rummy is catalogued here as a rummy and card-game record. It shares the “Jaiho” prefix with six other separately operated records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)) and the “Rummy” suffix with many other unrelated records. Jaiho Rummy now shares its referral link with Rush Gala, so its download button opens the Rush Gala download site (`rushgala.club`).",
     sections: [
       {
         heading: "Jaiho Rummy and the rest of the Jaiho family",
@@ -1037,28 +1037,28 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
         ],
       },
       {
-        heading: "Why the domain says “agent”, on a .club ending",
+        heading: "Why the download button opens Rush Gala",
         paragraphs: [
-          "`jaihorummyagent.club` identifies itself as an agent destination directly in the domain name, on a `.club` ending rather than `.com` — the same transparent-intermediary naming pattern already seen in this catalog at `hindi777agent4.com` (Hindi 777) and `jaiho91agents.com` (Jaiho 91). That is a more transparent naming choice than most, but it also means the page is explicitly an intermediary — support and account questions may need to go to whoever actually operates the service behind it, which this record cannot confirm.",
+          "Jaiho Rummy now shares its referral link with Rush Gala, so the download button on this record opens the Rush Gala download site at `rushgala.club`. This record earlier listed an agent-labelled `.club` address; that link has been replaced. Rush Gala is a separate record in this catalog, so check which app the landing page actually offers before installing, and expect support and account questions to go to whoever operates that site, which this record cannot confirm.",
         ],
       },
       {
         heading: "Jaiho Rummy APK, KYC and withdrawal checks",
         paragraphs: [
-          "Compare the Android package identity and signer for the installer reached through this agent link, and recheck both on future updates. For a rummy-style account, find out which organisation ultimately receives any phone number, KYC document or account detail you provide, and read the written table-entry and withdrawal rules before relying on a displayed balance or bonus as withdrawable cash.",
+          "Compare the Android package identity and signer for the installer reached through this link, and recheck both on future updates. For a rummy-style account, find out which organisation ultimately receives any phone number, KYC document or account detail you provide, and read the written table-entry and withdrawal rules before relying on a displayed balance or bonus as withdrawable cash.",
         ],
       },
     ],
     faqs: [
       ["Is Jaiho Rummy the same as the other Jaiho apps?", "No. Seven separate records share the “Jaiho” prefix — see the Jaiho apps collection page for the full mapping. A shared prefix does not establish a common operator, APK or wallet."],
       ["Is Jaiho Rummy related to Win Rummy, Boss Rummy, Rummy 91 or the other “Rummy”-named apps in this catalog?", "No. These are separate catalog records. A shared “Rummy” does not establish a common operator, APK or wallet."],
-      ["What does “agent” in the jaihorummyagent.club domain mean?", "The supplied source identifies itself as an agent destination rather than a primary brand domain, the same pattern used by Hindi 777 and Jaiho 91's sources in this catalog. This record cannot confirm who ultimately operates the service reached through it."],
+      ["Why does the Jaiho Rummy download button open Rush Gala?", "Jaiho Rummy now shares its referral link with Rush Gala, so the button opens the Rush Gala download site (rushgala.club). Check which app the landing page offers before installing; this record cannot confirm who operates the service behind it."],
       ["Are Jaiho Rummy table balances withdrawable cash?", "Not necessarily. Read the app's own written rules for entry fees, bonuses and withdrawal conditions before adding money or sharing KYC details."],
     ],
     datePublished: "2026-11-20",
-    dateModified: "2026-11-20",
-    seoTitle: "Jaiho Rummy APK: Agent Domain and Jaiho-Family Checks",
-    seoDescription: "Jaiho Rummy app record: why its jaihorummyagent.club source is an agent domain, how it differs from the other Jaiho apps and other Rummy-named records, APK and withdrawal checks.",
+    dateModified: "2026-12-22",
+    seoTitle: "Jaiho Rummy APK: Shared Rush Gala Link and Jaiho-Family Checks",
+    seoDescription: "Jaiho Rummy app record: why its download button opens the Rush Gala site, how it differs from the other Jaiho apps and other Rummy-named records, APK and withdrawal checks.",
   },
 
   "love-rummy": {

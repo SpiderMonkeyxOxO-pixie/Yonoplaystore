@@ -91,7 +91,7 @@ export const appEditorial: Record<string, AppEditorial> = {
     summary: "A clear Yono Arcade app record focused on multi-game identity, download-source consistency, permissions and mode-specific terms.",
     hero: "Explore what the Yono Arcade name describes and how to check a multi-game Android listing before installing, registering or using paid features.",
     directAnswer: "Yono Arcade is presented as an arcade and mixed-game record. This guide helps identify the exact listing and review its current Android and account information.",
-    identityFocus: "An arcade label can cover very different game collections. Compare the full Yono Arcade name, icon, listed modes, publisher and domain rather than assuming two similarly named menus are the same app. The download source listed for this record is yonoofficial1.com; the word “official” in a domain name is not evidence that Google, a publisher or any authority has verified it as such.",
+    identityFocus: "An arcade label can cover very different game collections. Compare the full Yono Arcade name, icon, listed modes, publisher and domain rather than assuming two similarly named menus are the same app. The download source listed for this record is uonoreferral3.com (earlier yonoofficial1.com); the word “official” in a domain name is not evidence that Google, a publisher or any authority has verified it as such.",
     apkFocus: "A Yono Arcade APK may change as games are added or removed. Confirm the package, signing identity and permission changes on each update instead of relying only on the previous icon.",
     accountFocus: "Multi-game apps may share one login across several modes. Check whether the Yono Arcade policy explains how account data travels between games, support services and payment providers.",
     paymentFocus: "Review each mode separately for entry costs, virtual credits, promotional rewards and redemption limits. A rule shown for one arcade game may not apply to another.",
@@ -558,7 +558,7 @@ export const appEditorial: Record<string, AppEditorial> = {
   "rummy-77": {
     summary: "A dedicated Rummy 77 page covering numeric-brand accuracy, APK source continuity and rummy account or withdrawal terms.",
     hero: "This record helps visitors verify Rummy 77 as a specific app rather than confusing it with other 77 or 777 gaming listings.",
-    directAnswer: "Rummy 77 is documented as a rummy and card-game catalog record. The Reviewed page does not connect every 77-branded file or website to this identity.",
+    directAnswer: "Rummy 77 is documented as a rummy and card-game catalog record. The Reviewed page does not connect every 77-branded file or website to this identity. Rummy 77 now shares its referral link with Maha Games, so the download button opens the Maha Games download site (mahagames49.com).",
     identityFocus: "Count and order the digits carefully, then match the Rummy 77 icon, developer, domain and support identity. “77” and “777” are not interchangeable.",
     apkFocus: "Check that the Rummy 77 APK uses its expected package and signer and has not been relabeled from another numeric variant.",
     accountFocus: "Read whether the account is standalone or linked with other numbered platforms and how phone, KYC and transaction data are managed.",
@@ -688,7 +688,7 @@ export const appEditorial: Record<string, AppEditorial> = {
   "top-rummy": {
     summary: "A Top Rummy app guide that tests ranking-style branding against verifiable Android, privacy and card-game information.",
     hero: "This page does not assume Top Rummy is top-ranked; it explains how to verify the publisher, APK, player account and table rules.",
-    directAnswer: "Top Rummy is cataloged as a rummy and card-game record. “Top” is part of the name and is not an independently verified popularity, quality or safety ranking.",
+    directAnswer: "Top Rummy is cataloged as a rummy and card-game record. “Top” is part of the name and is not an independently verified popularity, quality or safety ranking. Top Rummy now shares its referral link with Spin Rummy, so the download button opens the Spin Rummy download site (spinrummy.cx).",
     identityFocus: "Ranking words are common in promotional pages. Match the complete Top Rummy icon, developer, domain, package and support identity.",
     apkFocus: "Confirm the Top Rummy APK package and signer and inspect its permissions without relying on a “top app” badge or list placement.",
     accountFocus: "Check how phone, KYC, play and marketing data are handled and whether consent for promotions is separate from account use.",
