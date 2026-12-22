@@ -23,7 +23,7 @@
 
 ## Direct answer
 
-Top Rummy is documented here as an Android rummy-app identity. The word **“Top” is part of the app name; it is not a ranking, recommendation or claim that the app is better than other rummy listings**. Before following the external APK link, match the full name with the final domain, operator information, Android package, signer and permissions. Yono Play Store has verified this catalog page for editorial quality and visitor guidance—not the external APK, publisher, payments, game outcomes, legality or safety.
+Top Rummy is documented here as an Android rummy-app identity. The word **“Top” is part of the app name; it is not a ranking, recommendation or claim that the app is better than other rummy listings**. Before following the external APK link, match the full name with the final domain, operator information, Android package, signer and permissions. Yono Play Store has verified this catalog page for editorial quality and visitor guidance—not the external APK, publisher, payments, game outcomes, legality or safety. Top Rummy now shares its referral link with Spin Rummy, so the download button opens the Spin Rummy download site (`spinrummy.cx`). Check which app that page offers before you install.
 
 ## What is the Top Rummy app?
 

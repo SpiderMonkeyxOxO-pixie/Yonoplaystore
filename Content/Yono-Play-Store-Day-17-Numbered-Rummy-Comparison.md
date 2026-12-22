@@ -31,7 +31,7 @@ Rummy 91, Rummy 888 and Rummy 77 are separate app records. The numbers are part 
 | Exact catalog name | Rummy 91 | Rummy 888 | Rummy 77 |
 | Digit pattern | Two digits: 9 then 1 | Three repeated digits: 8-8-8 | Two repeated digits: 7-7 |
 | Canonical record | `/apps/rummy-91/` | `/apps/rummy-888/` | `/apps/rummy-77/` |
-| Supplied entry hostname | `rummy91q.bet` | `rummy888vip37.com` | `rummy77z.vip` |
+| Supplied entry hostname | `rummy91q.bet` | `rummy888vip37.com` | `mahagames49.com` (shared with Maha Games) |
 | Primary identity risk | Reversing or substituting 91 | Dropping or adding an 8 | Confusing 77 with 777 |
 | Ownership connection established? | No | No | No |
 
@@ -77,7 +77,7 @@ Promotional amounts or lucky-number claims require separate evidence. Read eligi
 
 ## What distinguishes Rummy 77?
 
-[Rummy 77](/apps/rummy-77/) contains exactly two sevens. Its supplied entry hostname is `rummy77z.vip`, which preserves 77 and adds the letter `z`.
+[Rummy 77](/apps/rummy-77/) contains exactly two sevens. Its download button now opens `mahagames49.com`, because Rummy 77 shares its referral link with Maha Games; the earlier hostname, `rummy77z.vip`, preserved 77 and added the letter `z`.
 
 The most common identity error is turning 77 into 777. Count the digits on the landing page, filename, installer and installed label. A third seven creates a different candidate record even if the icon and game category appear familiar.
 
@@ -89,7 +89,7 @@ Rummy 77 should retain its own account, table, bonus and withdrawal rules. A pro
 |---|---|---|---|
 | Rummy 91 | `rummy91q.bet` | `q` | Final domain, operator, package and signer |
 | Rummy 888 | `rummy888vip37.com` | `vip37` | Meaning of added string and operator continuity |
-| Rummy 77 | `rummy77z.vip` | `z` | Final source and exact 77 app identity |
+| Rummy 77 | `mahagames49.com` (shared with Maha Games) | Different brand name | Which app the Maha Games site offers and exact 77 app identity |
 
 An extra character or number can be used for routing or distribution, but the URL alone does not define it. Use the [APK source guide](/apk-guides/how-to-check-apk-source/) to document the entry URL, redirect chain, final hostname, legal identity and APK host.
 

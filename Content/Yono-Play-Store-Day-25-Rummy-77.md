@@ -13,7 +13,7 @@
 - **SEO title:** Rummy 77 App: APK Source, "Yono 77" and 77 vs 777 Explained
 - **Meta description:** Rummy 77 is not Yono 777 or 777 Game. See what "Yono 77" searches usually mean, the supplied 77z.vip domain, and the APK and terms checks to run first.
 - **H1:** Rummy 77 App: Two Sevens, Not Three — APK Source and Identity Checks
-- **Suggested excerpt:** Rummy 77 is a two-seven rummy app, easily confused with 777 apps. This page explains "Yono 77" searches, the rummy77z.vip domain and what to check.
+- **Suggested excerpt:** Rummy 77 is a two-seven rummy app, easily confused with 777 apps. This page explains "Yono 77" searches, its shared Maha Games download link and what to check.
 - **Primary CTA:** Review the Rummy 77 source checks
 - **External destination supplied for this record:** `https://rummy77z.vip/?code=F3VMY7HUKLD&t=1781962775`
 - **Featured image brief:** Two large "7" playing cards in green beside a third "7" card greyed out and crossed; caption "77 ≠ 777". Palette: cream, green, navy.
@@ -25,7 +25,7 @@
 
 ## Direct answer
 
-Rummy 77 is a specific Android rummy app, documented here as its own record. It has **two** sevens: it is not [Yono 777](/apps/yono-777/), [777 Game](/apps/777-game/) or any other three-seven app. Many people search "yono 77" when they mean Rummy 77, but that phrase is not the app's name. The download link supplied for this record goes to `rummy77z.vip`. Before installing, confirm the operator named on that site, the Android package and signer, and the rummy and withdrawal terms.
+Rummy 77 is a specific Android rummy app, documented here as its own record. It has **two** sevens: it is not [Yono 777](/apps/yono-777/), [777 Game](/apps/777-game/) or any other three-seven app. Many people search "yono 77" when they mean Rummy 77, but that phrase is not the app's name. Rummy 77 now shares its referral link with Maha Games, so the download button opens the Maha Games download site (`mahagames49.com`); this record earlier listed `rummy77z.vip`. Before installing, confirm the operator named on that site, the Android package and signer, and the rummy and withdrawal terms.
 
 ## Why 77 and 777 get mixed up
 
@@ -37,7 +37,7 @@ Sevens are the most common lucky number in this category, and "77" is one keystr
 
 ## What the supplied domain tells you
 
-The Download button opens `rummy77z.vip`. Before trusting the site, find the operator's legal name, privacy policy and terms, and if a new link uses a different letter or ending, compare those details again. The [APK source guide](/apk-guides/how-to-check-apk-source/) explains how to trace redirects. The domain has three parts worth noting:
+The Download button now opens `mahagames49.com`, the Maha Games download site, because Rummy 77 shares its referral link with Maha Games. Before trusting the site, find the operator's legal name, privacy policy and terms, and if a new link uses a different letter or ending, compare those details again. The [APK source guide](/apk-guides/how-to-check-apk-source/) explains how to trace redirects. The domain has three parts worth noting:
 
 - **"rummy77"**, the app name with two sevens, which is a good sign of consistency.
 - **A trailing "z"**, which does not explain itself. It may be one of several domain variants.
@@ -79,7 +79,7 @@ No. Rummy 77 has two sevens and is a rummy app. Yono 777 has three sevens and is
 
 ### What is the Rummy 77 download link?
 
-The destination supplied for this record is `rummy77z.vip`. Check the operator, privacy policy and terms there before installing. Yono Play Store does not host the APK.
+The Download button now opens the Maha Games download site, `mahagames49.com`, because Rummy 77 shares its referral link with Maha Games. Check the operator, privacy policy and terms there before installing. Yono Play Store does not host the APK.
 
 ### Does ".vip" mean Rummy 77 is a premium or official app?
 
@@ -91,7 +91,7 @@ Not as far as this catalog can show. They share a naming pattern, not a document
 
 ## Final takeaway
 
-Two sevens, not three. For Rummy 77, confirm the digits everywhere, check the operator behind `rummy77z.vip`, keep the package and signer consistent, and read its own bonus and withdrawal terms rather than borrowing them from similar-sounding apps.
+Two sevens, not three. For Rummy 77, confirm the digits everywhere, check which app the Maha Games site at `mahagames49.com` actually offers, keep the package and signer consistent, and read its own bonus and withdrawal terms rather than borrowing them from similar-sounding apps.
 
 **Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+ and may be restricted where you live.
 
