@@ -420,7 +420,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       {
         heading: "Cash Rummy is now live",
         paragraphs: [
-          "Cash Rummy launched on 5 November 2026 at 8:00 AM IST. A download link is now available through a referral destination: [cashrummy99.com](https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345).",
+          "Cash Rummy launched on 5 November 2026 at 8:00 AM IST. A download link is now available through a referral destination: [cashrummy99.com](/go/cash-rummy).",
           "Unlike a single-game rummy app, Cash Rummy's own listing describes a ten-game bundle: Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda and Roulette. That mix matters for a specific reason — Indian courts have long treated rummy as a game of skill, but that classification does not automatically extend to the chance-based titles bundled alongside it in the same app.",
           "The operator's own listing states a welcome bonus range of ₹50–500 and a minimum withdrawal of ₹100. Both are presented as a range rather than a fixed figure, and neither has been independently confirmed by this catalog. Treat any single number you see quoted elsewhere for this range as a guess, not a guarantee.",
         ],
@@ -480,7 +480,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       {
         heading: "123 Rummy is now live",
         paragraphs: [
-          "123 Rummy launched on 16 November 2026 at 8:00 AM IST, as scheduled. A download link is now available through a referral destination: [123rummy2.com](https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556).",
+          "123 Rummy launched on 16 November 2026 at 8:00 AM IST, as scheduled. A download link is now available through a referral destination: [123rummy2.com](/go/123-rummy).",
           "The operator's own referral page now displays a bonus claim, \"Get 100 Bonus,\" near the bottom of the page. No currency symbol accompanies the figure, it is not stated to apply to new users specifically, and no terms or promo code appear anywhere on the page. Until the app itself confirms what \"100\" represents — rupees, points, or non-withdrawable game credits — treat it as an unverified figure rather than a confirmed welcome bonus. See [Game Credits vs Withdrawable Balances](/app-safety/credits-vs-withdrawable-balances/) for why that distinction matters before counting on any displayed number.",
         ],
       },
@@ -540,7 +540,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       {
         heading: "Rush Gala is live",
         paragraphs: [
-          "Rush Gala launched on schedule, 23 November 2026 at 8:00 AM IST. A download link is now available through a referral destination: [rushgala.club](https://rushgala.club/?code=MBZQC5NXWUP&t=1795408331).",
+          "Rush Gala launched on schedule, 23 November 2026 at 8:00 AM IST. A download link is now available through a referral destination: [rushgala.club](/go/rush-gala).",
           "The app itself is listed at 33.4 MB. It is a multi-game casino-style platform built around slots, fishing, fly and roulette — four distinct game types, none of them rummy or any other card game. If you arrived here expecting a card game, this is a different kind of app.",
         ],
       },
@@ -1110,14 +1110,14 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
     code: "NEW / 11",
     eyebrow: "Launch confirmed",
     title: "Spin Dost: Now Live and What to Check Before You Install",
-    summary: "Spin Dost launched on 1 December 2026 at 8:00 AM IST and a download link is now live through spindostagenthub.me. The game type, welcome bonus, minimum deposit and withdrawal, and app size have not been confirmed from the operator's own listing yet; this record will be updated once they are.",
-    directAnswer: "Spin Dost went live on 1 December 2026 at 8:00 AM IST, and a download link is now live through spindostagenthub.me. The game type, welcome bonus, minimum deposit and withdrawal, and app size have not been confirmed from the operator's own listing at the time of writing. Spin Dost is intended for adults aged 18+ only where lawful. This record will be updated once those details are confirmed.",
+    summary: "Spin Dost launched on 1 December 2026 at 8:00 AM IST and a download link is now live through our referral link. The game type, welcome bonus, minimum deposit and withdrawal, and app size have not been confirmed from the operator's own listing yet; this record will be updated once they are.",
+    directAnswer: "Spin Dost went live on 1 December 2026 at 8:00 AM IST, and a download link is now live through our referral link. The game type, welcome bonus, minimum deposit and withdrawal, and app size have not been confirmed from the operator's own listing at the time of writing. Spin Dost is intended for adults aged 18+ only where lawful. This record will be updated once those details are confirmed.",
     read: "3 min",
     sections: [
       {
         heading: "Spin Dost is live",
         paragraphs: [
-          "Spin Dost launched on schedule, 1 December 2026 at 8:00 AM IST. A download link is now available through a referral destination: [spindostagenthub.me](https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073).",
+          "Spin Dost launched on schedule, 1 December 2026 at 8:00 AM IST. A download link is now available through a referral destination: [Spin Dost download link](/go/spindost).",
           "The game type has not been confirmed yet. Nothing in the operator's own listing at the time of writing states whether Spin Dost is a rummy app, a slots-style title, or another format — treat any claim about what it plays like as unverified until this record is updated with a confirmed source.",
         ],
       },
@@ -1134,7 +1134,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
           "Apply the same checks this catalog uses for every other record before installing an APK or registering with real money.",
         ],
         bullets: [
-          "Confirm the domain (spindostagenthub.me) above and where it actually leads after any redirect, since referral links can change destination",
+          "Confirm the domain the link above opens and where it actually leads after any redirect, since referral links can change destination",
           "Check the Android package identity and signer before installing, and compare them again on future updates",
           "Confirm the installed file's size and label before trusting it as the genuine app, since no app-size figure has been confirmed here yet",
           "Read the app's own stated terms for the bonus, deposit and withdrawal figures before relying on a number seen elsewhere",
@@ -1172,7 +1172,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       ["Is there a Spin Dost welcome bonus?", "Not confirmed yet. No bonus figure appears in the operator's own listing at the time of writing. Treat any amount seen elsewhere as unverified until this record is updated."],
       ["What are the minimum deposit and withdrawal amounts?", "Not confirmed yet. Check both directly inside the app's own account screen before transacting, rather than relying on a figure seen elsewhere."],
       ["What kind of game is Spin Dost?", "Not confirmed yet. Nothing in the operator's own listing at the time of writing states whether it is a rummy app, a slots-style title, or another format."],
-      ["Where can I download Spin Dost?", "A referral link to spindostagenthub.me is included in this record. Confirm the domain and where it leads after any redirect, and check the Android package identity and signer before installing."],
+      ["Where can I download Spin Dost?", "A referral link for Spin Dost is included in this record. Confirm the domain and where it leads after any redirect, and check the Android package identity and signer before installing."],
       ["Does Yono Play Store operate Spin Dost?", "No. Yono Play Store is an independent catalog record and does not host, operate or control the external destination this or any other record links to. The download link above is a referral link; see the affiliate disclosure page for the full policy."],
     ],
     datePublished: "2026-11-27",

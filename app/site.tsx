@@ -380,7 +380,10 @@ function mdInlineToHtml(text: string): string {
   const escaped = text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   return escaped
     .replace(/`([^`]+)`/g, (_m, code: string) => `<code>${code}</code>`)
-    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_m, label: string, href: string) => `<a href="${href}">${label}</a>`)
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_m, label: string, href: string) =>
+      href.startsWith("/go/")
+        ? `<a href="${href}" target="_blank" rel="nofollow sponsored noopener noreferrer">${label}</a>`
+        : `<a href="${href}">${label}</a>`)
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
     .replace(/\*([^*]+)\*/g, "<em>$1</em>");
 }
@@ -516,7 +519,7 @@ function AppDetail({ app }: { app: AppRecord }) {
               <div><span>Application name</span><b>{app.name}</b></div>
               <div><span>Catalog category</span><b>{app.category}</b></div>
               <div><span>Record status</span><b>Editorially reviewed</b></div>
-              <div><span>Download source</span><b>{app.downloadUrl ? new URL(app.downloadUrl).hostname : "Not supplied"}</b></div>
+              <div><span>Download source</span><b>{app.downloadUrl ? (app.downloadUrl.startsWith("/go/") ? "External site (referral link)" : new URL(app.downloadUrl).hostname) : "Not supplied"}</b></div>
               <div><span>What this review covers</span><b>Page identity, category and guidance — not the APK, operator or payments</b></div>
               <div><span>Last reviewed</span><b>{app.reviewed}</b></div>
             </div>
