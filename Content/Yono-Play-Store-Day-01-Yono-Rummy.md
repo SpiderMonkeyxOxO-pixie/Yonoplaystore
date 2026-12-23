@@ -90,7 +90,7 @@ Yono Play Store does not guarantee reward values or payment outcomes. Those deta
 
 ## Availability and responsible use
 
-Rummy rules and paid-play restrictions can vary by location and product format. The availability of a website or APK does not by itself establish that real-money participation is permitted where a visitor lives. Check current local requirements and use qualified legal guidance when a legal determination matters.
+The availability of a website or APK does not establish that real-money participation is permitted. In India, online money games, rummy included, have been banned since 1 May 2026.
 
 For any paid game, set time and spending limits and never use borrowed money or funds needed for essential expenses.
 

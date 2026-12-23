@@ -48,13 +48,13 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       },
     ],
     faqs: [
-      ["Is MBM Bet a real-money betting app?", "The name references betting, but this record does not confirm whether real-money wagering is offered, nor its legal status in any location. Read the app’s own terms and check current local rules before registering or paying."],
+      ["Is MBM Bet a real-money betting app?", "The name references betting, but this record does not confirm whether real-money wagering is offered, nor its legal status outside India. In India, online money games have been banned since 1 May 2026."],
       ["Why does the download link say mbmbet21.com instead of mbmbet.com?", "Operators in this space often publish through numbered mirror domains that change over time. The number is part of how the destination is currently reachable; it does not by itself confirm or disprove who operates it."],
       ["Is MBM Bet safe to use?", "No blanket safety claim is made here. Safety depends on the current file, the operator behind `mbmbet21.com`, its permissions and its account and payment practices — all of which can change after this record was last reviewed."],
       ["Does Yono Play Store operate MBM Bet?", "No. Yono Play Store is an independent catalog record and does not host, operate or control the external destination this record links to."],
     ],
     datePublished: "2026-11-08",
-    dateModified: "2026-11-08",
+    dateModified: "2026-12-23",
     seoTitle: "MBM Bet APK: Download Source, Domain and Safety Checks",
     seoDescription: "Review the MBM Bet app record: why its download source is a numbered domain, APK and permission checks, account privacy and withdrawal-claim guidance.",
   },
@@ -108,7 +108,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
 
   "win-rummy": {
     directAnswer:
-      "Win Rummy is catalogued here as a rummy and card-game record. “Win” is part of the name, not a result — it does not indicate that using the app leads to winnings. Its supplied download source is `winrummy45.com`, a numbered domain rather than a plain `winrummy.com`.",
+      "Win Rummy is catalogued here as a rummy and card-game record. “Win” is part of the name, not a result — it does not indicate that using the app leads to winnings. Its download button opens `winrummy43.com`, a numbered domain rather than a plain `winrummy.com`.",
     sections: [
       {
         heading: "Does the name “Win Rummy” mean players win?",
@@ -117,9 +117,9 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
         ],
       },
       {
-        heading: "Why does the domain include “45”?",
+        heading: "Why does the domain include “43”?",
         paragraphs: [
-          "Like several other records in this catalog, Win Rummy’s supplied source is a numbered mirror domain — `winrummy45.com` — rather than a single fixed address. Operators in this space commonly rotate through numbered domains over time; the number is part of how the destination is currently reachable and is not itself evidence about the operator.",
+          "Like several other records in this catalog, Win Rummy’s source is a numbered mirror domain — `winrummy43.com` — rather than a single fixed address. This record named `winrummy45.com` until 23 December 2026. Operators in this space rotate through numbered domains over time, which is why a changed number is something to check, not assume. The number is part of how the destination is currently reachable and is not itself evidence about the operator.",
         ],
       },
       {
@@ -135,20 +135,20 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
         ],
       },
       {
-        heading: "Win Rummy table rules, bonuses and withdrawals",
+        heading: "Win Rummy terms",
         paragraphs: [
-          "Read the written rules for table entry, promotional bonuses and withdrawal conditions before adding money. A bonus credit is frequently subject to wagering requirements before it becomes withdrawable — the app’s own terms, not the name, determine that.",
+          "The app's own terms, not its name, determine how any bonus or withdrawal works.",
         ],
       },
     ],
     faqs: [
       ["Does the name “Win Rummy” mean I will win?", "No. It is a name, not a result. Outcomes depend on the app’s actual game rules and opponents, which this record does not certify."],
-      ["Why does winrummy45.com have a number in it?", "Operators in this space commonly publish through numbered mirror domains that change over time. The number is not by itself evidence of who operates the destination."],
+      ["Why does winrummy43.com have a number in it?", "Operators in this space commonly publish through numbered mirror domains that change over time. The number is not by itself evidence of who operates the destination."],
       ["Is Win Rummy different from other rummy apps with similar names?", "Treat it as a separate identity. A shared word like “Rummy” or “Win” across different app names does not establish a common operator, APK or account system."],
       ["Is Win Rummy legal to play?", "No, not for money in India. The Promotion and Regulation of Online Gaming Act, 2025 has banned offering and advertising online money games across the country since 1 May 2026, and that includes rummy. Listing in this catalog does not mean paid play is permitted where you live."],
     ],
     datePublished: "2026-11-08",
-    dateModified: "2026-12-19",
+    dateModified: "2026-12-23",
     seoTitle: "Win Rummy APK: Domain, Identity and Payment-Term Checks",
     seoDescription: "Win Rummy app record: why its download source is a numbered domain, what the name does and doesn't claim, APK checks, account privacy and payment-term guidance.",
   },
@@ -169,7 +169,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       {
         heading: "Why does the domain say “yonorummy044”, not “yonorummy.com”?",
         paragraphs: [
-          "Like several other records in this catalog (Win Rummy's `winrummy45.com`, 777 Game's `777game2.com`), Yono Rummy's supplied source is a numbered mirror domain rather than a single fixed address. Operators in this space commonly rotate through a series of numbered domains over time — `yonorummy044.com` today, potentially a different number later.",
+          "Like several other records in this catalog (for example Win Rummy's `winrummy43.com`), Yono Rummy's supplied source is a numbered mirror domain rather than a single fixed address. Operators in this space commonly rotate through a series of numbered domains over time — `yonorummy044.com` today, potentially a different number later.",
           "The number is part of how the destination is currently reachable; it is not itself evidence about who operates it. Treat each numbered domain as its own destination to check at the time you visit, not as a permanent address to memorise.",
         ],
       },
@@ -189,7 +189,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
         heading: "Yono Rummy account, OTP and table-rules checks",
         paragraphs: [
           "A rummy account typically requires a phone number and OTP at minimum. Find out which organisation actually receives that information and whether its privacy terms offer a working correction or deletion route before registering. Never share an OTP, UPI PIN or device unlock code with anyone claiming to need it for verification.",
-          "Separately, read the written table-entry and bonus rules before adding money. A displayed table balance, bonus credit or promotional reward is not automatically the same as withdrawable cash — the app's own terms, not the display, determine how and when a balance becomes payable, including any minimum, fee or verification step.",
+          "Separately, read the written table-entry and bonus rules. A displayed table balance, bonus credit or promotional reward is not automatically the same as withdrawable cash — the app's own terms, not the display, determine how and when a balance becomes payable, including any minimum, fee or verification step.",
           "Since 1 May 2026, offering online money games and advertising them have been banned across India under the Promotion and Regulation of Online Gaming Act, 2025, whether the game is based on skill or chance. Listing in this catalog does not mean paid play is permitted where you live.",
         ],
       },
@@ -201,7 +201,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       ["Is Yono Rummy legal to play for real money in India?", "No. Since 1 May 2026, offering online money games and advertising them have been banned across India under the Promotion and Regulation of Online Gaming Act, 2025, and that includes rummy. Listing in this catalog does not mean paid play is permitted where you live."],
     ],
     datePublished: "2026-11-19",
-    dateModified: "2026-12-19",
+    dateModified: "2026-12-23",
     seoTitle: "Yono Rummy APK: Domain, Identity and Withdrawal-Term Checks",
     seoDescription: "Yono Rummy app record: why its download source is a numbered domain, what the generic Yono/Rummy name does and doesn't confirm, APK checks, account privacy and table-rule guidance.",
   },
@@ -509,7 +509,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
     ],
     faqs: [
       ["Does “213” in Bet 213 mean a specific version?", "This record documents no confirmed meaning for the number. Treat it as part of the brand name rather than a version indicator unless a reliable source states otherwise."],
-      ["Is Bet 213 a real-money betting app?", "The name references betting, but this record does not confirm whether real-money wagering is offered or its legal status where you live."],
+      ["Is Bet 213 a real-money betting app?", "The name references betting, but this record does not confirm whether real-money wagering is offered. If it is, the app falls under India’s ban on online money games, in force since 1 May 2026."],
       ["Is Bet 213 safe to use?", "No blanket safety claim is made. Safety depends on the current file, operator and account/payment practices behind bet213app.com."],
     ],
     datePublished: "2026-11-08",
@@ -583,7 +583,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       {
         heading: "Game Rummy table rules and withdrawal terms",
         paragraphs: [
-          "Read the written rules for table entry, bonuses and withdrawal conditions before adding money. A bonus credit is often subject to wagering requirements before it becomes withdrawable.",
+          "Read the written rules for table entry, bonuses and withdrawal conditions. A bonus credit is often subject to wagering requirements before it becomes withdrawable.",
         ],
       },
     ],
@@ -593,7 +593,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       ["Is Game Rummy legal to play?", "Not for money in India. Since 1 May 2026, the Promotion and Regulation of Online Gaming Act, 2025 has banned online money games nationwide, whether they depend on skill or chance. A listing here does not change that."],
     ],
     datePublished: "2026-11-08",
-    dateModified: "2026-12-19",
+    dateModified: "2026-12-23",
     seoTitle: "Game Rummy APK: Domain, Identity and Payment-Term Checks",
     seoDescription: "Game Rummy app record: the gamerummyq.com download source explained, APK checks, account privacy and table-rule/withdrawal guidance.",
   },
@@ -663,7 +663,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       {
         heading: "INR Rummy account and withdrawal checks",
         paragraphs: [
-          "Check which organisation receives any phone number or account details you provide, and read the written table-entry and withdrawal rules before adding money — a displayed INR balance is not automatically withdrawable cash.",
+          "Check which organisation receives any phone number or account details you provide, and read the written table-entry and withdrawal rules — a displayed INR balance is not automatically withdrawable cash.",
         ],
       },
     ],
@@ -673,7 +673,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       ["What does “svip” in the domain mean?", "It reads as a marketing label (“super VIP”) built into the domain name. It is not confirmation of an actual membership tier or benefit — check the app’s own stated terms."],
     ],
     datePublished: "2026-11-08",
-    dateModified: "2026-11-08",
+    dateModified: "2026-12-23",
     seoTitle: "INR Rummy APK: Domain, Identity and Withdrawal-Term Checks",
     seoDescription: "INR Rummy app record: what INR and \"svip\" in the name do and don't mean, the inrrummysvip.net download source, APK and payment-term checks.",
   },
@@ -722,7 +722,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
     image: "/articles/jaiho-arcade-featured.webp",
     imageAlt: "Jaiho Arcade APK domain and Jaiho-family identity checks",
     directAnswer:
-      "Jaiho Arcade is catalogued here as an arcade and multi-game record. It shares the “Jaiho” prefix with six other separately operated records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)). Its supplied download source is `jaihoarcade48.com` — a numbered domain.",
+      "Jaiho Arcade is catalogued here as an arcade and multi-game record. It shares the “Jaiho” prefix with six other separately operated records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)). Its download button opens `jaihoreferral7.com`, a domain that does not carry the app’s name. Until 23 December 2026 this record gave `jaihoarcade48.com` as the source.",
     sections: [
       {
         heading: "Jaiho Arcade and the rest of the Jaiho family",
@@ -739,25 +739,25 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       {
         heading: "Jaiho Arcade APK and domain checks",
         paragraphs: [
-          "Compare the Android package identity and signer for the installer reached through `jaihoarcade48.com`, and recheck both on future updates — an update that adds new game modes is a reasonable time to review permissions again. Treat a different number (`jaihoarcade47`, `jaihoarcade49`) as a separate, unverified destination until the same operator details appear there.",
+          "Compare the Android package identity and signer for the installer reached through `jaihoreferral7.com`, and recheck both on future updates — an update that adds new game modes is a reasonable time to review permissions again. Because the domain names a referral service rather than the app, confirm that the page and the installer both identify Jaiho Arcade, and treat any other address as a separate, unverified destination until the same operator details appear there.",
         ],
       },
       {
         heading: "Shared login, mode-specific balances",
         paragraphs: [
-          "Find out whether your account, device and KYC data are used only inside Jaiho Arcade or shared with other Jaiho-branded products, and whether each mode keeps its own bonus and withdrawable balance or pools them together. Read the specific mode's entry fee, bonus and payout terms before adding money — a reward shown at the app level is not proof it applies, or applies equally, in every mode.",
+          "Find out whether your account, device and KYC data are used only inside Jaiho Arcade or shared with other Jaiho-branded products, and whether each mode keeps its own bonus and withdrawable balance or pools them together. Read the specific mode's entry fee, bonus and payout terms — a reward shown at the app level is not proof it applies, or applies equally, in every mode.",
         ],
       },
     ],
     faqs: [
       ["Is Jaiho Arcade the same app as Jaiho 777, Jaiho Win or the other Jaiho records?", "No. Seven separate records share the “Jaiho” prefix. A shared name element does not establish a common operator, APK, account or wallet — see the Jaiho apps collection page."],
       ["Does one Jaiho Arcade login work for every game mode inside the app?", "Usually one login reaches every mode, but balances, bonuses and payout rules can differ by mode. Read each mode's own terms rather than assuming the app-level reward applies everywhere."],
-      ["What does the “48” in jaihoarcade48.com mean?", "This record documents no confirmed meaning. It is part of the current domain, a pattern similar to other numbered mirror domains in this catalog (for example jaihoslots24.com, jaiho77790.com)."],
+      ["Which site does the Jaiho Arcade button open?", "jaihoreferral7.com, as of 23 December 2026. This record earlier listed jaihoarcade48.com. The new domain does not include the app’s name, so check that the page and the installer identify Jaiho Arcade."],
     ],
     datePublished: "2026-11-21",
-    dateModified: "2026-11-21",
+    dateModified: "2026-12-23",
     seoTitle: "Jaiho Arcade APK: Domain Checks and Jaiho-Family Identity Guide",
-    seoDescription: "Jaiho Arcade app record: how it differs from the other six Jaiho-named apps, the jaihoarcade48.com download source, shared-login/multi-mode checks and APK guidance.",
+    seoDescription: "Jaiho Arcade app record: how it differs from the other six Jaiho-named apps, the jaihoreferral7.com source, shared-login/multi-mode checks and APK guidance.",
   },
 
   "neta-vip": {
@@ -859,7 +859,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       {
         heading: "Boss Rummy table rules and withdrawal claims",
         paragraphs: [
-          "“Boss” does not describe table odds, bonus value or withdrawal reliability. Read the app’s own written rules for entry fees, bonuses and withdrawal conditions before adding money.",
+          "“Boss” does not describe table odds, bonus value or withdrawal reliability. Read the app’s own written rules for entry fees, bonuses and withdrawal conditions.",
         ],
       },
     ],
@@ -869,7 +869,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       ["Is Boss Rummy legal to play?", "Paid play is not: India banned online money games, rummy included, from 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. The ban is national, so it does not depend on which state you live in."],
     ],
     datePublished: "2026-11-08",
-    dateModified: "2026-12-19",
+    dateModified: "2026-12-23",
     seoTitle: "Boss Rummy APK: Domain, Identity and Payment-Term Checks",
     seoDescription: "Boss Rummy app record: the bossrummyv.com download source explained, APK checks, account privacy and table-rule/withdrawal guidance.",
   },
@@ -910,7 +910,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
 
   "jaiho-slots": {
     directAnswer:
-      "Jaiho Slots is catalogued here as a slots-style record. It shares the “Jaiho” prefix with six other separately operated records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)). Its supplied download source is `jaihoslots24.com`.",
+      "Jaiho Slots is catalogued here as a slots-style record. It shares the “Jaiho” prefix with six other separately operated records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)). Its download button opens an address on `jaihogo.com`, the domain the Jaiho Play record also links to. Before 23 December 2026 this record gave `jaihoslots24.com`.",
     sections: [
       {
         heading: "Jaiho Slots and the rest of the Jaiho family",
@@ -921,7 +921,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       {
         heading: "Jaiho Slots APK and account checks",
         paragraphs: [
-          "Compare the Android package identity and signer for the installer reached through `jaihoslots24.com`, and recheck on future updates. Check which organisation receives any account details before registering.",
+          "Compare the Android package identity and signer for the installer reached through the `jaihogo.com` address, and recheck on future updates. Jaiho Play also uses jaihogo.com, so check that the page and the installer name Jaiho Slots. Check which organisation receives any account details before registering.",
         ],
       },
       {
@@ -933,13 +933,13 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
     ],
     faqs: [
       ["Is Jaiho Slots the same as the other Jaiho apps in this catalog?", "No. Seven separate records share the “Jaiho” prefix. A shared name element does not establish a common operator, APK or wallet — see the Jaiho apps collection page."],
-      ["What does the “24” in jaihoslots24.com mean?", "This record documents no confirmed meaning. It is part of the current domain, a pattern similar to other numbered mirror domains in this catalog."],
+      ["Is Jaiho Slots the same app as Jaiho Play?", "Not established. Both records link to jaihogo.com addresses, but a shared domain does not show that the apps, accounts or wallets are the same. Check the app name on the page and on the installer."],
       ["Are jackpot amounts shown in Jaiho Slots real money?", "Not necessarily. Check the app's own written terms for how a displayed figure becomes withdrawable."],
     ],
     datePublished: "2026-11-08",
-    dateModified: "2026-11-08",
+    dateModified: "2026-12-23",
     seoTitle: "Jaiho Slots APK: Domain and Jaiho-Family Identity Checks",
-    seoDescription: "Jaiho Slots app record: how it differs from the other six Jaiho-named apps, the jaihoslots24.com download source, APK and jackpot-claim checks.",
+    seoDescription: "Jaiho Slots app record: how it differs from the other six Jaiho-named apps, the jaihogo.com download source, APK and jackpot-claim checks.",
   },
 
   "jaiho-spin": {
@@ -1053,10 +1053,10 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       ["Is Jaiho Rummy the same as the other Jaiho apps?", "No. Seven separate records share the “Jaiho” prefix — see the Jaiho apps collection page for the full mapping. A shared prefix does not establish a common operator, APK or wallet."],
       ["Is Jaiho Rummy related to Win Rummy, Boss Rummy, Rummy 91 or the other “Rummy”-named apps in this catalog?", "No. These are separate catalog records. A shared “Rummy” does not establish a common operator, APK or wallet."],
       ["Why does the Jaiho Rummy download button open Rush Gala?", "Jaiho Rummy now shares its referral link with Rush Gala, so the button opens the Rush Gala download site (rushgala.club). Check which app the landing page offers before installing; this record cannot confirm who operates the service behind it."],
-      ["Are Jaiho Rummy table balances withdrawable cash?", "Not necessarily. Read the app's own written rules for entry fees, bonuses and withdrawal conditions before adding money or sharing KYC details."],
+      ["Are Jaiho Rummy table balances withdrawable cash?", "Not necessarily. Read the app's own written rules for entry fees, bonuses and withdrawal conditions before sharing KYC details."],
     ],
     datePublished: "2026-11-20",
-    dateModified: "2026-12-22",
+    dateModified: "2026-12-23",
     seoTitle: "Jaiho Rummy APK: Shared Rush Gala Link and Jaiho-Family Checks",
     seoDescription: "Jaiho Rummy app record: why its download button opens the Rush Gala site, how it differs from the other Jaiho apps and other Rummy-named records, APK and withdrawal checks.",
   },
@@ -1074,7 +1074,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       {
         heading: "Love Rummy table rules and withdrawal terms",
         paragraphs: [
-          "Read the written rules for table entry, bonuses and withdrawal conditions before adding money. A bonus credit is often subject to wagering requirements before it becomes withdrawable cash.",
+          "Read the written rules for table entry, bonuses and withdrawal conditions. A bonus credit is often subject to wagering requirements before it becomes withdrawable cash.",
         ],
       },
     ],
@@ -1083,14 +1083,14 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       ["Is Love Rummy legal to play?", "No, if you mean rummy for money in India. Online money games have been banned nationwide since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, including games of skill."],
     ],
     datePublished: "2026-11-08",
-    dateModified: "2026-12-19",
+    dateModified: "2026-12-23",
     seoTitle: "Love Rummy APK: Domain, Identity and Payment-Term Checks",
     seoDescription: "Love Rummy app record: the loverummy88.com download source, APK checks, account privacy and table-rule/withdrawal guidance.",
   },
 
   "maha-games": {
     directAnswer:
-      "Maha Games is catalogued here as an arcade and multi-game record. “Maha” is a common Hindi/Sanskrit word meaning great or grand, used descriptively rather than as a claim this catalog can verify. Its supplied download source is `mahagames-a.com`.",
+      "Maha Games is catalogued here as an arcade and multi-game record. “Maha” is a common Hindi/Sanskrit word meaning great or grand, used descriptively rather than as a claim this catalog can verify. Its download button opens `mahagames49.com`, the same site the Rummy 77 record’s button opens.",
     sections: [
       {
         heading: "What does “Maha” in the name mean?",
@@ -1099,9 +1099,10 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
         ],
       },
       {
-        heading: "Why the domain has a trailing “-a”",
+        heading: "Why the domain is mahagames49.com",
         paragraphs: [
-          "`mahagames-a.com` adds a letter to the plain “mahagames” name, a lightweight variant of the suffix pattern used elsewhere in this catalog. It does not by itself confirm anything about the operator.",
+          "As of 23 December 2026 the button opens `mahagames49.com`. Before that date this record pointed readers to `mahagames-a.com`. The “49” follows the numbered-domain pattern used by other records in this catalog and does not by itself confirm anything about the operator.",
+          "[Rummy 77](/apps/rummy-77/) shares this record’s referral link, so both buttons lead to the same site. Check which app that site actually offers before installing anything.",
         ],
       },
       {
@@ -1113,13 +1114,13 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
     ],
     faqs: [
       ["Does “Maha” mean this app is officially endorsed or large-scale?", "No. “Maha” is a descriptive word meaning great or grand, used in many unrelated product names."],
-      ["What does the “-a” in mahagames-a.com mean?", "This record documents no confirmed meaning. It is part of the current domain, similar to suffix patterns used by other records in this catalog."],
-      ["Is Maha Games safe to use?", "No blanket safety claim is made. Safety depends on the current file and the operator behind mahagames-a.com."],
+      ["Does Rummy 77 open the same site as Maha Games?", "Yes. The two records share one referral link, so both buttons open mahagames49.com."],
+      ["Is Maha Games safe to use?", "No blanket safety claim is made. Safety depends on the current file and the operator behind mahagames49.com."],
     ],
     datePublished: "2026-11-08",
-    dateModified: "2026-11-08",
+    dateModified: "2026-12-23",
     seoTitle: "Maha Games APK: Domain, Name Meaning and Safety Checks",
-    seoDescription: "Maha Games app record: what \"Maha\" in the name means, the mahagames-a.com download source, APK checks and reward-claim guidance.",
+    seoDescription: "Maha Games app record: what \"Maha\" in the name means, the mahagames49.com download source shared with Rummy 77, APK checks and reward claims.",
   },
 
   "max-rummy": {
@@ -1175,7 +1176,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       {
         heading: "Rumble Rummy table rules and withdrawal terms",
         paragraphs: [
-          "Read the written rules for table entry, bonuses and withdrawal conditions before adding money, and match the payment recipient to the documented operator.",
+          "Read the written rules for table entry, bonuses and withdrawal conditions, and match the payment recipient to the documented operator.",
         ],
       },
     ],
@@ -1185,19 +1186,19 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       ["Is Rumble Rummy legal to play?", "Online rummy for money has been banned across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Calling a game competitive or skill-based does not exempt it."],
     ],
     datePublished: "2026-11-08",
-    dateModified: "2026-12-19",
+    dateModified: "2026-12-23",
     seoTitle: "Rumble Rummy APK: Domain, Identity and Payment-Term Checks",
     seoDescription: "Rumble Rummy app record: the rumblerummy333.net download source, APK checks, account privacy and table-rule/withdrawal guidance.",
   },
 
   "saga-slots": {
     directAnswer:
-      "Saga Slots is catalogued here as a slots-style record. “Saga” suggests an ongoing story or series, used as branding rather than a documented feature. Its supplied download source is `sagaslots23.com`.",
+      "Saga Slots is catalogued here as a slots-style record. “Saga” suggests an ongoing story or series, used as branding rather than a documented feature. Its download button opens `sagaslots22.com`; KKK Rummy’s button leads to the same site.",
     sections: [
       {
         heading: "Saga Slots APK and account checks",
         paragraphs: [
-          "Compare the Android package identity and signer for the installer reached through `sagaslots23.com`, and recheck on future updates. Check which organisation receives any account details before registering.",
+          "Compare the Android package identity and signer for the installer reached through `sagaslots22.com` (the address given here before 23 December 2026 was `sagaslots23.com`), and recheck on future updates. Check which organisation receives any account details before registering.",
         ],
       },
       {
@@ -1212,9 +1213,9 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       ["Are jackpot figures in Saga Slots real money?", "Not necessarily. Check the app's own written terms for how a displayed figure becomes withdrawable."],
     ],
     datePublished: "2026-11-08",
-    dateModified: "2026-11-08",
+    dateModified: "2026-12-23",
     seoTitle: "Saga Slots APK: Domain, Identity and Jackpot-Claim Checks",
-    seoDescription: "Saga Slots app record: the sagaslots23.com download source, APK checks and jackpot/withdrawal-claim guidance.",
+    seoDescription: "Saga Slots app record: the sagaslots22.com download source (shared with KKK Rummy), APK checks and jackpot/withdrawal-claim guidance.",
   },
 
   "share-slots": {

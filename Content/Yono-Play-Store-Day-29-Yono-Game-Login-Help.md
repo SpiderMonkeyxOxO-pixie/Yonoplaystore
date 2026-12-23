@@ -104,7 +104,7 @@ No. YONO SBI is State Bank of India's banking app. Yono-named gaming apps are un
 
 Fix login problems only inside the app or on a domain you have already checked, and treat anyone who asks for your OTP, PIN or remote access as a scammer. If money has gone, call 1930 straight away.
 
-**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+ and may be restricted where you live.
+**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Online money games have been banned in India since 1 May 2026; elsewhere, real-money gaming is for adults aged 18+.
 
 ---
 

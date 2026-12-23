@@ -105,7 +105,7 @@ A long list makes it tempting to install several apps at once. Treat each app as
 
 ## Is real-money rummy legal in India?
 
-India's *Promotion and Regulation of Online Gaming Act, 2025* prohibits offering and advertising online money games, and several states had their own restrictions before it. Rummy's rules as a card game do not settle the legal status of a paid online table. Yono Play Store lists app records for identification and safety information; it does not recommend real-money play and does not classify any app as legal. Real-money play is for adults aged 18+ only. Some Download buttons on record pages are referral links; see the [affiliate disclosure](/affiliate-disclosure/).
+India's *Promotion and Regulation of Online Gaming Act, 2025* prohibits offering and advertising online money games, and several states had their own restrictions before it. Calling rummy a game of skill does not exempt a paid online table. Yono Play Store lists app records for identification and safety information; it does not recommend real-money play and does not classify any app as legal. Real-money play is for adults aged 18+ only. Some Download buttons on record pages are referral links; see the [affiliate disclosure](/affiliate-disclosure/).
 
 ## Frequently asked questions
 
@@ -131,9 +131,9 @@ Not as far as this catalog can show. Similar names or shared prefixes do not pro
 
 ## Final takeaway
 
-Use this rummy app list to find the exact record you need, not to pick the biggest bonus. A "51 bonus" is almost always restricted bonus credit, so read the wagering, expiry and KYC terms first, and check each app's operator, domain and APK identity before depositing anything.
+Use this rummy app list to find the exact record you need, not to pick the biggest bonus. A "51 bonus" is almost always restricted bonus credit, so read the wagering, expiry and KYC terms first, and check each app's operator, domain and APK identity before installing anything.
 
-**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+ and may be restricted where you live.
+**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+.
 
 ---
 

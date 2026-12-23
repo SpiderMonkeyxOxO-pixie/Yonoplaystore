@@ -69,7 +69,7 @@ Spin mechanics make it easy to spend more than you intended, because each spin i
 
 ## Legal status and age
 
-Whether a money-linked spin game is lawful depends on how it works and where you live. India's *Promotion and Regulation of Online Gaming Act, 2025* prohibits offering online money games. The "101" label does not change that. Real-money play is for adults aged 18+ only; see [responsible gaming](/responsible-gaming/). The Download button is a referral link; see the [affiliate disclosure](/affiliate-disclosure/).
+In India, a spin game played for money is an online money game, and the *Promotion and Regulation of Online Gaming Act, 2025* has banned offering those since 1 May 2026. The "101" label does not change that. Real-money play is for adults aged 18+ only; see [responsible gaming](/responsible-gaming/). The Download button is a referral link; see the [affiliate disclosure](/affiliate-disclosure/).
 
 ## Frequently asked questions
 
@@ -97,7 +97,7 @@ Network access and, optionally, notifications. Deny requests for contacts, SMS, 
 
 Know which spin you are using. For Spin 101, confirm the operator behind `spin101-f.com`, keep the package and signer consistent, and read which balance each spin draws from and pays into before spending anything.
 
-**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+ and may be restricted where you live.
+**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+.
 
 ---
 

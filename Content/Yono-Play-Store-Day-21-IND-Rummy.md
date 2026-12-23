@@ -11,7 +11,7 @@
 - **Search intent:** Branded investigation
 - **Priority:** P1
 - **SEO title:** IND Rummy App: APK Source, KYC and India Rules (2026)
-- **Meta description:** IND Rummy is one rummy app, not "Indian Rummy" in general. Check its supplied domain, APK identity, KYC requests and state rules before playing.
+- **Meta description:** IND Rummy is one rummy app, not "Indian Rummy" in general. Check its supplied domain, APK identity, KYC requests and India's ban on money games.
 - **H1:** IND Rummy App: What "IND" Means, APK Source and KYC Checks
 - **Suggested excerpt:** IND Rummy is a specific rummy app record. This page separates the brand from the card game "Indian Rummy" and explains the domain, APK, KYC and legal checks.
 - **Primary CTA:** Review the IND Rummy source checks
@@ -60,7 +60,7 @@ Real-money rummy apps usually ask for KYC (identity verification) before withdra
 
 ## Is IND Rummy legal in India?
 
-The name does not answer this. India's *Promotion and Regulation of Online Gaming Act, 2025* prohibits offering online money games and advertising them, and several states restricted real-money rummy even before that law. Whether a particular table is lawful depends on how it works and where you are. Yono Play Store does not classify IND Rummy as legal or illegal. If a legal answer matters to you, check current official guidance.
+The name does not answer this. India's *Promotion and Regulation of Online Gaming Act, 2025* prohibits offering online money games and advertising them, and several states restricted real-money rummy even before that law. Since 1 May 2026 the national ban applies in every state, to games of skill and chance alike, so a paid IND Rummy table is no exception.
 
 Real-money play is for adults aged 18 or over only. Read our [responsible gaming](/responsible-gaming/) page before registering. The Download button is a referral link; see the [affiliate disclosure](/affiliate-disclosure/).
 
@@ -88,7 +88,7 @@ Only if the site names the legal entity collecting it, explains how the data is 
 
 ### Is IND Rummy available in every Indian state?
 
-The name does not say. National and state laws restrict real-money online games, and availability depends on how the game works and where you are.
+The name does not say. Real-money play is not lawful in any Indian state: online money games have been banned nationwide since 1 May 2026.
 
 ### Is IND Rummy related to INR Rummy?
 
@@ -98,7 +98,7 @@ Not as far as this catalog can show. They are separate records with different na
 
 "IND" is a brand, not a licence. Before playing IND Rummy, confirm the operator behind `indrummyvip30.com`, keep the package and signer consistent across updates, and do not hand over KYC documents until the site explains who receives them and how to delete them.
 
-**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+ and may be restricted where you live.
+**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+.
 
 ---
 

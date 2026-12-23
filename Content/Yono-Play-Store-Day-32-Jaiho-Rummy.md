@@ -39,7 +39,7 @@ The Download button on this page is also a referral link; see the [affiliate dis
 
 - The agent is a middleman. The operator is the company that actually runs the game, holds your account and pays withdrawals. Find the operator's name in the privacy policy and terms.
 - An agent's promises, such as "guaranteed bonus", "I'll handle your withdrawal" or "deposit through me for extra", are not the operator's terms.
-- If an agent disappears, your only relationship is with the operator. Make sure you know who that is before depositing.
+- If an agent disappears, your only relationship is with the operator. Make sure you know who that is before you share any details.
 
 
 ## Safe payment rules for agent-promoted apps
@@ -62,7 +62,7 @@ The [APK source guide](/apk-guides/how-to-check-apk-source/) shows how to trace 
 - **Play Protect** should stay on.
 
 
-## Rummy terms to read before depositing
+## Rummy terms to read first
 
 Find the Jaiho Rummy-specific rules on the operator's site, not the agent's. Our [rummy rules guide](/apk-guides/rummy-rules/) explains the game itself, and the [rummy app list](/apk-guides/rummy-app-list/) explains typical bonus offers.
 
@@ -101,7 +101,7 @@ No. Fee-to-withdraw requests are a common scam pattern. Stop, keep records, and 
 
 An agent link is a door, not the company. For Jaiho Rummy, identify the operator behind `jaihorummyagent.club`, keep the APK's package and signer consistent, and make every payment inside the app itself, never to an agent directly.
 
-**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+ and may be restricted where you live.
+**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+.
 
 ---
 

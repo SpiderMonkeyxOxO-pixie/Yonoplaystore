@@ -57,7 +57,7 @@ Because the app may include two game types, it may request features for both. Ea
 
 ## Fees, balances and rewards by mode
 
-Find the written terms for each mode before depositing. The same wallet can behave differently depending on which game you play. Our explainer on [credits versus withdrawable balances](/app-safety/credits-vs-withdrawable-balances/) covers the balance question.
+Find the written terms for each mode. The same wallet can behave differently depending on which game you play. Our explainer on [credits versus withdrawable balances](/app-safety/credits-vs-withdrawable-balances/) covers the balance question.
 
 - What does a rummy table cost to join, and what does a ludo contest cost?
 - Are bonuses usable in both modes, or only one?
@@ -67,7 +67,7 @@ Find the written terms for each mode before depositing. The same wallet can beha
 
 ## Legal status and age
 
-Card and board games can be treated differently by law, especially when money is involved, and India's *Promotion and Regulation of Online Gaming Act, 2025* prohibits offering online money games. Review each mode separately rather than the app as a whole. Real-money play is for adults aged 18+ only; see [responsible gaming](/responsible-gaming/). The Download button is a referral link; see the [affiliate disclosure](/affiliate-disclosure/).
+India's *Promotion and Regulation of Online Gaming Act, 2025* prohibits offering online money games, and that covers the card mode and the board mode alike when either is played for money. Real-money play is for adults aged 18+ only; see [responsible gaming](/responsible-gaming/). The Download button is a referral link; see the [affiliate disclosure](/affiliate-disclosure/).
 
 ## Frequently asked questions
 
@@ -95,7 +95,7 @@ Not as far as this catalog can show. It is a separate record. See the [rummy app
 
 Treat Rummy Ludo as two games that share a login. Confirm what modes it really offers, check the operator behind `rummyludo1.com` and the APK's package and signer, and read the fees and balance rules for each mode before paying.
 
-**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+ and may be restricted where you live.
+**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+.
 
 ---
 

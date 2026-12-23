@@ -112,7 +112,7 @@ A first drop means leaving before your first draw and usually costs 20 points. A
 
 Rummy comes down to one rule: arrange all 13 cards into valid groups, with at least two sequences and one of them pure. Build the pure sequence first, shed high cards you cannot use, and always read the table's own rules, because apps can change caps and scoring.
 
-**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+ and may be restricted where you live.
+**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+.
 
 ---
 

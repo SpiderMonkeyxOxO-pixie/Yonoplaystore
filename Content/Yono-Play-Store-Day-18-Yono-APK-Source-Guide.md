@@ -72,11 +72,11 @@ The hostnames below are supplied entry destinations recorded by Yono Play Store.
 | [Yono Rummy](/apps/yono-rummy/) | `yonorummy044.com` | Does the final page and installer preserve Yono Rummy? |
 | [Yono 777](/apps/yono-777/) | `uono777network.online` | Does the Uono/Yono spelling change have a documented relationship? |
 | [Yono Slots](/apps/yono-slots/) | `uonoslots.fun` | Does the source explain the Uono spelling and match the Android identity? |
-| [Yono Arcade](/apps/yono-arcade/) | `yonoofficial1.com` | Is the “official” label supported by operator evidence? |
+| [Yono Arcade](/apps/yono-arcade/) | `uonoreferral3.com` (was `yonoofficial1.com` until 22 December 2026) | Does the final page name Yono Arcade, given the Uono spelling in the hostname? |
 | [Yono Games](/apps/yono-games/) | `yonogamese.com` | Does the added final letter remain consistent across policies and installer? |
 | [Yono VIP](/apps/yono-vip/) | `uonovipplay.vip` | Do the spelling, operator, account and package point to one service? |
 
-Do not publish this table as a static guarantee. Add a review date and recheck each entry link when its app record is updated.
+The Yono Arcade row was updated on 23 December 2026. The other rows show the hostnames recorded when this guide was first published. Any of them can change, so check the destination when you visit.
 
 ## Twelve-step source verification checklist
 

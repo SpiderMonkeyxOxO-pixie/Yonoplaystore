@@ -64,7 +64,7 @@ Use precise wording. “Displayed,” “pending” and “eligible for request�
 
 ## Which withdrawal terms should be visible?
 
-Before depositing or requesting a withdrawal, look for written answers to the following:
+Before trusting any balance shown in the app, look for written answers to the following:
 
 - Which balance types can be requested?
 - Is identity verification required?

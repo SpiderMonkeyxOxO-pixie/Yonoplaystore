@@ -74,7 +74,7 @@ Spin apps usually mix free, paid and bonus-funded spins, and results can land in
 
 ## Legal status and age
 
-Money-linked spin mechanics may be restricted or prohibited where you live; India's *Promotion and Regulation of Online Gaming Act, 2025* prohibits offering online money games. Real-money play is for adults aged 18+ only; see [responsible gaming](/responsible-gaming/). The Download button is a referral link; see the [affiliate disclosure](/affiliate-disclosure/).
+India's *Promotion and Regulation of Online Gaming Act, 2025* has prohibited offering online money games, money-linked spin mechanics included, since 1 May 2026. Real-money play is for adults aged 18+ only; see [responsible gaming](/responsible-gaming/). The Download button is a referral link; see the [affiliate disclosure](/affiliate-disclosure/).
 
 ## Frequently asked questions
 
@@ -102,7 +102,7 @@ It depends on the operator's terms. Spin results are often credited as bonus or 
 
 When a domain doesn't carry the app's name, the rest of the evidence has to. For Yes Spin, confirm the operator, installer label, package and signer behind `y754.com`, and check what every "Yes" tap actually commits you to.
 
-**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+ and may be restricted where you live.
+**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+.
 
 ---
 

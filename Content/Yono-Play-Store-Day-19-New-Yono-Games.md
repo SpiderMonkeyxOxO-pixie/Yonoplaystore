@@ -53,7 +53,7 @@ Run these seven checks in order. Stop at the first one that fails.
 4. **Package and signer.** If you can, check the package name and signer before installing, and compare them with any version you already have.
 5. **Permissions.** A card or slot game should not need your contacts, SMS, call logs, accessibility service or device-admin rights.
 6. **Account and money terms.** Read how deposits, bonuses and withdrawals work before you register or pay.
-7. **Age and law.** Real-money play is for adults only and may be restricted or prohibited in your state.
+7. **Age and law.** Online money games have been banned across India since 1 May 2026. Outside India, real-money play is for adults only.
 
 ## Warning signs specific to "new" app promotions
 
@@ -106,7 +106,7 @@ The [Yono apps catalog](/apps/) lists every app record we have reviewed, grouped
 
 "New" is the least useful fact about a Yono app. Before installing, pin down the exact name, the final download domain, the operator and the Android package and signer. If any of them is missing or contradicts what you already know, treat the app as unverified and stop.
 
-**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+ and may be restricted where you live.
+**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+.
 
 ---
 

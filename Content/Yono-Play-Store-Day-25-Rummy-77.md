@@ -56,7 +56,7 @@ This catalog has no evidence of a connection. The three names follow the same "R
 
 ## Account, bonus and withdrawal terms
 
-Before depositing, find the Rummy 77 terms that answer these questions. If the site does not state them, do not deposit. Our [rummy app list](/apk-guides/rummy-app-list/) explains how "51 bonus" style offers usually work.
+Look for the Rummy 77 terms that answer these questions. If the site does not state them, treat its claims as unconfirmed. Our [rummy app list](/apk-guides/rummy-app-list/) explains how "51 bonus" style offers usually work.
 
 - Is the welcome amount bonus credit or cash, and how much can be used per game?
 - What wagering and expiry rules apply?
@@ -93,7 +93,7 @@ Not as far as this catalog can show. They share a naming pattern, not a document
 
 Two sevens, not three. For Rummy 77, confirm the digits everywhere, check which app the Maha Games site at `mahagames49.com` actually offers, keep the package and signer consistent, and read its own bonus and withdrawal terms rather than borrowing them from similar-sounding apps.
 
-**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+ and may be restricted where you live.
+**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+.
 
 ---
 

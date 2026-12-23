@@ -93,7 +93,7 @@ Continue when support uses the documented channel and asks only for ordinary ref
 
 ## What should you check before paying?
 
-Read the current account, payment and withdrawal terms before depositing. Separate:
+Read the current account, payment and withdrawal terms. Separate:
 
 - Money the user deposits.
 - Promotional credits governed by conditions.

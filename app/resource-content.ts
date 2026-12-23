@@ -421,7 +421,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
         heading: "Cash Rummy is now live",
         paragraphs: [
           "Cash Rummy launched on 5 November 2026 at 8:00 AM IST. A download link is now available through a referral destination: [cashrummy99.com](/go/cash-rummy).",
-          "Unlike a single-game rummy app, Cash Rummy's own listing describes a ten-game bundle: Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda and Roulette. That mix matters for a specific reason — Indian courts have long treated rummy as a game of skill, but that classification does not automatically extend to the chance-based titles bundled alongside it in the same app.",
+          "Unlike a single-game rummy app, Cash Rummy's own listing describes a ten-game bundle: Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda and Roulette. Indian courts long treated rummy as a game of skill, but that classification does not extend to the chance-based titles bundled alongside it, and since 1 May 2026 it no longer matters for money play: the national ban covers skill and chance alike.",
           "The operator's own listing states a welcome bonus range of ₹50–500 and a minimum withdrawal of ₹100. Both are presented as a range rather than a fixed figure, and neither has been independently confirmed by this catalog. Treat any single number you see quoted elsewhere for this range as a guess, not a guarantee.",
         ],
       },
@@ -464,7 +464,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       ["Does Yono Play Store operate Cash Rummy?", "No. Yono Play Store is an independent catalog record and does not host, operate or control the external destination this or any other record links to. The download link above is a referral link; see the affiliate disclosure page for the full policy."],
     ],
     datePublished: "2026-12-03",
-    dateModified: "2026-12-03",
+    dateModified: "2026-12-23",
     seoTitle: "Cash Rummy Launch: Now Live, Download Link and What to Check",
     seoDescription: "Cash Rummy launched 5 Nov 2026, 8:00 AM IST as a ten-game real-money bundle. Operator states a ₹50–500 bonus range and ₹100 min withdrawal, both unconfirmed. 18+ only — what to check before installing.",
   },
@@ -534,7 +534,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
     eyebrow: "Launch confirmed",
     title: "Rush Gala: Now Live and What to Check Before You Install",
     summary: "Rush Gala launched on 23 November 2026 at 8:00 AM IST and a download link is live through a referral destination. This record was reviewed again on 30 November 2026, one week after launch. No new bonus, deposit or withdrawal figure has turned up since launch day; the numbers below are a launch-day snapshot, not a freshly re-checked one.",
-    directAnswer: "Rush Gala went live on 23 November 2026 at 8:00 AM IST, and a download link is live through a referral destination. The app is 33.4 MB and covers four game types — slots, fishing, fly and roulette — so it is a multi-game casino-style platform, not a rummy or other card game. The operator's own listing states a welcome bonus between Rs.50 and Rs.500, randomly assigned at signup rather than a fixed amount, with a minimum deposit of Rs.50–100 and a minimum withdrawal of Rs.100. Rush Gala is intended for adults aged 18+ only where lawful. This record was reviewed again on 30 November 2026, one week after launch: the figures above are what was documented at launch and have not been independently re-checked against the live operator page since, so confirm them again inside your own account before transacting.",
+    directAnswer: "Rush Gala went live on 23 November 2026 at 8:00 AM IST, and a download link is live through a referral destination. The app is 33.4 MB and covers four game types — slots, fishing, fly and roulette — so it is a multi-game casino-style platform, not a rummy or other card game. The operator's own listing states a welcome bonus between Rs.50 and Rs.500, randomly assigned at signup rather than a fixed amount, with a minimum deposit of Rs.50–100 and a minimum withdrawal of Rs.100. Rush Gala is intended for adults aged 18+ only where lawful, and online money games have been banned across India since 1 May 2026. This record was reviewed again on 30 November 2026, one week after launch: the figures above are what was documented at launch and have not been independently re-checked against the live operator page since.",
     read: "4 min",
     sections: [
       {
@@ -548,7 +548,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
         heading: "Bonus, deposit and withdrawal",
         paragraphs: [
           "The welcome bonus is not a single fixed amount. The operator's own listing states that new signups are randomly assigned a bonus somewhere between Rs.50 and Rs.500; the exact figure varies by account and cannot be promised in advance. Treat any claim of a guaranteed specific amount as unverified unless it appears inside the app's own account screen.",
-          "The same listing states a minimum deposit of Rs.50–100 and a minimum withdrawal of Rs.100, as recorded at launch. Confirm both again inside the app before transacting. A published minimum and what a given account actually sees can differ, and this catalog has not checked the live listing again since launch day.",
+          "The same listing states a minimum deposit of Rs.50–100 and a minimum withdrawal of Rs.100, as recorded at launch. A published minimum and what a given account actually sees can differ, and this catalog has not checked the live listing again since launch day.",
         ],
       },
       {
@@ -578,7 +578,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
         heading: "Why We Keep This Record Open",
         paragraphs: [
           "This catalog documents app identities as they become relevant, including the pre-launch window before an official source exists. This record was first updated for Rush Gala's launch on 23 November 2026 and has now been reviewed again on 30 November 2026, one week later.",
-          "That second review did not turn up a new bonus figure, a promo code, or any other operator-published detail beyond what was already recorded at launch. Nothing above has been independently re-checked against the live operator page since launch day, so treat it as a launch-day snapshot rather than a live-verified number, and still confirm everything inside your own account before transacting. This record will be reviewed again if a further detail is confirmed or any figure changes.",
+          "That second review did not turn up a new bonus figure, a promo code, or any other operator-published detail beyond what was already recorded at launch. Nothing above has been independently re-checked against the live operator page since launch day, so treat it as a launch-day snapshot rather than a live-verified number. This record will be reviewed again if a further detail is confirmed or any figure changes.",
           "Rush Gala also has a dedicated catalog record at [/apps/rush-gala/](/apps/rush-gala/), covering source, APK and account checks in this catalog's standard format.",
         ],
       },
@@ -594,14 +594,14 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
     faqs: [
       ["Is Rush Gala live yet?", "Yes. Rush Gala launched on 23 November 2026 at 8:00 AM IST, and a download link is live through a referral destination. This record was reviewed again on 30 November 2026, one week after launch."],
       ["What is the Rush Gala welcome bonus?", "There is no fixed bonus figure. The operator's own listing states that new signups are randomly assigned a bonus between Rs.50 and Rs.500. That figure was recorded at launch and has not been independently re-checked since; confirm the exact amount inside your own account rather than relying on a figure seen elsewhere."],
-      ["What are the minimum deposit and withdrawal amounts?", "The operator's own listing states a minimum deposit of Rs.50–100 and a minimum withdrawal of Rs.100, as recorded at launch. Verify both again inside the app before transacting."],
+      ["What are the minimum deposit and withdrawal amounts?", "The operator's own listing states a minimum deposit of Rs.50–100 and a minimum withdrawal of Rs.100, as recorded at launch and not re-checked since."],
       ["What kind of games does Rush Gala offer?", "Rush Gala is a multi-game casino-style platform covering slots, fishing, fly and roulette. It is not a rummy app or any other card game."],
       ["Where can I download Rush Gala?", "A referral link to rushgala.club is included in this record. Confirm the domain and where it leads after any redirect, and check the Android package identity, signer and the 33.4 MB size before installing."],
       ["Does Yono Play Store operate Rush Gala?", "No. Yono Play Store is an independent catalog record and does not host, operate or control the external destination this or any other record links to. The download link above is a referral link; see the affiliate disclosure page for the full policy."],
-      ["Has anything changed since Rush Gala launched?", "Not as far as this record has found. A review on 30 November 2026, one week after launch, did not turn up a new bonus figure, promo code or other operator-published detail beyond what was already recorded at launch. The figures in this record are a launch-day snapshot and have not been independently re-checked against the live operator page since, so confirm them again inside the app before transacting."],
+      ["Has anything changed since Rush Gala launched?", "Not as far as this record has found. A review on 30 November 2026, one week after launch, did not turn up a new bonus figure, promo code or other operator-published detail beyond what was already recorded at launch. The figures in this record are a launch-day snapshot and have not been independently re-checked against the live operator page since."],
     ],
     datePublished: "2026-11-22",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-23",
     seoTitle: "Rush Gala Launch: Now Live, Download Link, Bonus and Limits",
     seoDescription: "Rush Gala launched 23 Nov 2026, 8:00 AM IST. Referral download link live; bonus Rs.50-500 random, deposit Rs.50-100, withdrawal Rs.100 (operator's listing). 18+ only.",
   },
@@ -1125,7 +1125,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
         heading: "Bonus, deposit and withdrawal",
         paragraphs: [
           "No welcome bonus figure has been confirmed from the operator's own listing at the time of writing. Treat any bonus amount circulating elsewhere as unverified until it appears in this record.",
-          "The minimum deposit and minimum withdrawal amounts have also not been confirmed. Check both directly inside the app's own account screen before transacting, rather than relying on a figure seen elsewhere.",
+          "The minimum deposit and minimum withdrawal amounts have also not been confirmed, and this record does not repeat figures quoted elsewhere.",
         ],
       },
       {
@@ -1170,13 +1170,13 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
     faqs: [
       ["Is Spin Dost live yet?", "Yes. Spin Dost launched on 1 December 2026 at 8:00 AM IST, and a download link is now live through a referral destination."],
       ["Is there a Spin Dost welcome bonus?", "Not confirmed yet. No bonus figure appears in the operator's own listing at the time of writing. Treat any amount seen elsewhere as unverified until this record is updated."],
-      ["What are the minimum deposit and withdrawal amounts?", "Not confirmed yet. Check both directly inside the app's own account screen before transacting, rather than relying on a figure seen elsewhere."],
+      ["What are the minimum deposit and withdrawal amounts?", "Not confirmed yet, and this record does not repeat figures quoted elsewhere."],
       ["What kind of game is Spin Dost?", "Not confirmed yet. Nothing in the operator's own listing at the time of writing states whether it is a rummy app, a slots-style title, or another format."],
       ["Where can I download Spin Dost?", "A referral link for Spin Dost is included in this record. Confirm the domain and where it leads after any redirect, and check the Android package identity and signer before installing."],
       ["Does Yono Play Store operate Spin Dost?", "No. Yono Play Store is an independent catalog record and does not host, operate or control the external destination this or any other record links to. The download link above is a referral link; see the affiliate disclosure page for the full policy."],
     ],
     datePublished: "2026-11-27",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-23",
     seoTitle: "Spin Dost Launch: Now Live, Download Link and What to Check",
     seoDescription: "Spin Dost launched 1 Dec 2026, 8:00 AM IST. Referral download link now live -- confirm domain and terms before installing. 18+ only.",
   },

@@ -57,7 +57,7 @@ The Download button opens `www.joyrummy8.com`: the "joyrummy" name plus the numb
 
 ## Read the Joy Rummy bonus terms first
 
-A cheerful brand and a welcome bonus can make a decision feel easy. Slow down and find the written terms before depositing. Our [rummy app list](/apk-guides/rummy-app-list/) explains how typical "51 bonus" offers work, and our [credits versus withdrawable balances](/app-safety/credits-vs-withdrawable-balances/) explainer shows how bonus and cash differ.
+A cheerful brand and a welcome bonus can make a decision feel easy. Slow down and find the written terms first. Our [rummy app list](/apk-guides/rummy-app-list/) explains how typical "51 bonus" offers work, and our [credits versus withdrawable balances](/app-safety/credits-vs-withdrawable-balances/) explainer shows how bonus and cash differ.
 
 - Is the welcome amount bonus credit or cash?
 - How much bonus can be used per game, and at which tables?
@@ -94,7 +94,7 @@ No. YONO SBI is State Bank of India's banking app. Joy Rummy is a gaming app wit
 
 "Joy Rummy Yono" is a search habit, not proof of a shared owner. Confirm the full name, the operator behind `joyrummy8.com` and a consistent package and signer, and read the bonus terms before you deposit.
 
-**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+ and may be restricted where you live.
+**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+.
 
 ---
 

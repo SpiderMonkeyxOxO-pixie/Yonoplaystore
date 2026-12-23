@@ -46,12 +46,12 @@ The domain does not explain the spelling. It could be a deliberate brand variati
 
 ## What does "VIP" actually mean in Yono VIP?
 
-In gaming apps, "VIP" is usually a marketing word or a loyalty tier, not a status that is verified by anyone. If the app offers VIP levels, the terms should say exactly how a level is reached, what it costs, what each level gives you, and whether any of it can be withdrawn. Read those terms before depositing; our explainer on [credits versus withdrawable balances](/app-safety/credits-vs-withdrawable-balances/) covers the most common misunderstanding. A VIP label does not mean:
+In gaming apps, "VIP" is usually a marketing word or a loyalty tier, not a status that is verified by anyone. If the app offers VIP levels, the terms should say exactly how a level is reached, what it costs, what each level gives you, and whether any of it can be withdrawn. Read those terms first; our explainer on [credits versus withdrawable balances](/app-safety/credits-vs-withdrawable-balances/) covers the most common misunderstanding. A VIP label does not mean:
 
 - The app is officially approved, licensed or endorsed.
 - Deposits are protected the way bank deposits are.
 - Rewards, cashback or "VIP bonuses" are guaranteed or withdrawable.
-- The app is legal in every Indian state.
+- Paid play in the app is lawful in India.
 
 ## How to log in to Yono VIP safely
 
@@ -74,7 +74,7 @@ An APK file can be renamed freely, so `Yono VIP.apk` tells you nothing about wha
 
 ## Who is Yono VIP for?
 
-Yono VIP is catalogued in the **Other** category because its public branding does not tie it to a single game type. If the app involves real-money play, it is for adults aged 18 or over only, and it may be restricted or prohibited in your state. Read our [responsible gaming](/responsible-gaming/) page before registering with any real-money app. The Download button on this page is a referral link; see the [affiliate disclosure](/affiliate-disclosure/).
+Yono VIP is catalogued in the **Other** category because its public branding does not tie it to a single game type. If the app involves real-money play, it is for adults aged 18 or over only, and online money games have been banned across India since 1 May 2026. Read our [responsible gaming](/responsible-gaming/) page before registering with any real-money app. The Download button on this page is a referral link; see the [affiliate disclosure](/affiliate-disclosure/).
 
 ## Frequently asked questions
 
@@ -102,7 +102,7 @@ No. VIP is a loyalty or marketing label. It does not protect deposits or guarant
 
 Treat Yono VIP as a gaming app with a distinctive "uono" download domain, not as anything connected to SBI. Check the operator, the package and signer, and the VIP terms before you install, log in or pay, and never share an OTP with anyone offering support.
 
-**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+ and may be restricted where you live.
+**Disclaimer:** Yono Play Store is an independent information catalog and is not affiliated with Google Play, Google LLC, YONO SBI or State Bank of India. It does not develop, host or certify listed APKs and does not guarantee ownership, security, legality, rewards or payment outcomes. Real-money gaming is for adults aged 18+.
 
 ---
 
