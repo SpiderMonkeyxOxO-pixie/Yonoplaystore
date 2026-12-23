@@ -1017,6 +1017,122 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
     seoTitle: "Is There a Yono Store App? What the Name Really Means",
     seoDescription: "No app called Yono Store came up on Google Play on 19 Dec 2026. What the name usually means, how SBI's YONO differs, and how to spot a lookalike page.",
   },
+  "chrome-apk-download-warning": {
+    slug: "chrome-apk-download-warning",
+    code: "APK / 20",
+    image: "/articles/chrome-apk-download-warning-featured.webp",
+    imageAlt: "A parcel on a download arrow passing through three separate glowing gates on its way to a blank phone screen",
+    eyebrow: "Download-time check",
+    title: "Why Chrome Warns You When You Download an APK",
+    summary: "Chrome can warn about an APK download or block it. What Google says each kind of warning means, how it differs from Play Protect, and what to check next.",
+    directAnswer: "Chrome on Android can warn you about an APK you download from a website, or block it. Google's Chrome Help page names four kinds of warning: dangerous, suspicious, unverified and insecure. A dangerous download that Chrome has blocked is the strongest signal, so don't keep that file or go looking for another copy. The Chrome warning is a separate check from Android's \"Install unknown apps\" permission and from Google Play Protect. Seeing no warning doesn't prove who published the app.",
+    read: "5 min",
+    sections: [
+      {
+        heading: "Three checks, three different questions",
+        paragraphs: [
+          "An APK from a website usually meets three separate checks between the download button and the app on your phone. They happen at different moments and look at different things.",
+          "| Check | When it happens | What it asks |\n|---|---|---|\n| Chrome download warning | While the file downloads | Is this file, or the way it was delivered, risky? |\n| Android's \"Install unknown apps\" setting | When you open the APK | May this browser or file manager install apps at all? |\n| Google Play Protect | When you install, and in later scans | Does this app look harmful? |",
+          "None of the three tells you who published the file or whether it is the app you meant to get. That still depends on the source, which is why our app records name the website a download button opens wherever we have recorded it. [How to check an APK source](/apk-guides/how-to-check-apk-source/) explains that part.",
+        ],
+      },
+      {
+        heading: "The four kinds of Chrome download warning",
+        paragraphs: [
+          "Google's help page on blocked downloads, read on 23 December 2026, gives these reasons. The words on your screen can differ between Chrome versions and phones, so go by the kind of warning rather than its exact wording.",
+        ],
+        bullets: [
+          "**Dangerous.** Chrome treats the file as malware or as deceptive software that could make unwanted changes to your device. Google says that when Chrome blocks a download, \"you're protected and don't need to take further action\".",
+          "**Suspicious.** The file is uncommon or unfamiliar, or it may be trying to avoid detection, for example by hiding something inside an archive file. For a suspicious file, Google marks cancelling the download as the recommended choice.",
+          "**Unverified.** The file was downloaded while Safe Browsing, Chrome's protection against harmful sites and files, was turned off, so Chrome could not check it.",
+          "**Insecure.** The file arrived over a connection that was not secure, even if the page you started on was.",
+        ],
+      },
+      {
+        heading: "Why APK files get extra attention",
+        paragraphs: [
+          "An APK installs an app, so a bad one can do more harm than a bad photo or PDF.",
+          "On 26 July 2024, Android Authority reported that Chrome on Android warned before downloading APK files. It said Google was working on two changes: dropping that general warning when Play Protect is on, and asking people to switch Play Protect on when it is off. The report said the changes were still in testing. We haven't checked how current Chrome versions behave, so you may or may not see a general warning for an APK.",
+        ],
+      },
+      {
+        heading: "What a warning does and doesn't tell you",
+        paragraphs: [
+          "Chrome's result is about one file, at the moment you download it.",
+        ],
+        bullets: [
+          "**Blocked as dangerous.** This is a specific negative result for that file. Don't keep it, and don't download the same app again from a mirror or from a link someone sends you.",
+          "**Suspicious or unverified.** Chrome could not vouch for the file. That doesn't prove it is malware, and it isn't a pass either. Google's advice for a suspicious file is to cancel the download.",
+          "**No warning at all.** Chrome found nothing to flag. That doesn't show the file is official or unchanged, or that it is the app a record describes.",
+          "**Legality.** None of these checks says whether an app may lawfully be offered in India. See the last section.",
+        ],
+      },
+      {
+        heading: "What to check before you keep a file",
+        paragraphs: [
+          "A browser warning can't check any of the following for you.",
+        ],
+        bullets: [
+          "**The address.** Before you tap download, the address bar should show the domain named on the app's record in this catalog. If you have landed somewhere else, stop.",
+          "**The file.** The name should end in .apk and match the app you chose. A document, or a second download you didn't ask for, is a reason to stop.",
+          "**The route.** Download only from the page you chose, not from a pop-up, an advert or a redirect you weren't expecting.",
+          "**A checksum, where one is published.** [How to verify an APK file's integrity](/apk-guides/how-to-verify-apk-file-integrity/) shows how to compare it.",
+          "**The package name and signer, after installing.** [How to check an APK's package name and signer](/apk-guides/how-to-check-apk-signer/) explains what to note down.",
+        ],
+      },
+      {
+        heading: "What not to do",
+        paragraphs: [
+          "Don't turn off Safe Browsing or Play Protect to get a file through, and don't follow any page or person that tells you to. Google's own help page warns that attackers may ask you to turn off or ignore warnings. Switching a protection off removes a check without telling you anything new about the file.",
+          "If Android stops the install later, read [why Play Protect blocks some APK installs](/apk-guides/play-protect-blocked-app-india/) rather than looking for a way around it.",
+        ],
+      },
+      {
+        heading: "Where Play Protect comes in",
+        paragraphs: [
+          "Google's Play Protect help page says Play Protect checks apps when you install them and scans your device from time to time, including apps from sources other than Google Play. For an app it has not seen before, it may suggest a scan, which sends the app's details to Google for a closer look. If it finds a harmful app, Google says it may notify you, turn the app off or remove it.",
+          "So a file that downloads without a Chrome warning can still be stopped at install. The reverse also holds: passing both checks still leaves the source question open.",
+        ],
+      },
+      {
+        heading: "Online money games and the law",
+        paragraphs: [
+          "Many apps in this catalog are real-money rummy, slots or casino-style games. Since 1 May 2026 the Promotion and Regulation of Online Gaming Act, 2025 and the Online Gaming Rules, 2026 have banned online money games across India, whether they rely on skill or chance, and advertising them is also an offence. A download that finishes without a warning says nothing about whether the app may be offered. Our [responsible gaming page](/responsible-gaming/) lists free help.",
+        ],
+      },
+      {
+        heading: "Sources",
+        paragraphs: [
+          "These pages were read on 23 December 2026.",
+        ],
+        bullets: [
+          "[Google Chrome Help: Google Chrome blocks some downloads](https://support.google.com/chrome/answer/6261569)",
+          "[Google Play Help: Use Google Play Protect to help keep your apps safe & your data private](https://support.google.com/googleplay/answer/2812853)",
+          "[Android Authority, 26 July 2024: Google Chrome could soon be less annoying when downloading APKs](https://www.androidauthority.com/google-chrome-downloading-apks-3465272/)",
+          "[All India Radio News, 1 May 2026: Online Gaming Rules, 2026 come into force](https://newsonair.gov.in/promotion-regulation-of-online-gaming-rules-2026-comes-into-force/)",
+        ],
+      },
+    ],
+    checklist: [
+      "Noted which kind of warning Chrome showed",
+      "Did not keep a file Chrome blocked as dangerous",
+      "Checked the address bar against the app's record",
+      "Checked the file name before opening it",
+      "Left Safe Browsing and Play Protect switched on",
+      "Checked the package name and signer after installing",
+    ],
+    faqs: [
+      ["Does a Chrome warning mean the APK has a virus?", "Not always. A suspicious or unverified warning means Chrome could not vouch for the file. If Chrome calls the file dangerous and blocks it, treat that as a specific warning and don't keep the file."],
+      ["If Chrome doesn't warn me, is the APK safe?", "No. It means Chrome found nothing to flag. It doesn't confirm who published the file or that it is the app the record describes."],
+      ["Is the Chrome warning the same as Play Protect?", "No. Chrome checks the download. Android's \"Install unknown apps\" setting decides whether the browser may install apps. Play Protect checks the app when you install it and in later scans."],
+      ["Should I turn off Safe Browsing or Play Protect to get the file?", "No. Turning a protection off removes a check without telling you anything new about the file. Google warns that attackers may ask you to turn off or ignore warnings."],
+      ["What should I check once the download is done?", "Check that the address bar showed the domain on the app's record and that the file name matches the app. After installing, check the package name and signer."],
+    ],
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    seoTitle: "Chrome APK Download Warning: What It Means, What to Check",
+    seoDescription: "Chrome warns about or blocks some APK downloads. What each warning type means, how it differs from Play Protect, and what to check before keeping a file.",
+  },
   "kkk-rummy-launch": {
     slug: "kkk-rummy-launch",
     code: "NEW / 18",

@@ -347,6 +347,13 @@ const handAuthoredGuides = [
     summary: "No app or official store called Yono Store turned up in our 19 December 2026 check. What the name usually means, and how to tell a real Play listing from a copy.",
     read: "4 min",
   },
+  {
+    slug: "chrome-apk-download-warning",
+    number: "20",
+    title: "Why Chrome Warns You When You Download an APK",
+    summary: "Chrome can warn about an APK download or block it. What Google says each kind of warning means, how it differs from Play Protect, and what to check next.",
+    read: "5 min",
+  },
 ];
 
 export const guides = [...handAuthoredGuides, ...generatedGuideIndexEntries];
