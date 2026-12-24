@@ -162,7 +162,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       {
         heading: "Does the name “Yono Rummy” uniquely identify one app?",
         paragraphs: [
-          "No. “Yono” and “Rummy” both appear, separately and in combination, across many unrelated apps, websites and files — this catalog alone lists other Yono-prefixed records (Yono 777, Yono Arcade, Yono Slots, Yono Vip, Yono Games) and other Rummy-named records (Win Rummy, Game Rummy, Boss Rummy, Love Rummy, Max Rummy) that do not share an operator with this one.",
+          "No. “Yono” and “Rummy” both appear, separately and in combination, across many unrelated apps, websites and files — this catalog alone lists other Yono-prefixed records (Yono 777, Yono Arcade, Yono Slots, Yono Vip, Yono Games) and other Rummy-named records (Win Rummy, Game Rummy, Boss Rummy, Love Rummy, Max Rummy) that are separate from this one. The files of these apps that we checked on 24 December 2026, including Yono Rummy’s, carried the same signing certificate, which does not show who operates each app.",
           "Match the complete name together with the icon, the exact current domain and the developer identity before treating any page, file or message as this record. Neither word by itself is evidence of a shared source.",
         ],
       },
@@ -264,7 +264,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       {
         heading: "Is “567” part of a family of numbered apps?",
         paragraphs: [
-          "Digit sequences are a common naming device across slots apps in this catalog and beyond, similar to how “91”, “888” and “77” appear across several separately operated rummy records. Seeing “567” on a page or file is not evidence it belongs to this specific record — match the full domain and package identity, not the number alone.",
+          "Digit sequences are a common naming device across slots apps in this catalog and beyond, similar to how “91”, “888” and “77” appear across several separate rummy records. Seeing “567” on a page or file is not evidence it belongs to this specific record — match the full domain and package identity, not the number alone.",
         ],
       },
       {
@@ -353,7 +353,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
 
   "ind-slots": {
     directAnswer:
-      "IND Slots is catalogued here as a slots-style gaming record. “IND” is a common India-referencing prefix shared with other, separately operated records in this catalog — it is not evidence of an official or government-linked status. Its supplied download source is `indslotsgame.com`.",
+      "IND Slots is catalogued here as a slots-style gaming record. “IND” is a common India-referencing prefix shared with other, separate records in this catalog — it is not evidence of an official or government-linked status. Its supplied download source is `indslotsgame.com`.",
     sections: [
       {
         heading: "Does “IND” mean this is an Indian government or officially regulated app?",
@@ -400,7 +400,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
 
   "777-game": {
     directAnswer:
-      "777 Game is catalogued here as an arcade and multi-game record. “777” is reused across several separately operated records in this catalog — including Yono 777, Jaiho 777, Hindi 777 and YN 777 — so the digits alone do not identify this one. Its supplied download source is `777game2.com`, a numbered mirror domain.",
+      "777 Game is catalogued here as an arcade and multi-game record. “777” is reused across several separate records in this catalog — including Yono 777, Jaiho 777, Hindi 777 and YN 777 — so the digits alone do not identify this one. Its supplied download source is `777game2.com`, a numbered mirror domain.",
     sections: [
       {
         heading: "777 Game, Yono 777, Jaiho 777, Hindi 777 and YN 777: same number, different records",
@@ -600,7 +600,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
 
   "hindi-777": {
     directAnswer:
-      "Hindi 777 is catalogued here as an arcade and multi-game record. “777” is shared with several other, separately operated records in this catalog. Its supplied download source, `hindi777agent4.com`, names itself as an agent domain in the address itself.",
+      "Hindi 777 is catalogued here as an arcade and multi-game record. “777” is shared with several other, separate records in this catalog. Its supplied download source, `hindi777agent4.com`, names itself as an agent domain in the address itself.",
     sections: [
       {
         heading: "Hindi 777 and the wider “777” family",
@@ -680,7 +680,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
 
   "jaiho-91": {
     directAnswer:
-      "Jaiho 91 is catalogued here as an arcade and multi-game record. It shares the “Jaiho” prefix with six other separately operated records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)) and the “91” digit also appears on an unrelated Rummy 91 record. Its supplied download source, `jaiho91agents.com`, names itself as an agents domain.",
+      "Jaiho 91 is catalogued here as an arcade and multi-game record. It shares the “Jaiho” prefix with six other separate records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)) and the “91” digit also appears on an unrelated Rummy 91 record. Its supplied download source, `jaiho91agents.com`, names itself as an agents domain.",
     sections: [
       {
         heading: "Jaiho 91 and the rest of the Jaiho family",
@@ -709,7 +709,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
     ],
     faqs: [
       ["Is Jaiho 91 the same as Jaiho 777, Jaiho Rummy or the other Jaiho apps?", "No. These are seven separate catalog records. A shared “Jaiho” prefix does not establish a common operator, APK, account or wallet — see the Jaiho apps collection page."],
-      ["Is Jaiho 91 related to Rummy 91?", "No. A shared “91” does not establish any connection between these separately operated records."],
+      ["Is Jaiho 91 related to Rummy 91?", "No. A shared “91” does not establish any connection between these separate records."],
       ["What does “agents” in the domain mean?", "The supplied source identifies itself as an agents destination rather than a primary brand domain. This record cannot confirm who ultimately operates the service reached through it."],
     ],
     datePublished: "2026-11-08",
@@ -722,7 +722,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
     image: "/articles/jaiho-arcade-featured.webp",
     imageAlt: "Jaiho Arcade APK domain and Jaiho-family identity checks",
     directAnswer:
-      "Jaiho Arcade is catalogued here as an arcade and multi-game record. It shares the “Jaiho” prefix with six other separately operated records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)). Its download button opens `jaihoreferral7.com`, a domain that does not carry the app’s name. Until 23 December 2026 this record gave `jaihoarcade48.com` as the source.",
+      "Jaiho Arcade is catalogued here as an arcade and multi-game record. It shares the “Jaiho” prefix with six other separate records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)). Its download button opens `jaihoreferral7.com`, a domain that does not carry the app’s name. Until 23 December 2026 this record gave `jaihoarcade48.com` as the source.",
     sections: [
       {
         heading: "Jaiho Arcade and the rest of the Jaiho family",
@@ -802,7 +802,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
 
   "yn-777": {
     directAnswer:
-      "YN 777 is catalogued here as an arcade and multi-game record. Its supplied download source is `y754.com`. “777” is shared with several other, separately operated records in this catalog, including Yono 777, Jaiho 777, 777 Game and Hindi 777.",
+      "YN 777 is catalogued here as an arcade and multi-game record. Its supplied download source is `y754.com`. “777” is shared with several other, separate records in this catalog, including Yono 777, Jaiho 777, 777 Game and Hindi 777.",
     sections: [
       {
         heading: "YN 777 and the wider “777” family",
@@ -876,7 +876,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
 
   "ind-club": {
     directAnswer:
-      "IND Club is catalogued here as a general gaming-app record. “IND” is a common India-referencing prefix shared with other, separately operated records in this catalog, including IND Slots and IND Rummy. Its supplied download source is `indclub38.com`.",
+      "IND Club is catalogued here as a general gaming-app record. “IND” is a common India-referencing prefix shared with other, separate records in this catalog, including IND Slots and IND Rummy. Its supplied download source is `indclub38.com`.",
     sections: [
       {
         heading: "Does “IND” mean this is an official Indian app?",
@@ -910,7 +910,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
 
   "jaiho-slots": {
     directAnswer:
-      "Jaiho Slots is catalogued here as a slots-style record. It shares the “Jaiho” prefix with six other separately operated records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)). Its download button opens an address on `jaihogo.com`, the domain the Jaiho Play record also links to. Before 23 December 2026 this record gave `jaihoslots24.com`.",
+      "Jaiho Slots is catalogued here as a slots-style record. It shares the “Jaiho” prefix with six other separate records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)). Its download button opens an address on `jaihogo.com`, the domain the Jaiho Play record also links to. Before 23 December 2026 this record gave `jaihoslots24.com`.",
     sections: [
       {
         heading: "Jaiho Slots and the rest of the Jaiho family",
@@ -944,7 +944,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
 
   "jaiho-spin": {
     directAnswer:
-      "Jaiho Spin is catalogued here as a spin-style record. It shares the “Jaiho” prefix with six other separately operated records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)). Jaiho Spin now shares its referral link with Rummy Zip, so its download button opens the Rummy Zip download site (`rummyzip7.com`).",
+      "Jaiho Spin is catalogued here as a spin-style record. It shares the “Jaiho” prefix with six other separate records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)). Jaiho Spin now shares its referral link with Rummy Zip, so its download button opens the Rummy Zip download site (`rummyzip7.com`).",
     sections: [
       {
         heading: "Jaiho Spin and the rest of the Jaiho family",
@@ -1009,7 +1009,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
     ],
     faqs: [
       ["Is Jaiho 777 the same as the other Jaiho apps in this catalog?", "No. Seven separate records share the “Jaiho” prefix — see the Jaiho apps collection page for the full mapping. A shared prefix does not establish a common operator, APK or wallet."],
-      ["Is Jaiho 777 related to Yono 777, 777 Game, Hindi 777 or YN 777?", "No. A shared “777” does not establish any connection between these separately operated records."],
+      ["Is Jaiho 777 related to Yono 777, 777 Game, Hindi 777 or YN 777?", "No. A shared “777” does not establish any connection between these separate records."],
       ["What does the number in jaiho77790.com mean?", "This record documents no confirmed meaning. It functions as a numbered mirror domain, a pattern also used by other real-money sources in this catalog, and can change without notice."],
       ["Is Jaiho 777 safe?", "No blanket safety claim is made. Safety depends on the current file and the operator behind jaiho77790.com, which this record does not control."],
     ],
@@ -1022,7 +1022,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
     image: "/articles/day-32-jaiho-rummy-featured.webp",
     imageAlt: "Jaiho Rummy app record: APK download source and agent links illustration",
     directAnswer:
-      "Jaiho Rummy is catalogued here as a rummy and card-game record. It shares the “Jaiho” prefix with six other separately operated records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)) and the “Rummy” suffix with many other unrelated records. Jaiho Rummy now shares its referral link with Rush Gala, so its download button opens the Rush Gala download site (`rushgala.club`).",
+      "Jaiho Rummy is catalogued here as a rummy and card-game record. It shares the “Jaiho” prefix with six other separate records in this catalog (see the [Jaiho apps collection](/collections/jaiho-apps/)) and the “Rummy” suffix with many other unrelated records. Jaiho Rummy now shares its referral link with Rush Gala, so its download button opens the Rush Gala download site (`rushgala.club`).",
     sections: [
       {
         heading: "Jaiho Rummy and the rest of the Jaiho family",
@@ -1033,7 +1033,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
       {
         heading: "Jaiho Rummy among this catalog's many “Rummy”-named records",
         paragraphs: [
-          "“Rummy” is one of the most common words in this catalog's app names, covering separately operated records such as Win Rummy, Boss Rummy, INR Rummy, Rummy 91, Rummy 77 and Rummy 888, among others. Sharing that word proves nothing about a common publisher, APK or wallet — Jaiho Rummy should be matched by its full name, icon and domain, not by “Rummy” alone.",
+          "“Rummy” is one of the most common words in this catalog's app names, covering separate records such as Win Rummy, Boss Rummy, INR Rummy, Rummy 91, Rummy 77 and Rummy 888, among others. Sharing that word proves nothing about a common publisher, APK or wallet — Jaiho Rummy should be matched by its full name, icon and domain, not by “Rummy” alone.",
         ],
       },
       {
@@ -1355,7 +1355,7 @@ export const handAuthoredAppArticles: Record<string, AppArticle> = {
 
   "spin-winner": {
     directAnswer:
-      "Spin Winner is catalogued here as a spin-style record. “Winner” is marketing language shared with the separately operated Slots Winner record in this catalog, not a documented outcome. Its supplied download source is `spinwinner-y.com`.",
+      "Spin Winner is catalogued here as a spin-style record. “Winner” is marketing language shared with the separate Slots Winner record in this catalog, not a documented outcome. Its supplied download source is `spinwinner-y.com`.",
     sections: [
       {
         heading: "Does “Winner” mean players win, and is this the same as Slots Winner?",

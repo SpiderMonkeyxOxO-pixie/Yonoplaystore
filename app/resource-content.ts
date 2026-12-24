@@ -258,6 +258,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       ["What happens if an update has a different signer than the installed app?", "Android does not treat it as an update. It is handled as a separate, unrelated package, and the device may refuse the install or require the original app to be removed first — a signal worth investigating, not bypassing."],
       ["Do I need special software to check a package name or signer?", "Not always. Android's own installer behavior — accepting or rejecting an update, or allowing a second copy to install — already tells you a great deal. A desktop developer toolchain gives a more exact, optional check for cases that need it."],
       ["Does a matching package name prove an APK is official?", "No, on its own. Match it together with the signer, the source domain and the publisher's own documentation, as described in How to Check an APK Download Source. No single identifier is sufficient alone."],
+      ["Does a matching signer prove an APK is the right app?", "No. On 24 December 2026 we checked 57 Yono-style app files and all of them carried the same signing certificate, although their package names differed. A matching signer only shows that the same key signed both files, so check the package name as well."],
       ["Can a legitimate publisher change their signer?", "Yes, which is why a changed signer is a reason to re-verify rather than an automatic red flag. Treat the new file as a new source and recheck it, rather than assuming either fraud or continued legitimacy."],
     ],
     datePublished: "2026-11-24",
@@ -1367,7 +1368,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
     eyebrow: "Identity & brand-confusion check",
     title: "Is Yono Rummy (or Any Yono-Named App) Connected to SBI's YONO?",
     summary: "Yono Rummy, Yono 777, Yono Arcade, Yono Slots, Yono VIP and Yono Games share a name with SBI's YONO banking app and nothing else. Learn why, and how to tell them apart.",
-    directAnswer: "No. Yono Rummy, Yono 777, Yono Arcade, Yono Slots, Yono VIP and Yono Games are independently operated gaming-app records with no ownership, operational or technical connection to YONO, the unified digital-banking app published by the State Bank of India (SBI). The two products share the word \"Yono\" and nothing else — separate operators, Android packages, domains and purposes. The overlap exists because \"Yono\" is a short, catchy word that more than one unrelated business has chosen to use in its branding, not because any of these gaming apps is a banking product or an SBI-affiliated service.",
+    directAnswer: "No. Yono Rummy, Yono 777, Yono Arcade, Yono Slots, Yono VIP and Yono Games are gaming-app records with no ownership, operational or technical connection to YONO, the unified digital-banking app published by the State Bank of India (SBI). The two products share the word \"Yono\" and nothing else — separate operators, Android packages, domains and purposes. The overlap exists because \"Yono\" is a short, catchy word that more than one unrelated business has chosen to use in its branding, not because any of these gaming apps is a banking product or an SBI-affiliated service.",
     read: "7 min",
     relatedApps: ["yono-rummy", "yono-777", "yono-arcade", "yono-slots", "yono-vip", "yono-games"],
     sections: [
@@ -1399,10 +1400,10 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
         ],
         bullets: [
           "Purpose: SBI YONO is a banking app tied to an SBI bank account; a Yono-named gaming app here is a rummy, slots or arcade entertainment app with no bank-account linkage.",
-          "Publisher: SBI YONO is published by the State Bank of India under its own developer account on recognized app stores; the gaming apps in this catalog are each published by independent operators through their own websites or referral links — not SBI.",
+          "Publisher: SBI YONO is published by the State Bank of India under its own developer account on recognized app stores; the gaming apps in this catalog are each distributed through their own websites or referral links — not SBI.",
           "Source: obtain SBI YONO only through SBI's own official channels. The gaming apps in this catalog are documented through operator-supplied referral or download links, not an SBI-affiliated listing.",
           "Login and credentials: SBI YONO uses your actual SBI bank account and banking credentials. A gaming app's account system is unrelated to your bank login. Never enter an SBI net-banking password, ATM PIN or banking OTP into a gaming app, and never treat a gaming app's login screen as an SBI banking flow.",
-          "Full name check: read the complete app name and publisher, not just \"Yono.\" Yono Rummy, Yono 777, Yono Arcade, Yono Slots, Yono VIP and Yono Games are six separate, independently operated catalog records — separate from SBI's YONO and from each other.",
+          "Full name check: read the complete app name and publisher, not just \"Yono.\" Yono Rummy, Yono 777, Yono Arcade, Yono Slots, Yono VIP and Yono Games are six separate catalog records — separate from SBI's YONO and from each other.",
         ],
       },
       {
@@ -1434,7 +1435,7 @@ const handAuthoredGuideArticles: Record<string, EditorialResource> = {
       "Read the complete app name before assuming a relationship to any other Yono-named product",
     ],
     faqs: [
-      ["Is Yono Rummy made by SBI (State Bank of India)?", "No. This catalog documents Yono Rummy as an independently run app with no ownership or operational tie to SBI's YONO banking app — the shared word is a naming coincidence, not a corporate relationship."],
+      ["Is Yono Rummy made by SBI (State Bank of India)?", "No. This catalog documents Yono Rummy as an app with no ownership or operational tie to SBI's YONO banking app — the shared word is a naming coincidence, not a corporate relationship."],
       ["Why do so many unrelated apps use the word \"Yono\"?", "It's short and memorable, and it isn't tied to one industry the way a more specific term might be — which makes it attractive to multiple unconnected businesses independently, the same way other generic-sounding words get reused across unrelated apps elsewhere in this catalog."],
       ["I saw an online complaint mentioning \"Yono\" and a bank — does that mean SBI's app was compromised?", "Not necessarily, and this guide does not establish that. Complaints referencing \"Yono\" alongside banking language have appeared on pages tied to unrelated Yono-named gaming or rummy apps, which suggests some of that confusion stems from the shared name rather than from SBI's own banking app."],
       ["Should I enter my SBI banking details inside a Yono-named gaming app?", "No. A gaming app's account system is unrelated to your bank login. Never enter an SBI net-banking password, ATM PIN, or banking OTP outside SBI's own official banking channel."],
@@ -1558,7 +1559,7 @@ const handAuthoredComparisonArticles: ComparisonResource[] = [
       {
         heading: "The comparison's actual conclusion",
         paragraphs: [
-          "567 Slots, 789 Jackpots and Bet 213 are documented here as three separate catalog identities. Nothing in their records establishes a shared operator, shared APK package, shared signer or shared account system — including the two that share a similar domain-naming pattern.",
+          "567 Slots, 789 Jackpots and Bet 213 are documented here as three separate catalog identities. The 567 Slots and 789 Jackpots files we checked on 24 December 2026 carried the same signing certificate, so both were signed with the same key; we have not checked a Bet 213 file. Nothing in their records establishes a shared operator, shared APK package or shared account system — including the two that share a similar domain-naming pattern.",
           "The responsible way to use this comparison is to pick the one app you actually intend to install or use, then verify its name, source domain, package and signer on its own terms. If any of those details don't line up with what the individual record documents, stop and treat it as a new, unverified source rather than assuming it is one of these three under a different wrapper.",
         ],
       },
@@ -1601,7 +1602,7 @@ const handAuthoredComparisonArticles: ComparisonResource[] = [
     appSlugs: ["yono-arcade", "yono-slots", "yono-vip", "yono-games"],
     identityNotes: {
       "yono-arcade": "The full Yono Arcade label matters, not the Yono prefix alone. This record has no connection to SBI's YONO banking app — see [Is Yono Connected to SBI's YONO?](/apk-guides/are-yono-apps-connected-to-sbi-yono/).",
-      "yono-slots": "Yono Slots is independently operated; the shared Yono wording doesn't connect it to SBI's YONO banking app. Read [the SBI confusion guide](/apk-guides/are-yono-apps-connected-to-sbi-yono/) before assuming a relationship.",
+      "yono-slots": "Yono Slots is not an SBI product; the shared Yono wording doesn't connect it to SBI's YONO banking app. Read [the SBI confusion guide](/apk-guides/are-yono-apps-connected-to-sbi-yono/) before assuming a relationship.",
       "yono-vip": "Do not infer an SBI relationship from the word Yono in \"Yono VIP\" — the catalog and site are independently operated. See [Is Yono Connected to SBI's YONO?](/apk-guides/are-yono-apps-connected-to-sbi-yono/).",
       "yono-games": "The full Yono Games label matters. This record and SBI's YONO banking app are unrelated products that happen to share a name — verify using [the SBI confusion guide](/apk-guides/are-yono-apps-connected-to-sbi-yono/).",
     },
@@ -1609,7 +1610,7 @@ const handAuthoredComparisonArticles: ComparisonResource[] = [
       {
         heading: "What the shared Yono prefix does and doesn't tell you",
         paragraphs: [
-          "Yono Arcade, Yono Slots, Yono VIP and Yono Games all use the same brand prefix as Yono Rummy and Yono 777 — and that prefix is also shared, by coincidence of naming only, with YONO, the State Bank of India's banking app. A repeated prefix is a naming convention, not an ownership signal. It does not establish that any of these four records share an operator, package, signer or account system with each other, with Yono Rummy or Yono 777, or with SBI.",
+          "Yono Arcade, Yono Slots, Yono VIP and Yono Games all use the same brand prefix as Yono Rummy and Yono 777 — and that prefix is also shared, by coincidence of naming only, with YONO, the State Bank of India's banking app. A repeated prefix is a naming convention, not an ownership signal. It does not establish that any of these four records share an operator, package or account system with each other, with Yono Rummy or Yono 777, or with SBI. The app files do share a signer: all six Yono files we checked on 24 December 2026 carried the same certificate, which shows the same key was used but not who owns each brand.",
         ],
       },
       {
@@ -1640,7 +1641,7 @@ const handAuthoredComparisonArticles: ComparisonResource[] = [
       "No SBI banking credential entered into any of these apps",
     ],
     faqs: [
-      ["Are Yono Arcade, Yono Slots, Yono VIP and Yono Games made by the same company?", "This comparison does not establish shared ownership. Each is a separate catalog record, and the operator behind each one must be verified independently."],
+      ["Are Yono Arcade, Yono Slots, Yono VIP and Yono Games made by the same company?", "We can't confirm ownership. All four files carried the same signing certificate when we checked them on 24 December 2026, so they were signed with the same key. The operator behind each one must still be verified."],
       ["Is any of these four apps connected to SBI's YONO banking app?", "No. None of the four — or Yono Rummy and Yono 777 — has a documented connection to SBI's YONO banking app. See the dedicated guide for the full explanation."],
       ["Can I use one app's account or bonus claim to judge the other three?", "No. Treat every account, bonus or payment claim as specific to the one app and source it came from."],
     ],
