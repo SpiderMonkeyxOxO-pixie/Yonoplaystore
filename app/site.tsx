@@ -6,6 +6,7 @@ import { FormEvent, useEffect, useMemo, useState } from "react";
 import { apps, categories, faqs, guides, safetyChecks, type AppRecord, type StatusKind } from "./catalog";
 import { comparisonArticles, guideArticles, jaihoCollection, safetyArticles, type EditorialResource } from "./resource-content";
 import { absoluteUrl, SITE_NAME, SITE_URL } from "./seo";
+import { LaunchCountdown } from "./launch-countdown";
 
 const organizationId = `${SITE_URL}/#organization`;
 const organizationNode = {
@@ -209,6 +210,8 @@ function HomePage() {
             <div className="signal-panel-foot"><span>{String(apps.length).padStart(2, "0")} records indexed</span><span>{String(categories.length).padStart(2, "0")} categories</span><span>00 invented ratings</span></div>
           </div>
         </section>
+
+        <LaunchCountdown />
 
         <section className="journey shell" aria-label="How to use this catalog">
           {[['01','Find the app','Search the registry'],['02','Check its status','Read the evidence label'],['03','Review the source','Decide what to do next']].map(([n,t,c]) => <div key={n}><span>{n}</span><b>{t}</b><small>{c}</small></div>)}
